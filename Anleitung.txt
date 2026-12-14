@@ -1,0 +1,76 @@
+FÜNFSTETTEN  ·  3D-Ortsrundgang
+
+Start
+Die ZIP-Datei vollständig entpacken und index.html in einem aktuellen Browser
+mit aktiviertem WebGL öffnen. In Edge offline getestet. Alle Spieldateien
+liegen lokal. Beim ersten Start kann der Geländeaufbau einige Sekunden dauern.
+
+Steuerung
+Ins Bild klicken, um die Maus für die Kamera zu verwenden. Esc gibt sie frei.
+V wechselt am Boden und im Flug zwischen Ego- und Verfolgerperspektive.
+WASD bewegt dich. Die Feststelltaste schaltet den Sprint ein und aus.
+Einmal Leertaste springt, zweimal kurz hintereinander aktiviert den Flugmodus.
+Erneuter Doppeldruck beendet den Flug. Du fällst bis zum Boden oder Dach.
+Im Flug mit WASD bewegen, Leertaste halten zum Steigen und Shift zum Sinken.
+Jeder Flug startet im Normalflug. Die Feststelltaste wechselt der Reihe nach
+zwischen Normalflug (13 m/s), Schnellflug (32 m/s), Turboflug (72 m/s) und zurück
+zum Normalflug. Steigen und Sinken bleiben gleich schnell.
+
+Neben dem Auto E drücken. W beschleunigt, S bremst und fährt rückwärts.
+Die Feststelltaste schaltet die Schnellfahrt ein und aus (ca. 130 statt 68 km/h).
+Beim Einsteigen ist der normale Fahrmodus aktiv.
+Mit A und D lenken und mit der Leertaste bremsen. Im Stand mit E aussteigen.
+F5 setzt dich und das Auto an den Start zurück.
+
+Orientierung
+Du startest auf der Sulzdorfer Straße südlich des Marktplatzes. Fahre in
+Blickrichtung des Autos zur Ortsmitte. St. Dionysius liegt vom Start aus im
+Westen. Im Süden findest du die Marienkapelle, einen Weiher und die Sportplätze.
+Das Schloss und der Solarpark liegen nördlich des Starts.
+
+Umfang und Genauigkeit
+Die Karte umfasst 2 × 2 km um ETRS89 / UTM 32N 629600, 5410600. Die letzten
+16 m vor dem Rand und der weitere Landschaftshintergrund sind nicht bespielbar.
+Der Geländeverlauf verwendet ein Zwei-Meter-Raster, der Hintergrund ein
+Zehn-Meter-Raster. Die 1.532 Gebäudemodelle stammen aus amtlichen LoD2-Daten.
+Grundrisse, Höhen und Dachflächen sind vereinfachte Vermessungsmodelle.
+St. Dionysius, Marienkapelle, Landgasthof und Schloss wurden örtlich verfeinert.
+
+Fenster, Türen, Fassaden, Kirchturmdetails und nicht erfasste Straßenbreiten sind
+Annäherungen. Baumkronen, Gras, Dachfarben, Solarmodule und kleine Strukturen
+wurden aus Luftbildern und Höhenunterschieden geschätzt. Dabei sind Fehlzuordnungen
+möglich. Straßen- und Haltestellenschilder, Sitzgelegenheiten und Sportplatzdetails
+sind beispielhaft modelliert. Nicht jedes sichtbare Detail hat eine Kollision.
+Die Datenstände können voneinander abweichen. Die Simulation dient der Erkundung
+und ist keine Navigationskarte.
+
+Datenquellen und Lizenzen
+© Bayerische Vermessungsverwaltung, CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://geodaten.bayern.de/opengeodata/
+LoD2 (Gebäude), DGM1 (Gelände), DOM20 (Oberfläche), DOP20 RGB und DOP40 RGB.
+Ausschnitt, Koordinatenumrechnung, Modellvereinfachung, Texturierung,
+Höhenvergleich, Auswertung von Farbbereichen und Schattenberechnung.
+https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2
+https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dgm1
+https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dom20
+https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dop20rgb
+https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=dop40rgb
+
+© OpenStreetMap-Mitwirkende, ODbL 1.0
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Die aus OpenStreetMap abgeleiteten Kartendaten in land.js (land.roads,
+land.features und land.field) stehen unter ODbL. Straßen, Wege, Namen,
+Haltestellen, Solarpark, Hecken, Mauern, Zäune, Gewässer und Sportplätze
+wurden ausgewählt, in lokale Koordinaten umgerechnet und teilweise gerastert.
+Koordinaten in Metern nach Osten und Süden ab Kartenmitte.
+
+Weitere Vorlagen für die Modellierung
+https://www.ferienland-donauries.de/sehenswertes/kath_pfarrkirche_st_dionysius-1779/
+https://sonne-fuenfstetten.de/
+https://de.wikipedia.org/wiki/Schloss_F%C3%BCnfstetten
+https://de.wikipedia.org/wiki/Marienkapelle_(F%C3%BCnfstetten)
+
+Three.js r160 – MIT-Lizenz in LICENSE-three.txt
+

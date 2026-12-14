@@ -1,0 +1,137 @@
+'use strict'
+// UTM East is +x, South is +z, vertical coordinates are metres above 500 m.
+const T=THREE,{houses,roads,features}=land,{trees}=survey
+const scene=new T.Scene(),camera=new T.PerspectiveCamera(67,1,.08,2300)
+const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'})
+const screen3=renderer.domElement
+document.body.append(screen3)
+function resize(){
+ camera.aspect=innerWidth/innerHeight
+ camera.updateProjectionMatrix()
+ renderer.setPixelRatio(Math.min(1.5,devicePixelRatio,Math.sqrt(2350000/(innerWidth*innerHeight))))
+ renderer.setSize(innerWidth,innerHeight)
+}
+onresize=resize;resize()
+const {sin,cos,hypot,abs,min,max,floor,PI}=Math,clamp=(n,a,b)=>max(a,min(n,b))
+function randomSource(seed){
+ return ()=>{seed=Math.imul(seed,1664525)+1013904223|0;return (seed>>>0)/4294967296}
+}
+const sun=new T.DirectionalLight(0xffefd5,2.32)
+scene.background=new T.Color(0xd3e0e6)
+scene.fog=new T.FogExp2(0xd3e0e6,.00155)
+scene.add(sun,sun.target,new T.HemisphereLight(0xe4efff,0xe3c7ac,1.67))
+renderer.shadowMap.enabled=true
+renderer.shadowMap.autoUpdate=false
+renderer.shadowMap.type=T.PCFSoftShadowMap
+sun.castShadow=true
+sun.shadow.mapSize.set(2048,2048)
+Object.assign(sun.shadow.camera,{left:-62,right:62,top:62,bottom:-62,near:1,far:300})
+sun.shadow.camera.updateProjectionMatrix()
+sun.shadow.normalBias=.048
+sun.shadow.bias=-.00015
+const lighting=new T.Vector3(-45,95,89)
+const levels=[]
+function track(mesh,x,z,range,near=0){
+ levels.push({mesh,x,z,range,near})
+}
+let shadowCarX=null,shadowCarZ=null,shadowAngle=null
+function updateScene(){
+ const {x,y,z}=camera.position
+ const sx=Math.round(x/8)*8,sz=Math.round(z/8)*8
+ if(sun.target.position.x!==sx||sun.target.position.z!==sz||shadowCarX!==driver.x||shadowCarZ!==driver.z||shadowAngle!==driver.a){
+  renderer.shadowMap.needsUpdate=true
+  shadowCarX=driver.x;shadowCarZ=driver.z;shadowAngle=driver.a
+ }
+ sun.target.position.set(sx,height(sx,sz),sz)
+ sun.position.copy(sun.target.position).add(lighting)
+ sky.position.copy(camera.position)
+ grassPatch(x,y,z)
+ for(const m of levels){
+  const ds=(m.x-x)**2+(m.z-z)**2
+  m.mesh.visible=ds<=m.range*m.range&&ds>=m.near*m.near
+ }
+ for(const tile of terrainTiles){
+  const ds=(tile.x-x)**2+(tile.z-z)**2
+  tile.mesh.visible=ds<1550*1550
+  tile.mesh.geometry.setIndex(tile.index[ds<180**2?0:ds<400**2?1:2])
+ }
+}
+function makeCanvas(w,h=w){
+ const c=document.createElement('canvas');c.width=w;c.height=h
+ return c.getContext('2d')
+}
+function texture(canvas,linear=false){
+ const t=new T.CanvasTexture(canvas)
+ if(!linear)t.colorSpace=T.SRGBColorSpace
+ t.anisotropy=4
+ return t
+}
+const pending=[]
+function loadImage(data,png=false){
+ const img=new Image(),t=new T.Texture(img)
+ if(!png)t.colorSpace=T.SRGBColorSpace
+ t.anisotropy=4
+ pending.push(new Promise((resolve,reject)=>{
+  img.onload=()=>{t.needsUpdate=true;resolve()}
+  img.onerror=()=>reject(Error('Textur konnte nicht gelesen werden'))
+ }))
+ img.src='data:image/'+(png?'png':'jpeg')+';base64,'+data
+ return t
+}
+// Seamless fractal noise: red = rolling clouds, green = fine aggregate, blue = soil.
+function noiseField(){
+ const n=512,data=new Uint8Array(n*n*4),f=randomSource(9247)
+ const values=new Float32Array(n*n)
+ for(let s=4;s<=n;s*=2){
+  const r=Float32Array.from({length:s*s},()=>f()-.5)
+  for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+   const u=x*s/n,v=y*s/n,a=floor(u),b=floor(v)
+   const k=u-a,l=v-b,tx=k*k*(3-2*k),ty=l*l*(3-2*l)
+   const A=b*s,B=((b+1)%s)*s,c=(a+1)%s
+   const m=(r[A+a]*(1-tx)+r[A+c]*tx)*(1-ty)+(r[B+a]*(1-tx)+r[B+c]*tx)*ty
+   values[y*n+x]+=m*Math.pow(4/s,.64)
+  }
+ }
+ for(let i=0;i<values.length;i++){
+  data[4*i]=clamp(128+values[i]*159,0,255)
+  data[4*i+1]=floor(f()*256)
+  data[4*i+2]=clamp(128+values[i]*95+(f()-.5)*95,0,255)
+  data[4*i+3]=255
+ }
+ const t=new T.DataTexture(data,n,n)
+ t.wrapS=t.wrapT=T.RepeatWrapping;t.generateMipmaps=true
+ t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter;t.anisotropy=4;t.needsUpdate=true
+ return t
+}
+const noiseMap=noiseField()
+const sky=new T.Mesh(new T.SphereGeometry(1950,44,24),new T.ShaderMaterial({
+ side:T.BackSide,depthWrite:false,
+ uniforms:{lightDir:{value:lighting.clone().normalize()},clouds:{value:noiseMap}},
+ vertexShader:`varying vec3 ray;
+ void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
+ fragmentShader:`varying vec3 ray;
+ uniform vec3 lightDir;uniform sampler2D clouds;
+ void main(){
+  vec3 d=normalize(ray);float up=max(0.,d.y);
+  float glare=max(0.,dot(d,lightDir));
+  vec3 color=mix(vec3(.65,.745,.8),vec3(.075,.29,.585),pow(up,.48));
+  color+=vec3(.6,.5,.38)*pow(glare,11.)+vec3(1.,.88,.67)*pow(glare,550.);
+  vec2 p=d.xz/(up+.07)*.3;
+  float n=texture2D(clouds,p).r*.74+texture2D(clouds,p*2.7).r*.26;
+  float alpha=smoothstep(.57,.84,n)*smoothstep(.01,.17,up);
+  color=mix(color,vec3(.84,.898,.94)+.12*glare,alpha*.92);
+  gl_FragColor=vec4(color,1.);
+  #include <colorspace_fragment>
+ }`
+}))
+sky.renderOrder=-2;scene.add(sky)
+const H=new Int16Array(Uint8Array.from(atob(land.heights),c=>c.charCodeAt(0)).buffer)
+function height(x,z){
+ let u=clamp((x+1000)*.5,0,999.999),v=clamp((z+1000)*.5,0,999.999),i=floor(u)+1001*floor(v)
+ u%=1;v%=1
+ return (u+v<=1?H[i]*(1-u-v)+H[i+1]*u+H[i+1001]*v:H[i+1002]*(u+v-1)+H[i+1]*(1-v)+H[i+1001]*(1-u))/100
+}
+const terrainTiles=[]
+const photoMap=loadImage(land.photo),roadMap=loadImage(land.field,true)
+roadMap.anisotropy=8;photoMap.anisotropy=8
+

@@ -1,0 +1,200 @@
+'use strict'
+const driver={x:-132,z:211,a:.3},person={x:-133.6,z:214.1},keys=new Set()
+let thirdPerson=false,driving=false,yaw=.11,pitch=-.085,jump=0,vy=0,speed=0,look=0
+function touches(x,z,p,r){
+ for(let d of [-1.21,0,1.21])if(hypot(x-p.x+d*sin(p.a),z-p.z+d*cos(p.a))<r)return true
+ return false
+}
+const flightSpeeds=[13,32,72],flightNames=['Normalflug','Schnellflug','Turboflug']
+let flightMode=0,fastDrive=false
+let flying=false,sprint=false,lastSpace=-Infinity,airY=null
+function canEnter(){
+ if(flying||airY!==null||jump>0||hypot(person.x-driver.x,person.z-driver.z)>3.6)return false
+ for(let i=1;i<=6;i++){
+  const t=i/7
+  if(blocked(person.x*(1-t)+driver.x*t,person.z*(1-t)+driver.z*t,.14))return false
+ }
+ return true
+}
+function change(){
+ if(flying||airY!==null)return
+ lastSpace=-Infinity
+ if(!driving){
+  if(!canEnter())return
+  driving=true;fastDrive=false;look=0;pitch=-.25;jump=vy=0
+ }else if(abs(speed)<.6){
+  for(let d of [-1.8,1.8])for(let t of [0,1,-1]){
+   let x=driver.x+d*cos(driver.a)+t*sin(driver.a),z=driver.z-d*sin(driver.a)+t*cos(driver.a)
+   if(!blocked(x,z,.4)&&!blocked((x+driver.x)/2,(z+driver.z)/2,.38)&&roofY(x,z)<=height(x,z)+.12){
+    Object.assign(person,{x,z});driving=false;speed=0;yaw=driver.a;pitch=-.08;return
+   }
+  }
+ }
+}
+onkeydown=e=>{
+ keys.add(e.code)
+ if(e.repeat)return
+ if(e.code==='KeyV'&&!driving){thirdPerson=!thirdPerson;next=0}
+ if(e.code==='KeyE')change()
+ if(e.code==='CapsLock'){
+  if(driving)fastDrive=!fastDrive
+  else if(flying)flightMode=(flightMode+1)%flightSpeeds.length
+  else sprint=!sprint
+  next=0
+ }
+ if(e.code==='Space'&&!driving){
+  if(e.timeStamp-lastSpace<=320){
+   flying=!flying;flightMode=0
+   airY??=height(person.x,person.z)+jump
+   if(flying)airY=max(airY,surface(person.x,person.z)+1)
+   vy=jump=0
+   lastSpace=-Infinity
+  }else{
+   lastSpace=e.timeStamp
+   if(!flying&&airY===null&&!jump)vy=5.8
+   else if(!flying&&airY!==null&&vy===0&&abs(airY-surface(person.x,person.z))<.01)vy=5.8
+  }
+ }
+}
+onkeyup=e=>keys.delete(e.code)
+onblur=()=>{keys.clear();lastSpace=-Infinity}
+screen3.onclick=()=>screen3.requestPointerLock()
+let lastLook=-Infinity
+onmousemove=e=>{
+ if(!document.pointerLockElement&&!e.buttons)return
+ if(driving){look-=e.movementX*.003;lastLook=performance.now()}
+ else yaw-=e.movementX*.003
+ pitch=clamp(pitch-e.movementY*.003,-1.3,driving?.1:1.3)
+}
+function step(dt){
+ let f=+keys.has('KeyW')-keys.has('KeyS'),s=+keys.has('KeyA')-keys.has('KeyD')
+ if(driving){
+  const limit=fastDrive?36:19
+  const acceleration=fastDrive&&f>0?10:6
+  // Ease back to the normal limit when switching modes at speed.
+  if(speed>limit)speed=max(limit,speed-dt*(f<0?12:7))
+  else speed=clamp(speed+dt*f*acceleration,-7,limit)
+  speed=Math.sign(speed)*max(0,abs(speed)-dt*(keys.has('Space')?19:f?.45:3))
+  let a=driver.a+s*dt*clamp(speed*.27,-1.35,1.35),x=driver.x-speed*dt*sin(a),z=driver.z-speed*dt*cos(a)
+  if([-1.21,0,1.21].some(d=>blocked(x+d*sin(a),z+d*cos(a),1)))speed=0
+  else Object.assign(driver,{x,z,a})
+  if(abs(speed)>1&&performance.now()-lastLook>900)look*=Math.exp(-dt*2)
+ }else{
+  const shift=keys.has('ShiftLeft')||keys.has('ShiftRight')
+  let v=dt*(flying?flightSpeeds[flightMode]:sprint?11:2.6)/max(1,hypot(f,s))
+  let x=person.x-v*(f*sin(yaw)+s*cos(yaw)),z=person.z-v*(f*cos(yaw)-s*sin(yaw))
+  if(airY!==null){
+   function clear(a,b){
+    if(max(abs(a),abs(b))>984||surface(a,b)>airY+.35)return false
+    // At low altitude respect walls and trunks while leaving high overflight clear.
+    if(airY<height(a,b)+1.4&&blocked(a,b,.31)&&!blocked(person.x,person.z,.31))return false
+    return true
+   }
+   if(clear(x,person.z))person.x=x
+   if(clear(person.x,z))person.z=z
+   const groundY=height(person.x,person.z),floorY=surface(person.x,person.z)
+   if(flying)airY=clamp(airY+dt*10*(Number(keys.has('Space'))-Number(shift)),floorY,240)
+   else{
+    vy-=15*dt
+    airY=max(floorY,airY+vy*dt)
+    if(airY===floorY){
+     vy=0
+     if(floorY===groundY)airY=null
+    }
+   }
+   return
+  }
+  function free(x,z){
+   if(touches(x,z,driver,1.33))return false
+   if(!blocked(x,z,.36))return true
+   // Landing close to a wall must not trap the player inside the safety radius.
+   if(!blocked(person.x,person.z,.36))return false
+   return roofY(x,z)<=height(x,z)+.15&&!blocked(x,z,.012)
+  }
+  if(free(x,person.z))person.x=x
+  if(free(person.x,z))person.z=z
+  vy-=15*dt;jump=max(0,jump+dt*vy);if(!jump)vy=0
+ }
+}
+
+let last=0,next=0,boom=7
+function motionLabel(mps){
+ const mode=driving?(fastDrive?'Auto · Schnellfahrt':'Auto · Normalfahrt')
+  :flying?flightNames[flightMode]:airY!==null&&vy<0?'Freier Fall':jump>0?'Sprung':sprint?'Sprint':'Zu Fuß'
+ const altitude=flying?' · '+Math.round(airY-height(person.x,person.z))+' m':''
+ return mode+' · '+Math.round(mps*3.6)+' km/h'+altitude
+}
+function updateControls(){
+ const items=[]
+ if(!document.pointerLockElement)items.push(['Umsehen','Mausklick'])
+ if(driving){
+  items.push(['Fahren','WASD'],['Tempo wechseln','Feststelltaste'],['Bremsen','Leertaste'],['Aussteigen','E im Stand',true])
+ }else{
+  if(flying){
+   items.push(['Fliegen','WASD'],['Steigen','Leertaste'],['Sinken','Shift'],['Tempo wechseln','Feststelltaste'],['Fallen','2× Leertaste'])
+  }else{
+   items.push(['Laufen','WASD'],['Sprint','Feststelltaste'],['Springen','Leertaste'],['Flug starten','2× Leertaste'])
+   if(canEnter())items.push(['Einsteigen','E',true])
+  }
+  items.push(['Ansicht','V'])
+ }
+ const help=document.getElementById('help')
+ const html=items.map(([action,key,context])=>
+  '<span'+(context?' class="context"':'')+'><strong>'+action+'</strong><kbd>'+key+'</kbd></span>'
+ ).join('')
+ if(help.innerHTML!==html)help.innerHTML=html
+}
+function loop(now){
+ let dt=min(.08,(now-last)/1000);last=now
+ const frameTime=dt
+ const beforeX=person.x,beforeZ=person.z,beforeY=airY??(height(beforeX,beforeZ)+jump)
+ animateVehicle(dt)
+ while(dt>0){step(min(dt,.014));dt-=.014}
+ const afterY=airY??(height(person.x,person.z)+jump)
+ const mps=driving?abs(speed):frameTime>0?hypot(person.x-beforeX,person.z-beforeZ,afterY-beforeY)/frameTime:0
+ const modeEl=document.getElementById('mode'),labelText=motionLabel(mps)
+ if(modeEl.textContent!==labelText)modeEl.textContent=labelText
+ let {x,z,a}=driver
+ car.position.set(x,height(x,z)+.006,z)
+ let slope=(u,v)=>Math.atan((height(x+u,z+v)-height(x-u,z-v))/2)
+ car.rotation.set(-slope(sin(a),cos(a)),a,slope(cos(a),-sin(a)),'YXZ')
+ avatar.visible=false
+ if(driving){
+  const angle=a+look,vx=sin(angle)*cos(pitch),vz=cos(angle)*cos(pitch)
+  let range=7
+  for(let d=.55;d<7;d+=.21){
+   const px=x+d*vx,pz=z+d*vz
+   if(blocked(px,pz,.19)||height(px,pz)>car.position.y+1.33-d*sin(pitch)){
+    range=max(.4,d-.24);break
+   }
+  }
+  boom=min(range,boom+(range-boom)*(1-Math.exp(-7*frameTime)))
+  const px=x+boom*vx,pz=z+boom*vz
+  const lift=max(0,3.8-boom)*.59
+  camera.position.set(px,max(height(px,pz)+.33,car.position.y+1.6-boom*sin(pitch)+lift),pz)
+  camera.lookAt(x,car.position.y+.9,z)
+ }else{
+  x=person.x;z=person.z
+  if(thirdPerson)followPlayer(frameTime,afterY,x-beforeX,z-beforeZ,now)
+  else{
+   camera.position.set(x,afterY+1.68,z)
+   camera.rotation.set(pitch,yaw,0,'YXZ')
+  }
+ }
+ if(now>next){
+  next=now+160
+  let best=12,label='Fünfstetten'
+  for(let s of streets)if(s[4]){let d=dist(x,z,s);if(d<best){best=d;label=s[4]}}
+  document.getElementById('street').textContent=label
+  updateControls()
+ }
+ updateScene()
+ renderer.render(scene,camera)
+ requestAnimationFrame(loop)
+}
+Promise.all(pending).then(()=>requestAnimationFrame(loop)).catch(e=>{
+ document.getElementById('help').textContent=e.message
+ console.error(e)
+})
+
+

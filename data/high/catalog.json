@@ -1,0 +1,3137 @@
+{
+  "@type": "OpenDataGOAbgabeDatensaetze",
+  "datensaetze": [
+    {
+      "abgabe_name": "dop40_download_einzel",
+      "abgabe_titel": "DOP40 RGB - Download - Kachel 1km x 1km",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/grid/v1/opendatagrid?title=Opendata_Auswahl_DOP40&layers=dop40&service=wms",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "ca. 20 MB pro Kachel",
+      "produkt_produktname": "dop40",
+      "produkt_titel": "Digitales Orthophoto RGB 40cm (DOP40 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP40 beträgt 40 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop40.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop40_download_gemeinde",
+      "abgabe_titel": "DOP40 RGB - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dop40/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "bis 4 GB pro Gemeinde",
+      "produkt_produktname": "dop40",
+      "produkt_titel": "Digitales Orthophoto RGB 40cm (DOP40 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP40 beträgt 40 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop40.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop40_download_landkreis",
+      "abgabe_titel": "DOP40 RGB - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dop40/meta/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "ca. 30 GB pro Landkreis",
+      "produkt_produktname": "dop40",
+      "produkt_titel": "Digitales Orthophoto RGB 40cm (DOP40 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP40 beträgt 40 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop40.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop40_download_bezirk",
+      "abgabe_titel": "DOP40 RGB - Download - Regierungsbezirk",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dop40/meta/kml/regierungsbezirk.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "ca. 300 GB pro Regierungsbezirk",
+      "produkt_produktname": "dop40",
+      "produkt_titel": "Digitales Orthophoto RGB 40cm (DOP40 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP40 beträgt 40 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop40.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop_wmts",
+      "abgabe_titel": "DOP - Service - WMTS",
+      "abgabe_beschreibung": "Informationen zu DOP im WMTS Geobasisdaten Bayern",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "JPEG/PNG"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dop40",
+      "produkt_titel": "Digitales Orthophoto RGB 40cm (DOP40 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP40 beträgt 40 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop40.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm1_download_einzel_geotiff",
+      "abgabe_titel": "DGM1 - GeoTIFF - Download - Kachel 1km x 1km",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/grid/v1/opendatagrid?title=Opendata_Auswahl_DGM1&layers=dgm1&service=wms",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "ca. 4 MB pro Kachel",
+      "produkt_produktname": "dgm1",
+      "produkt_titel": "Digitales Geländemodell 1m (DGM1)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm1.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm1_download_einzel_xyz",
+      "abgabe_titel": "DGM1 - ASCII-TXT (XYZ) - Download - Kachel 1km x 1km",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/grid/v1/opendatagrid?title=Opendata_Auswahl_DGM1_XYZ&layers=dgm1xyz&service=wms",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "ASCII_TXT"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "ca. 4 MB pro Kachel",
+      "produkt_produktname": "dgm1",
+      "produkt_titel": "Digitales Geländemodell 1m (DGM1)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm1.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm1_geotiff_download_polygonal",
+      "abgabe_titel": "DGM1 - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/dgm1?data=dgm1&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "ca. 4 MB pro Kachel",
+      "produkt_produktname": "dgm1",
+      "produkt_titel": "Digitales Geländemodell 1m (DGM1)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm1.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm1_download_gemeinde",
+      "abgabe_titel": "DGM1 - GeoTIFF - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dgm/dgm1/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "bis ca. 500 MB pro Gemeinde",
+      "produkt_produktname": "dgm1",
+      "produkt_titel": "Digitales Geländemodell 1m (DGM1)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm1.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm1_download_landkreis",
+      "abgabe_titel": "DGM1 - GeoTIFF - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dgm/dgm1/meta/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "ca. 5 GB pro Landkreis",
+      "produkt_produktname": "dgm1",
+      "produkt_titel": "Digitales Geländemodell 1m (DGM1)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm1.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm1_download_komplett",
+      "abgabe_titel": "DGM1  - GeoTIFF - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dgm/dgm1/meta/metalink/09.meta4",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "ca. 240 GB",
+      "produkt_produktname": "dgm1",
+      "produkt_titel": "Digitales Geländemodell 1m (DGM1)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm1.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm1_rest",
+      "abgabe_titel": "Höhendienst – RESTful-Webservice",
+      "abgabe_beschreibung": "Informationen zum Höhendienst ",
+      "abgabe_link": "https://geoservices.bayern.de/swagger/?urls.primaryName=Höhendienst+V1",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "JSON"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)",
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "https://geodatenonline.bayern.de/geodatenonline/seiten/dienste/rest_hoehe.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dgm1",
+      "produkt_titel": "Digitales Geländemodell 1m (DGM1)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm1.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm5_download_einzel_xyz",
+      "abgabe_titel": "DGM5 - ASCII-TXT (XYZ) - Download - Kachel 1km x 1km",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/grid/v1/opendatagrid?title=Opendata_Auswahl_DGM5_XYZ&layers=dgm5xyz&service=wms",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "ASCII_TXT"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "ca. 0,2 MB pro Kachel",
+      "produkt_produktname": "dgm5",
+      "produkt_titel": "Digitales Geländemodell 5m (DGM5)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm5.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm5_xyz_download_polygonal",
+      "abgabe_titel": "DGM5 - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/dgm5xyz?data=dgm5xyz&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "ASCII_TXT"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "ca. 0,2 MB pro Kachel",
+      "produkt_produktname": "dgm5",
+      "produkt_titel": "Digitales Geländemodell 5m (DGM5)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm5.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dgm5_download_komplett",
+      "abgabe_titel": "DGM5  - XYZ - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dgm/dgm5xyz/meta/metalink/09.meta4",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "ASCII_TXT"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dgm.html",
+      "abgabe_datenmenge": "ca. 14 GB",
+      "produkt_produktname": "dgm5",
+      "produkt_titel": "Digitales Geländemodell 5m (DGM5)",
+      "produkt_beschreibung": "Ein Digitales Geländemodell (DGM) beschreibt die Erdoberfläche ohne Vegetation und Bebauung als eine in der Lage und Höhe bekannte Punktwolke. Diese liegt für ganz Bayern als regelmäßiges Gitter vor und wird in der Gitterweite 1m und 5m zum Download bereitgestellt. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dgm5.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "lod2_download_einzel",
+      "abgabe_titel": "LoD2 - Download - Kachel 2km x 2km",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/grid/v1/opendatagrid?title=Opendata_Auswahl_LoD2&layers=lod2&service=wms",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "CITYGML"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "Kachelung 2km x 2km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://geodaten.bayern.de/odd/m/3/pdf/hinweise_daten_lod2_download.pdf",
+      "abgabe_datenmenge": "ca. 10-100 MB pro Kachel (je nach Bebauung)",
+      "produkt_produktname": "lod2",
+      "produkt_titel": "3D-Gebäudemodelle (LoD2)",
+      "produkt_beschreibung": "Es handelt sich um Gebäudemodelle mit ALKIS®-konformen Standarddachformen und beschreibenden Attributen. Als Grundlage für die Modellierung dienen die Gebäudegrundrisse aus ALKIS® und Dächer aus Airborne-Laserscanning-Daten, ALKIS®-3D Gebäudeeinmessung sowie dem luftbildbasierten Digitalen Oberflächenmodell.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_lod2.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "lod2_citygml_download_polygonal",
+      "abgabe_titel": "LOD2 - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/lod2?data=lod2&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "CITYGML"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "Kachelung 2km x 2km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://geodaten.bayern.de/odd/m/3/pdf/hinweise_daten_lod2_download.pdf",
+      "abgabe_datenmenge": "ca. 10-100 MB pro Kachel (je nach Bebauung)",
+      "produkt_produktname": "lod2",
+      "produkt_titel": "3D-Gebäudemodelle (LoD2)",
+      "produkt_beschreibung": "Es handelt sich um Gebäudemodelle mit ALKIS®-konformen Standarddachformen und beschreibenden Attributen. Als Grundlage für die Modellierung dienen die Gebäudegrundrisse aus ALKIS® und Dächer aus Airborne-Laserscanning-Daten, ALKIS®-3D Gebäudeeinmessung sowie dem luftbildbasierten Digitalen Oberflächenmodell.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_lod2.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "lod2_download_gemeinde",
+      "abgabe_titel": "LoD2 - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/lod2/citygml/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "CITYGML"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "Kachelung 2km x 2km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://geodaten.bayern.de/odd/m/3/pdf/hinweise_daten_lod2_download.pdf",
+      "abgabe_datenmenge": "bis 500 MB pro Gemeinde (je nach Bebauung); bis 6 GB bei kreisfreien Städten ",
+      "produkt_produktname": "lod2",
+      "produkt_titel": "3D-Gebäudemodelle (LoD2)",
+      "produkt_beschreibung": "Es handelt sich um Gebäudemodelle mit ALKIS®-konformen Standarddachformen und beschreibenden Attributen. Als Grundlage für die Modellierung dienen die Gebäudegrundrisse aus ALKIS® und Dächer aus Airborne-Laserscanning-Daten, ALKIS®-3D Gebäudeeinmessung sowie dem luftbildbasierten Digitalen Oberflächenmodell.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_lod2.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "lod2_download_landkreis",
+      "abgabe_titel": "LoD2 - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/lod2/citygml/meta/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "CITYGML"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "Kachelung 2km x 2km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://geodaten.bayern.de/odd/m/3/pdf/hinweise_daten_lod2_download.pdf",
+      "abgabe_datenmenge": "bis 6 GB pro Landkreis",
+      "produkt_produktname": "lod2",
+      "produkt_titel": "3D-Gebäudemodelle (LoD2)",
+      "produkt_beschreibung": "Es handelt sich um Gebäudemodelle mit ALKIS®-konformen Standarddachformen und beschreibenden Attributen. Als Grundlage für die Modellierung dienen die Gebäudegrundrisse aus ALKIS® und Dächer aus Airborne-Laserscanning-Daten, ALKIS®-3D Gebäudeeinmessung sowie dem luftbildbasierten Digitalen Oberflächenmodell.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_lod2.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "lod2_download_komplett",
+      "abgabe_titel": "LoD2 - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/lod2/citygml/meta/metalink/09.meta4",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "CITYGML"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "Kachelung 2km x 2km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://geodaten.bayern.de/odd/m/3/pdf/hinweise_daten_lod2_download.pdf",
+      "abgabe_datenmenge": "ca. 150 GB",
+      "produkt_produktname": "lod2",
+      "produkt_titel": "3D-Gebäudemodelle (LoD2)",
+      "produkt_beschreibung": "Es handelt sich um Gebäudemodelle mit ALKIS®-konformen Standarddachformen und beschreibenden Attributen. Als Grundlage für die Modellierung dienen die Gebäudegrundrisse aus ALKIS® und Dächer aus Airborne-Laserscanning-Daten, ALKIS®-3D Gebäudeeinmessung sowie dem luftbildbasierten Digitalen Oberflächenmodell.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_lod2.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dok_download_einzel",
+      "abgabe_titel": "DOK - Download - Einzeldownload ",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dok/meta/kml/kachelung.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "vierteljährlich",
+      "abgabe_gebiet": "Kachelung 10km x 10km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "ca. 25 MB pro Kachel",
+      "produkt_produktname": "dok",
+      "produkt_titel": "Digitale Ortskarte 1:10.000 (DOK)",
+      "produkt_beschreibung": "Die Digitale Ortskarte (DOK) ist eine Topographische Karte mit Straßennamen und Einzelhausdarstellung. Die Einzelhausdarstellung entspricht dem Grundriss der ALKIS®-Flurkarte. Die restlichen Inhalte werden aus dem ATKIS®- Basis-DLM abgeleitet. Die DOK ist für den Darstellungsmaßstab 1:10.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dok.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dok_download_gemeinde",
+      "abgabe_titel": "DOK - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dok/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "vierteljährlich",
+      "abgabe_gebiet": "Kachelung 10km x 10km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dok",
+      "produkt_titel": "Digitale Ortskarte 1:10.000 (DOK)",
+      "produkt_beschreibung": "Die Digitale Ortskarte (DOK) ist eine Topographische Karte mit Straßennamen und Einzelhausdarstellung. Die Einzelhausdarstellung entspricht dem Grundriss der ALKIS®-Flurkarte. Die restlichen Inhalte werden aus dem ATKIS®- Basis-DLM abgeleitet. Die DOK ist für den Darstellungsmaßstab 1:10.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dok.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dok_download_landkreis",
+      "abgabe_titel": "DOK - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dok/meta/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "vierteljährlich",
+      "abgabe_gebiet": "Kachelung 10km x 10km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dok",
+      "produkt_titel": "Digitale Ortskarte 1:10.000 (DOK)",
+      "produkt_beschreibung": "Die Digitale Ortskarte (DOK) ist eine Topographische Karte mit Straßennamen und Einzelhausdarstellung. Die Einzelhausdarstellung entspricht dem Grundriss der ALKIS®-Flurkarte. Die restlichen Inhalte werden aus dem ATKIS®- Basis-DLM abgeleitet. Die DOK ist für den Darstellungsmaßstab 1:10.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dok.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dok_download_komplett",
+      "abgabe_titel": "DOK - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dok/meta/metalink/09.meta4",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "vierteljährlich",
+      "abgabe_gebiet": "Kachelung 10km x 10km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "ca. 15 GB",
+      "produkt_produktname": "dok",
+      "produkt_titel": "Digitale Ortskarte 1:10.000 (DOK)",
+      "produkt_beschreibung": "Die Digitale Ortskarte (DOK) ist eine Topographische Karte mit Straßennamen und Einzelhausdarstellung. Die Einzelhausdarstellung entspricht dem Grundriss der ALKIS®-Flurkarte. Die restlichen Inhalte werden aus dem ATKIS®- Basis-DLM abgeleitet. Die DOK ist für den Darstellungsmaßstab 1:10.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dok.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dok_wms",
+      "abgabe_titel": "DOK - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS DOK",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dtk/v1/dok?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "vierteljährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dok",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dok",
+      "produkt_titel": "Digitale Ortskarte 1:10.000 (DOK)",
+      "produkt_beschreibung": "Die Digitale Ortskarte (DOK) ist eine Topographische Karte mit Straßennamen und Einzelhausdarstellung. Die Einzelhausdarstellung entspricht dem Grundriss der ALKIS®-Flurkarte. Die restlichen Inhalte werden aus dem ATKIS®- Basis-DLM abgeleitet. Die DOK ist für den Darstellungsmaßstab 1:10.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dok.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dok_wmts",
+      "abgabe_titel": "DOK - Service - WMTS",
+      "abgabe_beschreibung": "Informationen zum WMTS Geobasisdaten Bayern - die DOK ist Bestandteil des Layers \"Topographische Karten Bayern\" ",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG"
+      ],
+      "abgabe_datenaktualitaet": "vierteljährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dok",
+      "produkt_titel": "Digitale Ortskarte 1:10.000 (DOK)",
+      "produkt_beschreibung": "Die Digitale Ortskarte (DOK) ist eine Topographische Karte mit Straßennamen und Einzelhausdarstellung. Die Einzelhausdarstellung entspricht dem Grundriss der ALKIS®-Flurkarte. Die restlichen Inhalte werden aus dem ATKIS®- Basis-DLM abgeleitet. Die DOK ist für den Darstellungsmaßstab 1:10.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dok.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk25_download_einzel",
+      "abgabe_titel": "DTK25 - Download - Einzeldownload",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk25/meta/kml/kachelung.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 20km x 20km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk25",
+      "produkt_titel": "Digitale Topographische Karte 1:25.000 (DTK25)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karte 1:25.000 (DTK25) werden aus dem ATKIS®-Basis-DLM abgeleitet. Die DTK25 ist für den Darstellungsmaßstab 1:25.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk25.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk25_download_gemeinde",
+      "abgabe_titel": "DTK25 - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk25/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 20km x 20km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk25",
+      "produkt_titel": "Digitale Topographische Karte 1:25.000 (DTK25)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karte 1:25.000 (DTK25) werden aus dem ATKIS®-Basis-DLM abgeleitet. Die DTK25 ist für den Darstellungsmaßstab 1:25.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk25.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk25_download_landkreis",
+      "abgabe_titel": "DTK25 - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk25/meta/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 20km x 20km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk25",
+      "produkt_titel": "Digitale Topographische Karte 1:25.000 (DTK25)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karte 1:25.000 (DTK25) werden aus dem ATKIS®-Basis-DLM abgeleitet. Die DTK25 ist für den Darstellungsmaßstab 1:25.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk25.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk25_download_komplett",
+      "abgabe_titel": "DTK25 - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk25/meta/metalink/09.meta4",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 20km x 20km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "ca. 8 GB",
+      "produkt_produktname": "dtk25",
+      "produkt_titel": "Digitale Topographische Karte 1:25.000 (DTK25)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karte 1:25.000 (DTK25) werden aus dem ATKIS®-Basis-DLM abgeleitet. Die DTK25 ist für den Darstellungsmaßstab 1:25.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk25.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk25_wms",
+      "abgabe_titel": "DTK25 - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS DTK25",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dtk/v1/dtk25?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_tk25",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk25",
+      "produkt_titel": "Digitale Topographische Karte 1:25.000 (DTK25)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karte 1:25.000 (DTK25) werden aus dem ATKIS®-Basis-DLM abgeleitet. Die DTK25 ist für den Darstellungsmaßstab 1:25.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk25.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk25_wmts",
+      "abgabe_titel": "DTK25 - Service - WMTS",
+      "abgabe_beschreibung": "Informationen zum WMTS Geobasisdaten Bayern - die DTK25 ist Bestandteil des Layers \"Topographische Karten Bayern\"",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk25",
+      "produkt_titel": "Digitale Topographische Karte 1:25.000 (DTK25)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karte 1:25.000 (DTK25) werden aus dem ATKIS®-Basis-DLM abgeleitet. Die DTK25 ist für den Darstellungsmaßstab 1:25.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk25.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk50_download_einzel",
+      "abgabe_titel": "DTK50 - Download - Einzeldownload",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk50/meta/kml/kachelung.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 40km x 40km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk50",
+      "produkt_titel": "Digitale Topographische Karte 1:50.000 (DTK50)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karten 1:50.000 (DTK50) sind für den Darstellungsmaßstab 1:50.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk50.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk50_download_gemeinde",
+      "abgabe_titel": "DTK50 - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk50/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 40km x 40km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk50",
+      "produkt_titel": "Digitale Topographische Karte 1:50.000 (DTK50)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karten 1:50.000 (DTK50) sind für den Darstellungsmaßstab 1:50.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk50.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk50_download_landkreis",
+      "abgabe_titel": "DTK50 - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk50/meta/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 40km x 40km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk50",
+      "produkt_titel": "Digitale Topographische Karte 1:50.000 (DTK50)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karten 1:50.000 (DTK50) sind für den Darstellungsmaßstab 1:50.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk50.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk50_download_komplett",
+      "abgabe_titel": "DTK50 - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk50/meta/metalink/09.meta4",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 40km x 40km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "ca. 3 GB",
+      "produkt_produktname": "dtk50",
+      "produkt_titel": "Digitale Topographische Karte 1:50.000 (DTK50)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karten 1:50.000 (DTK50) sind für den Darstellungsmaßstab 1:50.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk50.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk50_wms",
+      "abgabe_titel": "DTK50 - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS DTK50",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dtk/v1/dtk50?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_tk50",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk50",
+      "produkt_titel": "Digitale Topographische Karte 1:50.000 (DTK50)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karten 1:50.000 (DTK50) sind für den Darstellungsmaßstab 1:50.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk50.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk50_wmts",
+      "abgabe_titel": "DTK50 - Service - WMTS",
+      "abgabe_beschreibung": "Informationen zum WMTS Geobasisdaten Bayern - die DTK50 ist Bestandteil des Layers \"Topographische Karten Bayern\"",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk50",
+      "produkt_titel": "Digitale Topographische Karte 1:50.000 (DTK50)",
+      "produkt_beschreibung": "Die Inhalte der Digitalen Topographischen Karten 1:50.000 (DTK50) sind für den Darstellungsmaßstab 1:50.000 ausgelegt. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk50.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk100_download_einzel",
+      "abgabe_titel": "DTK100 - Download - Einzeldownload",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk100/meta/kml/kachelung.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 40km x 40km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk100",
+      "produkt_titel": "Digitale Topographische Karte 1:100.000 (DTK100)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:100.000 (DTK100) beinhaltet Straßen, Wege, Bahnen, Gewässer, Vegetationsflächen, Grenzen, Höhenlinien, Schriften usw., die wegen des kleinen Maßstabes stark reduziert sind. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk100.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk100_download_gemeinde",
+      "abgabe_titel": "DTK100 - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk100/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 40km x 40km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk100",
+      "produkt_titel": "Digitale Topographische Karte 1:100.000 (DTK100)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:100.000 (DTK100) beinhaltet Straßen, Wege, Bahnen, Gewässer, Vegetationsflächen, Grenzen, Höhenlinien, Schriften usw., die wegen des kleinen Maßstabes stark reduziert sind. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk100.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk100_download_landkreis",
+      "abgabe_titel": "DTK100 - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk100/meta/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 40km x 40km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk100",
+      "produkt_titel": "Digitale Topographische Karte 1:100.000 (DTK100)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:100.000 (DTK100) beinhaltet Straßen, Wege, Bahnen, Gewässer, Vegetationsflächen, Grenzen, Höhenlinien, Schriften usw., die wegen des kleinen Maßstabes stark reduziert sind. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk100.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk100_download_komplett",
+      "abgabe_titel": "DTK100 - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dtk/k/dtk100/meta/metalink/09.meta4",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF (LZW)"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "Kachelung 40km x 40km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "ca. 1 GB",
+      "produkt_produktname": "dtk100",
+      "produkt_titel": "Digitale Topographische Karte 1:100.000 (DTK100)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:100.000 (DTK100) beinhaltet Straßen, Wege, Bahnen, Gewässer, Vegetationsflächen, Grenzen, Höhenlinien, Schriften usw., die wegen des kleinen Maßstabes stark reduziert sind. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk100.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk100_wms",
+      "abgabe_titel": "DTK100 - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS DTK100",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dtk/v1/dtk100?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_tk100",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk100",
+      "produkt_titel": "Digitale Topographische Karte 1:100.000 (DTK100)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:100.000 (DTK100) beinhaltet Straßen, Wege, Bahnen, Gewässer, Vegetationsflächen, Grenzen, Höhenlinien, Schriften usw., die wegen des kleinen Maßstabes stark reduziert sind. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk100.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk100_wmts",
+      "abgabe_titel": "DTK100 - Service - WMTS",
+      "abgabe_beschreibung": "Informationen zum WMTS Geobasisdaten Bayern - die DTK100 ist Bestandteil des Layers \"Topographische Karten Bayern\"",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk100",
+      "produkt_titel": "Digitale Topographische Karte 1:100.000 (DTK100)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:100.000 (DTK100) beinhaltet Straßen, Wege, Bahnen, Gewässer, Vegetationsflächen, Grenzen, Höhenlinien, Schriften usw., die wegen des kleinen Maßstabes stark reduziert sind. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk100.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk500_download_tif",
+      "abgabe_titel": "DTK500 - Download - TIF",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/dtk500/tif/dtk500_tif.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtk.html",
+      "abgabe_datenmenge": "ca. 40 MB",
+      "produkt_produktname": "dtk500",
+      "produkt_titel": "Digitale Topographische Karte 1:500.000 (DTK500)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:500 000 (DTK500) ist eine kartographisch generalisierte Übersichtskarte im Maßstab 1:500 000. Die DTK500 beinhaltet (wegen des sehr kleinen Maßstabes sehr stark reduziert) Straßen, Bahnen, Gewässer, Waldflächen, Siedlungsflächen oder Ortssymbole, Grenzen, Schriften usw.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk500.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk500_wms",
+      "abgabe_titel": "DTK500 - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS DTK500",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dtk/v1/dtk500?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_uk500",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk500",
+      "produkt_titel": "Digitale Topographische Karte 1:500.000 (DTK500)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:500 000 (DTK500) ist eine kartographisch generalisierte Übersichtskarte im Maßstab 1:500 000. Die DTK500 beinhaltet (wegen des sehr kleinen Maßstabes sehr stark reduziert) Straßen, Bahnen, Gewässer, Waldflächen, Siedlungsflächen oder Ortssymbole, Grenzen, Schriften usw.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk500.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk500_wmts",
+      "abgabe_titel": "DTK500 - Service - WMTS",
+      "abgabe_beschreibung": "Informationen zum WMTS Geobasisdaten Bayern - die DTK500 ist Bestandteil des Layers \"Topographische Karten Bayern\"",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dtk500",
+      "produkt_titel": "Digitale Topographische Karte 1:500.000 (DTK500)",
+      "produkt_beschreibung": "Die Digitale Topographische Karte 1:500 000 (DTK500) ist eine kartographisch generalisierte Übersichtskarte im Maßstab 1:500 000. Die DTK500 beinhaltet (wegen des sehr kleinen Maßstabes sehr stark reduziert) Straßen, Bahnen, Gewässer, Waldflächen, Siedlungsflächen oder Ortssymbole, Grenzen, Schriften usw.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtk500.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk50_vektor_download_komplett_qgis",
+      "abgabe_titel": "DTK50 Vektor - Download - Komplettdatensatz GeoPackage",
+      "abgabe_beschreibung": "DTK50 Vektor liegt als bayernweite Geopackage Datei vor. Für eine kartographisch aufbereitete Darstellung der Daten steht Ihnen im Download-Paket eine QGIS-Projektdatei zur Verfügung.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/dtkvektor/dtk50/DTK50_Vektor_QGIS.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOPACKAGE"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtkvektor.html",
+      "abgabe_datenmenge": "ca. 1,4 GB",
+      "produkt_produktname": "dtkvektor",
+      "produkt_titel": "Digitale Topographische Karte Vektor (DTK Vektor)",
+      "produkt_beschreibung": "Für alle, die eine eigene Karte erstellen möchten, ist die DTK Vektor genau das Richtige. Für eine regionale Karte empfehlen wir die DTK50 Vektor (Maßstab 1:50 000) und für eine bayernweite Karte die DTK500 Vektor (Maßstab1:500 000). Die Inhalte der jeweiligen Produkte sind an deren Maßstäbe bezüglich Generalisierung und Darstellung angepasst.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtkvektor.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk50_vektor_download_komplett_arcgispro",
+      "abgabe_titel": "DTK50 Vektor - Download - Komplettdatensatz Geodatabase",
+      "abgabe_beschreibung": "DTK50 Vektor liegt als bayernweite Geodatabase Datei vor. Für eine kartographisch aufbereitete Darstellung der Daten steht Ihnen im Download-Paket eine ArcGIS Pro-Projektdatei zur Verfügung.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/dtkvektor/dtk50/DTK50_Vektor_ArcGIS_Pro.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "ZIP"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtkvektor.html",
+      "abgabe_datenmenge": "ca. 1 GB",
+      "produkt_produktname": "dtkvektor",
+      "produkt_titel": "Digitale Topographische Karte Vektor (DTK Vektor)",
+      "produkt_beschreibung": "Für alle, die eine eigene Karte erstellen möchten, ist die DTK Vektor genau das Richtige. Für eine regionale Karte empfehlen wir die DTK50 Vektor (Maßstab 1:50 000) und für eine bayernweite Karte die DTK500 Vektor (Maßstab1:500 000). Die Inhalte der jeweiligen Produkte sind an deren Maßstäbe bezüglich Generalisierung und Darstellung angepasst.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtkvektor.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk500_vektor_download_komplett_qgis",
+      "abgabe_titel": "DTK500 Vektor - Download - Komplettdatensatz GeoPackage",
+      "abgabe_beschreibung": "DTK500 Vektor liegt als bayernweite Geopackage Datei vor. Für eine kartographisch aufbereitete Darstellung der Daten steht Ihnen im Download-Paket eine QGIS-Projektdatei zur Verfügung. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/dtkvektor/dtk500/DTK500_Vektor_QGIS.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOPACKAGE"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtkvektor.html",
+      "abgabe_datenmenge": "ca. 19 MB",
+      "produkt_produktname": "dtkvektor",
+      "produkt_titel": "Digitale Topographische Karte Vektor (DTK Vektor)",
+      "produkt_beschreibung": "Für alle, die eine eigene Karte erstellen möchten, ist die DTK Vektor genau das Richtige. Für eine regionale Karte empfehlen wir die DTK50 Vektor (Maßstab 1:50 000) und für eine bayernweite Karte die DTK500 Vektor (Maßstab1:500 000). Die Inhalte der jeweiligen Produkte sind an deren Maßstäbe bezüglich Generalisierung und Darstellung angepasst.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtkvektor.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dtk500_vektor_download_komplett_arcgispro",
+      "abgabe_titel": "DTK500 Vektor - Download - Komplettdatensatz Geodatabase",
+      "abgabe_beschreibung": "DTK500 Vektor liegt als bayernweite Geodatabase Datei vor. Für eine kartographisch aufbereitete Darstellung der Daten steht Ihnen im Download-Paket eine ArcGIS Pro-Projektdatei zur Verfügung.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/dtkvektor/dtk500/DTK500_Vektor_ArcGIS_Pro.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "ZIP"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dtkvektor.html",
+      "abgabe_datenmenge": "ca. 7 MB",
+      "produkt_produktname": "dtkvektor",
+      "produkt_titel": "Digitale Topographische Karte Vektor (DTK Vektor)",
+      "produkt_beschreibung": "Für alle, die eine eigene Karte erstellen möchten, ist die DTK Vektor genau das Richtige. Für eine regionale Karte empfehlen wir die DTK50 Vektor (Maßstab 1:50 000) und für eine bayernweite Karte die DTK500 Vektor (Maßstab1:500 000). Die Inhalte der jeweiligen Produkte sind an deren Maßstäbe bezüglich Generalisierung und Darstellung angepasst.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dtkvektor.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "tk2000_download_pdf_n",
+      "abgabe_titel": "ÜK2000 - Download - PDF - Normalausgabe",
+      "abgabe_beschreibung": "Normalausgabe mit physischer Darstellung Bayerns, Maßstab 1:2 Mio.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/tk2000/pdf/tk2000_bayern_n.pdf",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "PDF"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 5 MB",
+      "produkt_produktname": "tk2000",
+      "produkt_titel": "Übersichtskarte Bayern 1:2 Mio (ÜK2000)",
+      "produkt_beschreibung": "Die ÜK2000 gibt das gesamte Staatsgebiet auf einer DIN-A4-Seite wieder. Verkehrsnetz, Ortschaften, Gewässer, Grenzen und Namen sind übersichtlich eingetragen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_tk2000.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "tk2000_download_pdf_v",
+      "abgabe_titel": "ÜK2000 - Download - PDF - Verwaltungsausgabe",
+      "abgabe_beschreibung": "Verwaltungsausgabe Bayerns, Maßstab 1:2 Mio.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/tk2000/pdf/tk2000_bayern_v.pdf",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "PDF"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 2 MB",
+      "produkt_produktname": "tk2000",
+      "produkt_titel": "Übersichtskarte Bayern 1:2 Mio (ÜK2000)",
+      "produkt_beschreibung": "Die ÜK2000 gibt das gesamte Staatsgebiet auf einer DIN-A4-Seite wieder. Verkehrsnetz, Ortschaften, Gewässer, Grenzen und Namen sind übersichtlich eingetragen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_tk2000.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "tk2000_download_pdf_v",
+      "abgabe_titel": "ÜK2000 - Download - PDF - mit Amtsbezirken",
+      "abgabe_beschreibung": "Ausgabe mit den Amtsbezirken der Ämter für Digitalisierung, Breitband und Vermessung, Maßstab 1:2 Mio. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/tk2000/pdf/tk2000_bayern_a.pdf",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "PDF"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 6 MB",
+      "produkt_produktname": "tk2000",
+      "produkt_titel": "Übersichtskarte Bayern 1:2 Mio (ÜK2000)",
+      "produkt_beschreibung": "Die ÜK2000 gibt das gesamte Staatsgebiet auf einer DIN-A4-Seite wieder. Verkehrsnetz, Ortschaften, Gewässer, Grenzen und Namen sind übersichtlich eingetragen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_tk2000.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "verwaltung_download_komplett",
+      "abgabe_titel": "ALKIS® Verwaltungsgebiete - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/4/verwaltung/alkis-verwaltung.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "SHAPE"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://geodaten.bayern.de/odd/m/3/pdf/hinweise_daten_verwaltungsgebiete_download.pdf",
+      "abgabe_datenmenge": "ca. 130 MB",
+      "produkt_produktname": "verwaltung",
+      "produkt_titel": "ALKIS®-Verwaltungsgebiete",
+      "produkt_beschreibung": "Die Grenzverläufe der Gemeinde-, Landkreis- und Regierungsbezirksgrenzen sowie der Landesgrenze werden aus den Daten des Amtlichen Liegenschaftskatasterinformationssystems (ALKIS®) abgeleitet und sind somit parzellenscharf.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_verwaltung.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "katasterbezirk_download_komplett",
+      "abgabe_titel": "ALKIS® Katasterbezirke - Download - Komplettdatensatz",
+      "abgabe_beschreibung": "Download der ALKIS®-Katasterbezirke für ganz Bayern.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/4/verwaltung/alkis-katasterbezirk.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "SHAPE"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://geodaten.bayern.de/odd/m/3/pdf/hinweise_daten_katasterbezirke_download.pdf",
+      "abgabe_datenmenge": "ca. 50 MB",
+      "produkt_produktname": "verwaltung",
+      "produkt_titel": "ALKIS®-Verwaltungsgebiete",
+      "produkt_beschreibung": "Die Grenzverläufe der Gemeinde-, Landkreis- und Regierungsbezirksgrenzen sowie der Landesgrenze werden aus den Daten des Amtlichen Liegenschaftskatasterinformationssystems (ALKIS®) abgeleitet und sind somit parzellenscharf.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_verwaltung.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "verwaltung_alkis_wms",
+      "abgabe_titel": "ALKIS® Verwaltungsgrenzen - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS ALKIS®-Verwaltungsgrenzen",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/alkis/v1/verwaltungsgrenzen?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG"
+      ],
+      "abgabe_datenaktualitaet": "täglich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_verw",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "verwaltung",
+      "produkt_titel": "ALKIS®-Verwaltungsgebiete",
+      "produkt_beschreibung": "Die Grenzverläufe der Gemeinde-, Landkreis- und Regierungsbezirksgrenzen sowie der Landesgrenze werden aus den Daten des Amtlichen Liegenschaftskatasterinformationssystems (ALKIS®) abgeleitet und sind somit parzellenscharf.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_verwaltung.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "nutzung_download_landkreis",
+      "abgabe_titel": "TN - Download - Landkreis",
+      "abgabe_beschreibung": "Download der Vektordaten der Tatsächlichen Nutzung als Shape-Zip-Datei für einen Landkreis.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/4/tn/lkr/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "SHAPE"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "Landkreis",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://geodaten.bayern.de/odd/m/3/pdf/hinweise_daten_tn_download.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "tatsaechlichenutzung",
+      "produkt_titel": "ALKIS®-Tatsächliche Nutzung (TN)",
+      "produkt_beschreibung": "Die Tatsächliche Nutzung (TN) ist Bestandteil von ALKIS® und beschreibt die Nutzung der Erdoberfläche in vier Hauptgruppen (Siedlung, Verkehr, Vegetation und Gewässer). Die Unterteilung dieser Hauptgruppen in fast 140 unterschiedliche Nutzungsarten wie z.B. Wohnbaufläche, Straßenverkehr, Landwirtschaft oder Fließgewässer ermöglicht detaillierte Auswertungen und Analysen zur Nutzung der Erdoberfläche.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_nutzung.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "nutzung_download_geopackage",
+      "abgabe_titel": "TN - Download - Komplettdatensatz GeoPackage",
+      "abgabe_beschreibung": "Download der Vektordaten der Tatsächlichen Nutzung als GeoPackage-Datei für ganz Bayern.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/tn/Nutzung_kreis.gpkg",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOPACKAGE"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 5 GB",
+      "produkt_produktname": "tatsaechlichenutzung",
+      "produkt_titel": "ALKIS®-Tatsächliche Nutzung (TN)",
+      "produkt_beschreibung": "Die Tatsächliche Nutzung (TN) ist Bestandteil von ALKIS® und beschreibt die Nutzung der Erdoberfläche in vier Hauptgruppen (Siedlung, Verkehr, Vegetation und Gewässer). Die Unterteilung dieser Hauptgruppen in fast 140 unterschiedliche Nutzungsarten wie z.B. Wohnbaufläche, Straßenverkehr, Landwirtschaft oder Fließgewässer ermöglicht detaillierte Auswertungen und Analysen zur Nutzung der Erdoberfläche.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_nutzung.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "nutzung_wms",
+      "abgabe_titel": "TN - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Tatsächliche Nutzung",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/alkis/v1/tn?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "täglich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_tn",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "tatsaechlichenutzung",
+      "produkt_titel": "ALKIS®-Tatsächliche Nutzung (TN)",
+      "produkt_beschreibung": "Die Tatsächliche Nutzung (TN) ist Bestandteil von ALKIS® und beschreibt die Nutzung der Erdoberfläche in vier Hauptgruppen (Siedlung, Verkehr, Vegetation und Gewässer). Die Unterteilung dieser Hauptgruppen in fast 140 unterschiedliche Nutzungsarten wie z.B. Wohnbaufläche, Straßenverkehr, Landwirtschaft oder Fließgewässer ermöglicht detaillierte Auswertungen und Analysen zur Nutzung der Erdoberfläche.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_nutzung.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "atkis_download_nas_712",
+      "abgabe_titel": "ATKIS® Basis-DLM - Download - Komplettdatensatz NAS gemäß GeoInfoDok 7.1.2",
+      "abgabe_beschreibung": "Download der Daten aus dem ATKIS® Basis-DLM als NAS-Datei für ganz Bayern.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/basisdlm/nas/nas_712.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "NAS"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/produkte/landschaftsinformationen/landschaftsmodell.html",
+      "abgabe_datenmenge": "ca. 2 GB",
+      "produkt_produktname": "atkis_basis_dlm",
+      "produkt_titel": "ATKIS® Basis-DLM",
+      "produkt_beschreibung": "Im ATKIS® digitalen Basis-Landschaftsmodell (Basis-DLM) wird die Erdoberfläche nach topographischen Gesichtspunkten modelliert und abgebildet. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_atkis_basisdlm.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "atkis_download_geopackage_712",
+      "abgabe_titel": "ATKIS® Basis-DLM plus - Download - Komplettsatz GeoPackage gemäß GeoInfoDok 7.1.2 mit bayerischen Erweiterungen",
+      "abgabe_beschreibung": "Das Produkt ATKIS® Basis-DLM plus im Format GeoPackage entspricht dem AAA-Anwendungsschema 7.1.2 mit einer vereinfachten Datenstruktur und enthält zusätzliche Objektarten bzw. ergänzende Attribute (u.a. alle in Bayern ausgeschilderten Freizeitwege, Einbahnstraßen, Oberflächenbeschaffenheit bei allen Verkehrswegen). Die QGIS-Projektdatei beinhaltet eine einfache Symbolisierung und lädt die GeoPackage-Datei automatisch ein.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/basisdlm/plus/by_basisdlm_plus.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOPACKAGE"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_atkis_basisdlm_plus.html",
+      "abgabe_datenmenge": "ca. 1,5 GB",
+      "produkt_produktname": "atkis_basis_dlm",
+      "produkt_titel": "ATKIS® Basis-DLM",
+      "produkt_beschreibung": "Im ATKIS® digitalen Basis-Landschaftsmodell (Basis-DLM) wird die Erdoberfläche nach topographischen Gesichtspunkten modelliert und abgebildet. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_atkis_basisdlm.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "atkis_download_shape",
+      "abgabe_titel": "ATKIS® Basis-DLM - Download - Komplettdatensatz SHAPE gemäß GeoInfoDok 7.1.2",
+      "abgabe_beschreibung": "Download der Daten aus dem ATKIS® Basis-DLM als Shape-Zip-Datei für ganz Bayern.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/basisdlm/bkg_shape/bkg_shape_712.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "SHAPE"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/produkte/landschaftsinformationen/landschaftsmodell.html",
+      "abgabe_datenmenge": "ca. 1,5 GB",
+      "produkt_produktname": "atkis_basis_dlm",
+      "produkt_titel": "ATKIS® Basis-DLM",
+      "produkt_beschreibung": "Im ATKIS® digitalen Basis-Landschaftsmodell (Basis-DLM) wird die Erdoberfläche nach topographischen Gesichtspunkten modelliert und abgebildet. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_atkis_basisdlm.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "atkis_wfs",
+      "abgabe_titel": "ATKIS® Basis-DLM – Service – WFS",
+      "abgabe_beschreibung": "Informationen zum WFS ATKIS® Basis-DLM AAA-Modell-basiert",
+      "abgabe_link": "https://geoservices.bayern.de/wfs/v1/ogc_atkis_basisdlm.cgi?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "NAS"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wfs_atkis",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "atkis_basis_dlm",
+      "produkt_titel": "ATKIS® Basis-DLM",
+      "produkt_beschreibung": "Im ATKIS® digitalen Basis-Landschaftsmodell (Basis-DLM) wird die Erdoberfläche nach topographischen Gesichtspunkten modelliert und abgebildet. Die flächendeckende Aktualität der Daten wird durch eine systematische jährliche Nachführung gewährleistet. Bedeutende Änderungen erfahren eine höhere Aktualität. Einzelne Baumaßnahmen im Verkehrsbereich werden mit Freigabe in den Datenbestand übernommen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_atkis_basisdlm.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "webkarte_wmts",
+      "abgabe_titel": "Webkarte - Service - WMTS",
+      "abgabe_beschreibung": "Informationen zur Webkarte im WMTS Geobasisdaten Bayern",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG"
+      ],
+      "abgabe_datenaktualitaet": "vierteljährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "webkarte",
+      "produkt_titel": "Webkarte Bayern",
+      "produkt_beschreibung": "Die Webkarte ist für die Darstellung im Internet optimiert und eignet sich hervorragend für die Einbindung in Webapplikationen. Die Daten werden aus dem Amtlichen Topographischen Kartographischen Informationssystem (ATKIS®), der Digitalen Topographischen Karte 1 : 25 000, den Hausumringen und der Gemeindenamendatenbank abgeleitet.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_webkarte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "webkarte_vektor_download_komplett",
+      "abgabe_titel": "Webkarte Vektor Bayern - Download-Paket",
+      "abgabe_beschreibung": "Die Webkarte Vektor Bayern Download ist eine amtliche Webkarte für Bayern im Vector Tiles Format. Das Download-Paket ermöglicht die Bereitstellung der Webkarte als Dienst auf einem eigenen Server. Die Anleitung dazu finden Sie unter \"Hinweise zur Datenabgabe\".",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/webvektor/webkarte_vektor_bayern.tar.gz",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "ZIP"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_webvektor.html",
+      "abgabe_datenmenge": "ca. 2,8 GB",
+      "produkt_produktname": "webkarte",
+      "produkt_titel": "Webkarte Bayern",
+      "produkt_beschreibung": "Die Webkarte ist für die Darstellung im Internet optimiert und eignet sich hervorragend für die Einbindung in Webapplikationen. Die Daten werden aus dem Amtlichen Topographischen Kartographischen Informationssystem (ATKIS®), der Digitalen Topographischen Karte 1 : 25 000, den Hausumringen und der Gemeindenamendatenbank abgeleitet.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_webkarte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "webkarte_vektor",
+      "abgabe_titel": "Webkarte Vektor Bayern - Service – Vector Tiles",
+      "abgabe_beschreibung": "Der Dienst Webkarte Vektor Bayern stellt eine amtliche Webkarte für Bayern im Vector Tiles Format zur Verfügung. Weitere Links zum Vector Tiles-Dienst und Informationen finden Sie auf unserer LDBV Produktseite sowie in den Hinweisen zur Datenabgabe.",
+      "abgabe_link": "https://vtod1.bayernwolke.de/styles/by_style_standard.json",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "GEOJSON"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_webvektor.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "webkarte",
+      "produkt_titel": "Webkarte Bayern",
+      "produkt_beschreibung": "Die Webkarte ist für die Darstellung im Internet optimiert und eignet sich hervorragend für die Einbindung in Webapplikationen. Die Daten werden aus dem Amtlichen Topographischen Kartographischen Informationssystem (ATKIS®), der Digitalen Topographischen Karte 1 : 25 000, den Hausumringen und der Gemeindenamendatenbank abgeleitet.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_webkarte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "parzellarkarte_wms",
+      "abgabe_titel": "Parzellarkarte - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Parzellarkarte",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/alkis/v1/parzellarkarte?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG"
+      ],
+      "abgabe_datenaktualitaet": "täglich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "https://geodatenonline.bayern.de/geodatenonline/seiten/wms_alkis_parzellarkarte",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "parzellarkarte",
+      "produkt_titel": "ALKIS®-Parzellarkarte",
+      "produkt_beschreibung": "Der ALKIS®-Parzellarkarte-WMS ist nach dem Vorbild der ALKIS®-Flurkarte gebaut. Dieser beinhaltet Objekte der Flurkarte (Gebäude, Lagebezeichnungen, TN-Objekte), jedoch keine Flurstücksnummern und keine Grenzzeichen. Zudem werden alle Flurstücksgrenzen einheitlich als durchgezogene Linie dargestellt. Bei der Parzellarkarte erfolgt keine Unterscheidung bezüglich der Lagegenauigkeit der Grenzverläufe. Das Produkt ist zur Maßentnahme nur bedingt geeignet. Wir empfehlen bei Weitergabe von Daten darauf hinzuweisen. Im Zweifelsfall wird empfohlen, die Flurkarte (ALKIS-Daten) beim jeweils zuständigen ADBV oder über unseren Webshop GeodatenOnline anzufordern.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_parzellarkarte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "parzellarkarte_wmts",
+      "abgabe_titel": "Parzellarkarte - Service - WMTS",
+      "abgabe_beschreibung": "Informationen zum WMTS Geobasisdaten Bayern - die ALKIS®-Parzellarkarte steht in den beiden Layern \"Beschriftungen Bayern\" und \"Topographische Karten Bayern\" in den größeren Zoomstufen zur Verfügung.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG"
+      ],
+      "abgabe_datenaktualitaet": "täglich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "parzellarkarte",
+      "produkt_titel": "ALKIS®-Parzellarkarte",
+      "produkt_beschreibung": "Der ALKIS®-Parzellarkarte-WMS ist nach dem Vorbild der ALKIS®-Flurkarte gebaut. Dieser beinhaltet Objekte der Flurkarte (Gebäude, Lagebezeichnungen, TN-Objekte), jedoch keine Flurstücksnummern und keine Grenzzeichen. Zudem werden alle Flurstücksgrenzen einheitlich als durchgezogene Linie dargestellt. Bei der Parzellarkarte erfolgt keine Unterscheidung bezüglich der Lagegenauigkeit der Grenzverläufe. Das Produkt ist zur Maßentnahme nur bedingt geeignet. Wir empfehlen bei Weitergabe von Daten darauf hinzuweisen. Im Zweifelsfall wird empfohlen, die Flurkarte (ALKIS-Daten) beim jeweils zuständigen ADBV oder über unseren Webshop GeodatenOnline anzufordern.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_parzellarkarte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "parzellar_geotiff_download_polygonal",
+      "abgabe_titel": "Parzellarkarte - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/parzellarkarte?data=parzellarkarte&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "täglich",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "parzellarkarte",
+      "produkt_titel": "ALKIS®-Parzellarkarte",
+      "produkt_beschreibung": "Der ALKIS®-Parzellarkarte-WMS ist nach dem Vorbild der ALKIS®-Flurkarte gebaut. Dieser beinhaltet Objekte der Flurkarte (Gebäude, Lagebezeichnungen, TN-Objekte), jedoch keine Flurstücksnummern und keine Grenzzeichen. Zudem werden alle Flurstücksgrenzen einheitlich als durchgezogene Linie dargestellt. Bei der Parzellarkarte erfolgt keine Unterscheidung bezüglich der Lagegenauigkeit der Grenzverläufe. Das Produkt ist zur Maßentnahme nur bedingt geeignet. Wir empfehlen bei Weitergabe von Daten darauf hinzuweisen. Im Zweifelsfall wird empfohlen, die Flurkarte (ALKIS-Daten) beim jeweils zuständigen ADBV oder über unseren Webshop GeodatenOnline anzufordern.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_parzellarkarte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "hausumringe_bezirk",
+      "abgabe_titel": "Hausumringe - Download - Regierungsbezirk",
+      "abgabe_beschreibung": "Abgabe Hausumringe über Auswahl von Regierungsbezirken",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/hausumringe/bezirk/kml/HU_regierungsbezirk.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "SHAPE"
+      ],
+      "abgabe_datenaktualitaet": "vierteljährlich",
+      "abgabe_gebiet": "Regierungsbezirk",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 100 MB pro Regierungsbezirk",
+      "produkt_produktname": "hausumringe",
+      "produkt_titel": "Hausumringe",
+      "produkt_beschreibung": "Bei den Hausumringen handelt es sich um die georeferenzierten Umringpolygone (Vektordaten) der Gebäudegrundrisse des Liegenschaftskatasters.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "Weitere Abgabemöglichkeiten zu diesem Produkt erfragen Sie bitte beim Kundenservice.",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_hauskoordinaten.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_schwimmbad",
+      "abgabe_titel": "Frei- und Strandbäder - Download - KML",
+      "abgabe_beschreibung": "Frei- und Strandbäder als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/schwimmbad.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_freilichtmuseen",
+      "abgabe_titel": "Freilichtmuseen - Download - KML",
+      "abgabe_beschreibung": "Freilichtmuseen als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/freilichtmuseen.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_freizeitpark",
+      "abgabe_titel": "Freizeitparks - Download - KML",
+      "abgabe_beschreibung": "Freizeitparks als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/freizeitpark.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_zoo",
+      "abgabe_titel": "Zoos - Download - KML",
+      "abgabe_beschreibung": "Zoos als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/zoo.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_sommerrodelbahn",
+      "abgabe_titel": "Sommerrodelbahnen - Download - KML",
+      "abgabe_beschreibung": "Sommerrodelbahnen als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/sommerrodelbahn.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_therme",
+      "abgabe_titel": "Thermen und Erlebnisbäder - Download - KML",
+      "abgabe_beschreibung": "Thermen und Erlebnisbäder als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/thermen.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_hallenbad",
+      "abgabe_titel": "Hallenbäder - Download - KML",
+      "abgabe_beschreibung": "Hallenbäder als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/hallenbad.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_eislaufsport",
+      "abgabe_titel": "Eislaufsport - Download - KML",
+      "abgabe_beschreibung": "Eislaufsport als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/eislaufsport.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "freizeit_winterrodelbahnen",
+      "abgabe_titel": "Winterrodelbahnen - Download - KML",
+      "abgabe_beschreibung": "Winterrodelbahnen als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitthemen/kml/rodelbahnen.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "ETRS89 (EPSG:4258)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_freizeit",
+      "produkt_titel": "Freizeitthemen",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung bietet Themen aus dem Freizeitbereich an. Diese stehen auch im BayernAtlas zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_freizeit.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "referenzpunkte_kml",
+      "abgabe_titel": "Geodätische Referenzpunkte - Download - KML",
+      "abgabe_beschreibung": "Geodätische Referenzpunkte als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/referenzpunkte/referenzpunkte.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "halbjährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 50 KB",
+      "produkt_produktname": "bvv_referenzpunkte",
+      "produkt_titel": "Geodätische Referenzpunkte",
+      "produkt_beschreibung": "Geodätische Referenzpunkte dienen zur Überprüfung von GPS- bzw. GNSS-Empfängern.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_referenzpunkte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "referenzpunkte_kml",
+      "abgabe_titel": "Mittelpunkte - Download - KML",
+      "abgabe_beschreibung": "Mittelpunkte als KML",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/mittelpunkte/mittelpunkte.kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "KML"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 50 KB",
+      "produkt_produktname": "bvv_mittelpunkte",
+      "produkt_titel": "Mittelpunkte",
+      "produkt_beschreibung": "Die Bayerische Vermessungsverwaltung hat von allen Landkreisen und Regierungsbezirken die Mittelpunkte nach der Schwerpunktmethode bestimmt.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_mittelpunkte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "radwege_shape",
+      "abgabe_titel": "Radwege - Download - Shape",
+      "abgabe_beschreibung": "Radwege im Shape-Format",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitwege/radwege/shape/radwege_shape.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "SHAPE"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 42 MB",
+      "produkt_produktname": "bvv_radwege",
+      "produkt_titel": "Radwege",
+      "produkt_beschreibung": "Zu den Radwegen zählen alle örtlich beschilderten Rad- und Mountainbikewege in Bayern. Nicht enthalten sind Radwege im Sinne der Straßenverkehrsordnung (StVO). Die Bereitstellung erfolgt für die Landesfläche Bayerns, d. h. überregionale Radwanderwege enden an der Bayerischen Landesgrenze.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_radwege.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "radwege_gpx",
+      "abgabe_titel": "Radwege - Download - GPX",
+      "abgabe_beschreibung": "Ausgewählte Radwege im GPX-Format",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitwege/radwege/gpx/radwege_gpx.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GPX"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 3 MB",
+      "produkt_produktname": "bvv_radwege",
+      "produkt_titel": "Radwege",
+      "produkt_beschreibung": "Zu den Radwegen zählen alle örtlich beschilderten Rad- und Mountainbikewege in Bayern. Nicht enthalten sind Radwege im Sinne der Straßenverkehrsordnung (StVO). Die Bereitstellung erfolgt für die Landesfläche Bayerns, d. h. überregionale Radwanderwege enden an der Bayerischen Landesgrenze.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_radwege.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "radwege_wms",
+      "abgabe_titel": "Freizeitwege - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Freizeitwege",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/atkis/v1/freizeitwege?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_fzw",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "bvv_radwege",
+      "produkt_titel": "Radwege",
+      "produkt_beschreibung": "Zu den Radwegen zählen alle örtlich beschilderten Rad- und Mountainbikewege in Bayern. Nicht enthalten sind Radwege im Sinne der Straßenverkehrsordnung (StVO). Die Bereitstellung erfolgt für die Landesfläche Bayerns, d. h. überregionale Radwanderwege enden an der Bayerischen Landesgrenze.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_radwege.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "bayernnetz_shape",
+      "abgabe_titel": "Bayernnetz für Radler - Download - Shape",
+      "abgabe_beschreibung": "Bayernnetz für Radler im Shape-Format",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitwege/bayernnetzradler/shape/bayernnetzradler_shape.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "SHAPE"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 3 MB",
+      "produkt_produktname": "bvv_bayernnetzradler",
+      "produkt_titel": "Bayernnetz für Radler",
+      "produkt_beschreibung": "Dieser Datensatz beinhaltet alle örtlich beschilderten Radwege, die dem Bayernnetz für Radler (BfR) angehören. Das Bayernnetz für Radler ist ein landesweites Radverkehrsnetz des Freistaats Bayern mit derzeit 123 benannten Fernradrouten mit einer Länge von ca. 9.000 km, das in einem Gemeinschaftsprojekt zwischen dem Staatsministerium des Innern, für Bau und Verkehr und dem Bayerischen Staatsministerium der Finanzen und für Heimat gepflegt und dokumentiert wird.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_bayernnetzradler.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "bayernnetz_gpx",
+      "abgabe_titel": "Bayernnetz für Radler - Download - GPX",
+      "abgabe_beschreibung": "Bayernnetz für Radler im GPX-Format",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitwege/bayernnetzradler/gpx/bayernnetzradler_gpx.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GPX"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 1 MB",
+      "produkt_produktname": "bvv_bayernnetzradler",
+      "produkt_titel": "Bayernnetz für Radler",
+      "produkt_beschreibung": "Dieser Datensatz beinhaltet alle örtlich beschilderten Radwege, die dem Bayernnetz für Radler (BfR) angehören. Das Bayernnetz für Radler ist ein landesweites Radverkehrsnetz des Freistaats Bayern mit derzeit 123 benannten Fernradrouten mit einer Länge von ca. 9.000 km, das in einem Gemeinschaftsprojekt zwischen dem Staatsministerium des Innern, für Bau und Verkehr und dem Bayerischen Staatsministerium der Finanzen und für Heimat gepflegt und dokumentiert wird.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_bayernnetzradler.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "bayernnetz_wms",
+      "abgabe_titel": "Freizeitwege - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Freizeitwege",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/atkis/v1/freizeitwege?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_fzw",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "bvv_bayernnetzradler",
+      "produkt_titel": "Bayernnetz für Radler",
+      "produkt_beschreibung": "Dieser Datensatz beinhaltet alle örtlich beschilderten Radwege, die dem Bayernnetz für Radler (BfR) angehören. Das Bayernnetz für Radler ist ein landesweites Radverkehrsnetz des Freistaats Bayern mit derzeit 123 benannten Fernradrouten mit einer Länge von ca. 9.000 km, das in einem Gemeinschaftsprojekt zwischen dem Staatsministerium des Innern, für Bau und Verkehr und dem Bayerischen Staatsministerium der Finanzen und für Heimat gepflegt und dokumentiert wird.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_bayernnetzradler.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "wanderwege_shape",
+      "abgabe_titel": "Wanderwege - Download - Shape",
+      "abgabe_beschreibung": "Wanderwege im Shape-Format",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitwege/wanderwege/shape/wanderwege_shape.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "SHAPE"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 55 MB",
+      "produkt_produktname": "bvv_wanderwege",
+      "produkt_titel": "Wanderwege",
+      "produkt_beschreibung": "Zu den Wanderwegen zählen alle örtlich beschilderten Wanderwege in Bayern. Die Bereitstellung erfolgt für die Landesfläche Bayerns, d. h. überregionale Wanderwege enden an der Bayerischen Landesgrenze.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_wanderwege.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "wanderwege_gpx",
+      "abgabe_titel": "Wanderwege - Download - GPX",
+      "abgabe_beschreibung": "Ausgewählte Wanderwege im GPX-Format",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/freizeitwege/wanderwege/gpx/wanderwege_gpx.zip",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GPX"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "ca. 4 MB",
+      "produkt_produktname": "bvv_wanderwege",
+      "produkt_titel": "Wanderwege",
+      "produkt_beschreibung": "Zu den Wanderwegen zählen alle örtlich beschilderten Wanderwege in Bayern. Die Bereitstellung erfolgt für die Landesfläche Bayerns, d. h. überregionale Wanderwege enden an der Bayerischen Landesgrenze.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_wanderwege.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "wanderwege_wms",
+      "abgabe_titel": "Freizeitwege - Service - WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Freizeitwege",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/atkis/v1/freizeitwege?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "monatlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_fzw",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "bvv_wanderwege",
+      "produkt_titel": "Wanderwege",
+      "produkt_beschreibung": "Zu den Wanderwegen zählen alle örtlich beschilderten Wanderwege in Bayern. Die Bereitstellung erfolgt für die Landesfläche Bayerns, d. h. überregionale Wanderwege enden an der Bayerischen Landesgrenze.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_wanderwege.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "laserpunkte_laz_einzel",
+      "abgabe_titel": "Laserpunkte - Download - Kachel 1km x 1km",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/grid/v1/opendatagrid?title=Opendata_Auswahl_Laserdaten&layers=laser&service=wms",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "LAZ"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/mam/ldbv/dateien/laserdaten_punktklassenbeschreibung.pdf",
+      "abgabe_datenmenge": "bis zu 1 GB pro Kachel",
+      "produkt_produktname": "laserdaten",
+      "produkt_titel": "Laserdaten",
+      "produkt_beschreibung": "Bei der Befliegung mit einem Laserscanner wird die Geländeoberfläche mit einem Laserstrahl abgetastet. Der Laserstrahl kann einfach oder mehrfach reflektiert werden. Eine mehrfache Reflektion findet z.B. in Bäumen statt. Die erste Reflektion wird First-Pulse genannt, die letzte Last-Pulse. Für jede Reflektion (Messpunkt) werden 3D-Koordinaten berechnet. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_laserdaten.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "laserpunkte_download_polygonal",
+      "abgabe_titel": "Laserpunkte - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/laser?data=laser&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "LAZ"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/mam/ldbv/dateien/laserdaten_punktklassenbeschreibung.pdf",
+      "abgabe_datenmenge": "bis zu 1 GB pro Kachel",
+      "produkt_produktname": "laserdaten",
+      "produkt_titel": "Laserdaten",
+      "produkt_beschreibung": "Bei der Befliegung mit einem Laserscanner wird die Geländeoberfläche mit einem Laserstrahl abgetastet. Der Laserstrahl kann einfach oder mehrfach reflektiert werden. Eine mehrfache Reflektion findet z.B. in Bäumen statt. Die erste Reflektion wird First-Pulse genannt, die letzte Last-Pulse. Für jede Reflektion (Messpunkt) werden 3D-Koordinaten berechnet. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_laserdaten.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "laserpunkte_laz_gemeinde",
+      "abgabe_titel": "Laserpunkte - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/laser/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "LAZ"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/mam/ldbv/dateien/laserdaten_punktklassenbeschreibung.pdf",
+      "abgabe_datenmenge": "bis zu 100 GB pro Gemeinde",
+      "produkt_produktname": "laserdaten",
+      "produkt_titel": "Laserdaten",
+      "produkt_beschreibung": "Bei der Befliegung mit einem Laserscanner wird die Geländeoberfläche mit einem Laserstrahl abgetastet. Der Laserstrahl kann einfach oder mehrfach reflektiert werden. Eine mehrfache Reflektion findet z.B. in Bäumen statt. Die erste Reflektion wird First-Pulse genannt, die letzte Last-Pulse. Für jede Reflektion (Messpunkt) werden 3D-Koordinaten berechnet. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_laserdaten.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "gelaenderelief_wms",
+      "abgabe_titel": "Geländerelief – Service – WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Geländerelief",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dgm/v1/relief?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_schumm",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "gelaenderelief",
+      "produkt_titel": "Geländerelief",
+      "produkt_beschreibung": "Bei einem Geländerelief (Schummerung) wird das Gelände als Grauwertbild dargestellt. Das Schummerungsbild macht die Geländeformen anschaulich und zeigt v.a. Talverläufe, Einschnitte und Dämme plastisch.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_gelaenderelief.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "gelaenderelief_geotiff_polygonal",
+      "abgabe_titel": "Geländerelief - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/relief?data=relief&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "gelaenderelief",
+      "produkt_titel": "Geländerelief",
+      "produkt_beschreibung": "Bei einem Geländerelief (Schummerung) wird das Gelände als Grauwertbild dargestellt. Das Schummerungsbild macht die Geländeformen anschaulich und zeigt v.a. Talverläufe, Einschnitte und Dämme plastisch.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_gelaenderelief.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "gelaenderelief_rest",
+      "abgabe_titel": "Höhendienst – RESTful-Webservice",
+      "abgabe_beschreibung": "Informationen zum Höhendienst ",
+      "abgabe_link": "https://geoservices.bayern.de/swagger/?urls.primaryName=Höhendienst+V1",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "JSON"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)",
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "https://geodatenonline.bayern.de/geodatenonline/seiten/dienste/rest_hoehe.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "gelaenderelief",
+      "produkt_titel": "Geländerelief",
+      "produkt_beschreibung": "Bei einem Geländerelief (Schummerung) wird das Gelände als Grauwertbild dargestellt. Das Schummerungsbild macht die Geländeformen anschaulich und zeigt v.a. Talverläufe, Einschnitte und Dämme plastisch.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_gelaenderelief.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "hoehenlinien_wms",
+      "abgabe_titel": "Höhenlinien – Service – WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Höhenlinien",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dgm/v1/hl?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dhk",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "hoehenlinien",
+      "produkt_titel": "Höhenlinien",
+      "produkt_beschreibung": "Die Höhenlinien werden aus den Daten des Digitalen Geländemodells (DGM5) direkt abgeleitet.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_hoehenlinien.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "hoehenlinien_geotiff_download_polygonal",
+      "abgabe_titel": "Höhenlinien - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/hl?data=hl&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "hoehenlinien",
+      "produkt_titel": "Höhenlinien",
+      "produkt_beschreibung": "Die Höhenlinien werden aus den Daten des Digitalen Geländemodells (DGM5) direkt abgeleitet.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_hoehenlinien.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "hoehenlinien_rest",
+      "abgabe_titel": "Höhendienst – RESTful-Webservice",
+      "abgabe_beschreibung": "Informationen zum Höhendienst ",
+      "abgabe_link": "https://geoservices.bayern.de/swagger/?urls.primaryName=Höhendienst+V1",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "JSON"
+      ],
+      "abgabe_datenaktualitaet": "wöchentlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)",
+        "WGS84 (EPSG:4326)"
+      ],
+      "abgabe_datenhinweise": "https://geodatenonline.bayern.de/geodatenonline/seiten/dienste/rest_hoehe.html",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "hoehenlinien",
+      "produkt_titel": "Höhenlinien",
+      "produkt_beschreibung": "Die Höhenlinien werden aus den Daten des Digitalen Geländemodells (DGM5) direkt abgeleitet.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_hoehenlinien.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "tk50_download_einzel_pdf",
+      "abgabe_titel": "TK50 – PDF - Download – Einzeldownload",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/tkpdf/meta/kml/tkpdf_50.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "PDF"
+      ],
+      "abgabe_datenaktualitaet": "produktspezifisch",
+      "abgabe_gebiet": "TK-Blattschnitt",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "tk50_tk100",
+      "produkt_titel": "Topographische Karten TK50/TK100",
+      "produkt_beschreibung": "Die Topographischen Karten TK50 und TK100 sind zivilmilitärische Ausgaben mit einer dreisprachigen Legende, einem Koordinatengitter, einem Kartenfalttitel und weiteren Informationen zur Orientierung im Gelände. Die Aktualität der Daten (Ausgabejahr) kann deutlich von den blattschnittfreien Produkten DTK50 und DTK100 abweichen. Es werden nur die TK-Blätter abgegeben, für die Bayern zuständig ist.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_tk50_tk100.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "tk100_download_einzel_pdf",
+      "abgabe_titel": "TK100 – PDF - Download – Einzeldownload",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/2/tkpdf/meta/kml/tkpdf100.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "PDF"
+      ],
+      "abgabe_datenaktualitaet": "produktspezifisch",
+      "abgabe_gebiet": "TK-Blattschnitt",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "tk50_tk100",
+      "produkt_titel": "Topographische Karten TK50/TK100",
+      "produkt_beschreibung": "Die Topographischen Karten TK50 und TK100 sind zivilmilitärische Ausgaben mit einer dreisprachigen Legende, einem Koordinatengitter, einem Kartenfalttitel und weiteren Informationen zur Orientierung im Gelände. Die Aktualität der Daten (Ausgabejahr) kann deutlich von den blattschnittfreien Produkten DTK50 und DTK100 abweichen. Es werden nur die TK-Blätter abgegeben, für die Bayern zuständig ist.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_tk50_tk100.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop20_download_einzel",
+      "abgabe_titel": "DOP20 RGB - Download - Kachel 1km x 1km",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/grid/v1/opendatagrid?title=Opendata_Auswahl_DOP20&layers=dop20&service=wms",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "ca. 50 MB pro Kachel",
+      "produkt_produktname": "dop20rgb",
+      "produkt_titel": "Digitales Orthophoto RGB 20cm (DOP20 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop20_rgb_download_polygonal",
+      "abgabe_titel": "DOP20 - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit, Datensätze für eine polygonale Auswahl über Metalink (.meta4) herunterzuladen. Bei kleinräumigen Gebieten ist auch der direkte Download der Daten als zip-Datei möglich. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/dop20rgb?data=dop20rgb&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "ca. 20 MB pro Kachel",
+      "produkt_produktname": "dop20rgb",
+      "produkt_titel": "Digitales Orthophoto RGB 20cm (DOP20 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop20_download_gemeinde",
+      "abgabe_titel": "DOP20 RGB- Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dop20/meta/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "bis 24 GB pro Gemeinde",
+      "produkt_produktname": "dop20rgb",
+      "produkt_titel": "Digitales Orthophoto RGB 20cm (DOP20 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop20_download_landkreis",
+      "abgabe_titel": "DOP20 RGB - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet Fachanwendern die Möglichkeit, große Datensätze über Metalink (.meta4) herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dop20/meta/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "bis 126 GB pro Landkreis",
+      "produkt_produktname": "dop20rgb",
+      "produkt_titel": "Digitales Orthophoto RGB 20cm (DOP20 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop20_wms",
+      "abgabe_titel": "DOP20 - Service – WMS",
+      "abgabe_beschreibung": "Informationen zum WMS DOP20",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dop/v1/dop20?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF",
+        "JPEG/PNG"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dop20rgb",
+      "produkt_titel": "Digitales Orthophoto RGB 20cm (DOP20 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop_hist_wms",
+      "abgabe_titel": "Historische DOP - Service – WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Historische DOP",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/histdop/v1/histdop?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF",
+        "JPEG/PNG"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop_hist",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dop20rgb",
+      "produkt_titel": "Digitales Orthophoto RGB 20cm (DOP20 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop_wmts",
+      "abgabe_titel": "DOP - Service – WMTS",
+      "abgabe_beschreibung": "Informationen zu DOP im WMTS Geobasisdaten Bayern",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "JPEG/PNG"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dop20rgb",
+      "produkt_titel": "Digitales Orthophoto RGB 20cm (DOP20 RGB)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "festpunkte_wms",
+      "abgabe_titel": "Festpunkte - Service – WMS",
+      "abgabe_beschreibung": "Informationen zum WMS Festpunkte",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/afis/v1/festpunkte?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF"
+      ],
+      "abgabe_datenaktualitaet": "laufend",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_festpunkte",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "festpunkte",
+      "produkt_titel": "Festpunkte",
+      "produkt_beschreibung": "Alle amtlichen und aktuellen Lage- und Höhenfestpunkte sowie ausgewählte historische Lagefestpunkte (Hochpunkte wie z.B. Kirchturmspitzen oder Gipfelkreuze) stehen für ganz Bayern zur Verfügung.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_festpunkte.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop20_cir_download_polygonal",
+      "abgabe_titel": "DOP20 CIR - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/dop20cir?data=dop20cir&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dop.html",
+      "abgabe_datenmenge": "ca. 20 MB pro Kachel",
+      "produkt_produktname": "dop20_cir",
+      "produkt_titel": "Digitales Orthophoto CIR 20cm (DOP20 CIR)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) in Colorinfrarot (CIR) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20cir.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop20_wms",
+      "abgabe_titel": "DOP20 - Service – WMS",
+      "abgabe_beschreibung": "Informationen zum WMS DOP20",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/dop/v1/dop20?",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "PNG",
+        "JPEG",
+        "TIF",
+        "JPEG/PNG"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "UTM33 (EPSG:25833)",
+        "GK4 (EPSG:31468)",
+        "WGS84 (EPSG:4326)",
+        "ETRS89 (EPSG:4258)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Weitere Informationen zu diesem Dienst finden Sie unter https://geodatenonline.bayern.de/geodatenonline/seiten/wms_dop20cm",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dop20_cir",
+      "produkt_titel": "Digitales Orthophoto CIR 20cm (DOP20 CIR)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) in Colorinfrarot (CIR) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20cir.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dop_wmts",
+      "abgabe_titel": "DOP - Service – WMTS",
+      "abgabe_beschreibung": "Informationen zu DOP im WMTS Geobasisdaten Bayern",
+      "abgabe_link": "https://geoservices.bayern.de/od/wmts/geobasis/v1/1.0.0/WMTSCapabilities.xml",
+      "abgabe_transfertype": "SERVICE",
+      "abgabe_datenformate": [
+        "JPEG/PNG"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)",
+        "GK4 (EPSG:31468)",
+        "Pseudo-Mercator (EPSG:3857)"
+      ],
+      "abgabe_datenhinweise": "Bitte beachten Sie die Nutzungshinweise unter https://www.geodaten.bayern.de/odd/m/3/pdf/WMTS_Nutzungshinweise.pdf",
+      "abgabe_datenmenge": "",
+      "produkt_produktname": "dop20_cir",
+      "produkt_titel": "Digitales Orthophoto CIR 20cm (DOP20 CIR)",
+      "produkt_beschreibung": "Digitale Orthophotos (DOP) in Colorinfrarot (CIR) sind entzerrte, maßstabsgetreue Luftbilder auf Grundlage der Bayernbefliegung. Die Bodenpixelgröße des DOP20 beträgt 20 cm.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dop20cir.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dom20_download_einzel",
+      "abgabe_titel": "DOM20 - Download - Kachel 1km x 1km",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/od/wms/grid/v1/opendatagrid?title=Opendata_Auswahl_DOM20&layers=dom20_DOM&service=wms",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/produkte/landschaftsinformationen/dom.html",
+      "abgabe_datenmenge": "ca. 30-50 MB pro Kachel",
+      "produkt_produktname": "dom20",
+      "produkt_titel": "Digitales Oberflächenmodell 20cm (DOM20)",
+      "produkt_beschreibung": "Das DOM20 (Digitales Oberflächenmodell) zeigt die Erdoberfläche inklusive der darauf befindlichen Objekte (z.B. Vegetation und Gebäude) in Gitterform. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dom20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dom20_download_polygonal",
+      "abgabe_titel": "DOM20 - Download - polygonale Auswahl",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geoservices.bayern.de/services/poly2metalink/metalink/dom20dom?data=dom20dom&service=polygon",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/produkte/landschaftsinformationen/dom.html",
+      "abgabe_datenmenge": "ca. 30-50 MB pro Kachel",
+      "produkt_produktname": "dom20",
+      "produkt_titel": "Digitales Oberflächenmodell 20cm (DOM20)",
+      "produkt_beschreibung": "Das DOM20 (Digitales Oberflächenmodell) zeigt die Erdoberfläche inklusive der darauf befindlichen Objekte (z.B. Vegetation und Gebäude) in Gitterform. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dom20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dom20_download_gemeinde",
+      "abgabe_titel": "DOM20 - Download - Gemeinde",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dom20/meta/DOM/kml/gemeinde.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/produkte/landschaftsinformationen/dom.html",
+      "abgabe_datenmenge": "bis 24 GB pro Gemeinde",
+      "produkt_produktname": "dom20",
+      "produkt_titel": "Digitales Oberflächenmodell 20cm (DOM20)",
+      "produkt_beschreibung": "Das DOM20 (Digitales Oberflächenmodell) zeigt die Erdoberfläche inklusive der darauf befindlichen Objekte (z.B. Vegetation und Gebäude) in Gitterform. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dom20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dom20_download_landkreis",
+      "abgabe_titel": "DOM20 - Download - Landkreis",
+      "abgabe_beschreibung": "Dieser Massendownload bietet die Möglichkeit mittels einer polygonalen Auswahl Datensätze über Metalink (.meta4), sowie bei kleinräumigen Gebieten über zip-Datei herunterzuladen. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/a/dom20/meta/DOM/kml/kreis.kml?service=kml",
+      "abgabe_transfertype": "MASSENDOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOTIFF"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "Kachelung 1km x 1km",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/produkte/landschaftsinformationen/dom.html",
+      "abgabe_datenmenge": "bis 126 GB pro Landkreis",
+      "produkt_produktname": "dom20",
+      "produkt_titel": "Digitales Oberflächenmodell 20cm (DOM20)",
+      "produkt_beschreibung": "Das DOM20 (Digitales Oberflächenmodell) zeigt die Erdoberfläche inklusive der darauf befindlichen Objekte (z.B. Vegetation und Gebäude) in Gitterform. ",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dom20.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "landnuzung_download_einzel",
+      "abgabe_titel": "LN - Download - Komplettdatensatz GeoPackage",
+      "abgabe_beschreibung": "Download der Vektordaten der Landnutzung als GeoPackage-Datei für ganz Bayern. Aktualität: 01.01.2026",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/ln/landnutzung.gpkg",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOPACKAGE"
+      ],
+      "abgabe_datenaktualitaet": "jährlich",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/produkte/liegenschaftsinformationen/landnutzung.html",
+      "abgabe_datenmenge": "ca. 5.5 GB",
+      "produkt_produktname": "ln",
+      "produkt_titel": "Landnutzung",
+      "produkt_beschreibung": "Die Landnutzung (LN) beschreibt, wie Flächen aktuell genutzt werden und welchen sozioökonomischen Zweck sie erfüllen. Sie wird durch ein Mapping-Produkt dargestellt, das auf Daten des Liegenschaftskatasters (ALKIS®) und dem Digitalen Landschaftsmodell (ATKIS®-Basis-DLM) basiert. Die Daten sind objektbasiert, attributiert und vektoriell erfasst. Dies ermöglicht eine vielseitige Nutzung der Informationen für verschiedene Anwendungen.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_landnutzung.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "einzelbaeume_geopackage",
+      "abgabe_titel": "Einzelbäume - Geopackage - Losweise",
+      "abgabe_beschreibung": "Dieser Einzeldownload bietet Anwendern die Möglichkeit, kleine Datensätze herunterzuladen.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/8/baeume3d/kml/Einzelbaumstandorte.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "GEOPACKAGE"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_einzelbaeume.html",
+      "abgabe_datenmenge": "200 MB - 1 GB",
+      "produkt_produktname": "einzelbaeume",
+      "produkt_titel": "Einzelbäume",
+      "produkt_beschreibung": "Die Einzelbäume stellen Standorte der Bäume dar. Sie enthalten Attribute zur absoluten Höhe und zur Höhe über dem DGM. Die Daten können für Visualisierungen genutzt werden. Die Einzelbäume werden bayernweit flächendeckend angeboten.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_einzelbaeume.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "hist_tk25_pdf",
+      "abgabe_titel": "Historische TK 25 - Download - PDF",
+      "abgabe_beschreibung": "Hier stehen alle Historischen Topographischen Karten im Maßstab 1 : 25 000 aus den Jahren 1919 bis 2008 im PDF-Format zur Verfügung. ",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/historischekarten/tk25/kml/hist_tk25.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "PDF"
+      ],
+      "abgabe_datenaktualitaet": "produktspezifisch",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://ldbv.bayern.de/produkte/karten/hist_tk.html",
+      "abgabe_datenmenge": "ca. 6-10 MB pro PDF",
+      "produkt_produktname": "bvv_histkarten",
+      "produkt_titel": "Historische Karten und Ansichten",
+      "produkt_beschreibung": "Mit den historischen Karten erhalten Sie spannende Einblicke in die Geschichte Bayerns.  In unserem Kartenarchiv finden Sie zahlreiche frühere Ausgaben der amtlichen topographischen Kartenwerke im Maßstab von 1:25.000 bis 1:100.000 – alle digital verfügbar. Diese historischen Karten zeigen anschaulich die vielfältigen Veränderungen unserer bayerischen Heimat im Laufe der Jahrzehnte.  Darüber hinaus bieten wir die Wening-Ortsansichten ab dem Jahr 1696 für Ober- und Niederbayern an, die das Stadt- und Landleben Bayerns zur Barockzeit lebendig widerspiegeln.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_historisch.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "hist_tk50_pdf",
+      "abgabe_titel": "Historische TK 50 - Download - PDF",
+      "abgabe_beschreibung": "Hier stehen alle Historischen Topographischen Karten im Maßstab 1 : 50 000 aus den Jahren 1957 bis 2018 im PDF-Format zur Verfügung.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/historischekarten/tk50/kml/hist_tk50.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "PDF"
+      ],
+      "abgabe_datenaktualitaet": "produktspezifisch",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://ldbv.bayern.de/produkte/karten/hist_tk.html",
+      "abgabe_datenmenge": "ca. 6-10 MB pro PDF",
+      "produkt_produktname": "bvv_histkarten",
+      "produkt_titel": "Historische Karten und Ansichten",
+      "produkt_beschreibung": "Mit den historischen Karten erhalten Sie spannende Einblicke in die Geschichte Bayerns.  In unserem Kartenarchiv finden Sie zahlreiche frühere Ausgaben der amtlichen topographischen Kartenwerke im Maßstab von 1:25.000 bis 1:100.000 – alle digital verfügbar. Diese historischen Karten zeigen anschaulich die vielfältigen Veränderungen unserer bayerischen Heimat im Laufe der Jahrzehnte.  Darüber hinaus bieten wir die Wening-Ortsansichten ab dem Jahr 1696 für Ober- und Niederbayern an, die das Stadt- und Landleben Bayerns zur Barockzeit lebendig widerspiegeln.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_historisch.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "hist_tk50_pdf",
+      "abgabe_titel": "Historische TK 100 - Download - PDF",
+      "abgabe_beschreibung": "Hier stehen alle Historischen Topographischen Karten im Maßstab 1 : 100 000 aus den Jahren 1971 bis 2005 im PDF-Format zur Verfügung.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/historischekarten/tk100/kml/hist_tk100.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "PDF"
+      ],
+      "abgabe_datenaktualitaet": "produktspezifisch",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://ldbv.bayern.de/produkte/karten/hist_tk.html",
+      "abgabe_datenmenge": "ca. 6-10 MB pro PDF",
+      "produkt_produktname": "bvv_histkarten",
+      "produkt_titel": "Historische Karten und Ansichten",
+      "produkt_beschreibung": "Mit den historischen Karten erhalten Sie spannende Einblicke in die Geschichte Bayerns.  In unserem Kartenarchiv finden Sie zahlreiche frühere Ausgaben der amtlichen topographischen Kartenwerke im Maßstab von 1:25.000 bis 1:100.000 – alle digital verfügbar. Diese historischen Karten zeigen anschaulich die vielfältigen Veränderungen unserer bayerischen Heimat im Laufe der Jahrzehnte.  Darüber hinaus bieten wir die Wening-Ortsansichten ab dem Jahr 1696 für Ober- und Niederbayern an, die das Stadt- und Landleben Bayerns zur Barockzeit lebendig widerspiegeln.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_historisch.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "wenining",
+      "abgabe_titel": "Wening-Ortsansichten -  Download - JPEG",
+      "abgabe_beschreibung": "Im Jahre 1696 gab Kurfürst Max Emanuel seinem Hofkupferstecher Michael Wening die Zustimmung eine \"bildhafte Beschreibung des Kurfürsten- und Herzogtums Ober- und Niederbayern\" zu erarbeiten. Wening bereiste die vier Rentämter (damalige Verwaltungsbezirke) München, Landshut, Straubing und Burghausen und skizzierte \"aufs Genaueste\" Bayerns Ortschaften, Schlösser, Klöster und Kirchen. Seine Stiche zeigen das bayerische Stadt- und Landleben der Barockzeit und sind als JPG verfügbar.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/historischekarten/wening/kml/hist_wening.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "JPEG"
+      ],
+      "abgabe_datenaktualitaet": "produktspezifisch",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.ldbv.bayern.de/produkte/karten/wening.html",
+      "abgabe_datenmenge": "ca. 3-8 MB pro JPG",
+      "produkt_produktname": "bvv_histkarten",
+      "produkt_titel": "Historische Karten und Ansichten",
+      "produkt_beschreibung": "Mit den historischen Karten erhalten Sie spannende Einblicke in die Geschichte Bayerns.  In unserem Kartenarchiv finden Sie zahlreiche frühere Ausgaben der amtlichen topographischen Kartenwerke im Maßstab von 1:25.000 bis 1:100.000 – alle digital verfügbar. Diese historischen Karten zeigen anschaulich die vielfältigen Veränderungen unserer bayerischen Heimat im Laufe der Jahrzehnte.  Darüber hinaus bieten wir die Wening-Ortsansichten ab dem Jahr 1696 für Ober- und Niederbayern an, die das Stadt- und Landleben Bayerns zur Barockzeit lebendig widerspiegeln.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_historisch.png",
+      "produkt_metadatenid": null
+    },
+    {
+      "abgabe_name": "dommesh_slpk",
+      "abgabe_titel": "DOM Mesh - SLPK - Download - Losweise",
+      "abgabe_beschreibung": "Das Abgabeformat des DOM-Mesh ist SLPK, ein gezipptes Archiv, das den Indexed 3D Scene Layer (I3S)-Standard enthält. Bitte beachten Sie die Angaben zur Datenmenge des ausgewählten Datensatzes.",
+      "abgabe_link": "https://geodaten.bayern.de/odd/m/3/daten/DOMMesh/DOM_Mesh_projektgebiete_2026.kml?service=kml",
+      "abgabe_transfertype": "DOWNLOAD",
+      "abgabe_datenformate": [
+        "ZIP"
+      ],
+      "abgabe_datenaktualitaet": "losweise",
+      "abgabe_gebiet": "bayernweit",
+      "abgabe_srs": [
+        "UTM32 (EPSG:25832)"
+      ],
+      "abgabe_datenhinweise": "https://www.geodaten.bayern.de/odd/m/3/html/datenhinweise/datenhinweise_dommesh.html",
+      "abgabe_datenmenge": "!! 50 bis 200 GB !!",
+      "produkt_produktname": "dommesh",
+      "produkt_titel": "Digitales Oberflächenmodell Mesh (DOM-Mesh)",
+      "produkt_beschreibung": "Ein DOM‑Mesh stellt die sichtbare Oberfläche (Gebäude, Vegetation, Gelände) in 3D dar. Es wird aus Luftbildern und einem digitalen Oberflächenmodell (DOM) abgeleitet und texturiert.",
+      "produkt_lizenz": "CC BY 4.0|https://creativecommons.org/licenses/by/4.0/deed.de",
+      "produkt_hinweise": "",
+      "produkt_vorschau": "https://geodaten.bayern.de/odd/m/3/vorschau/produkt_dommesh.png",
+      "produkt_metadatenid": null
+    }
+  ]
+}
