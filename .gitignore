@@ -1,0 +1,21 @@
+# Lokale Sicherungen und erzeugte Spielpakete
+/Sicherungen/
+/Fuenfstetten.zip
+/Fuenfstetten.tmp
+
+# Lokale Python-Pakete und Cache. Kartendaten bleiben in Git.
+/data/lib/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Testausgaben und Protokolle
+/data/checks/*
+!/data/checks/.gitkeep
+*.log
+
+# Betriebssystemdateien
+Thumbs.db
+Desktop.ini
+.DS_Store

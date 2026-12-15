@@ -1,0 +1,10 @@
+# Kartenwerkzeuge und Browsertests (Python 3.13)
+numpy==2.5.5
+scipy==1.18.1
+shapely==2.2.0
+pyproj==3.8.0
+Pillow==13.0.0
+tifffile==2026.12.12
+imagecodecs==2026.11.11
+playwright==1.66.0
+requests==2.34.2
