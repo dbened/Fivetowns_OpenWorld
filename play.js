@@ -22,6 +22,7 @@ function change(){
  if(!driving){
   if(!canEnter())return
   driving=true;fastDrive=false;look=0;pitch=-.25;jump=vy=0
+  wheelAngle=chaseLag=chaseSpeed=bodyLean=0
  }else if(abs(speed)<.6){
   for(let d of [-1.8,1.8])for(let t of [0,1,-1]){
    let x=driver.x+d*cos(driver.a)+t*sin(driver.a),z=driver.z-d*sin(driver.a)+t*cos(driver.a)
@@ -69,6 +70,10 @@ onmousemove=e=>{
  else yaw-=e.movementX*.003
  pitch=clamp(pitch-e.movementY*.003,-1.3,driving?.1:1.3)
 }
+let wheelAngle=0,chaseLag=0,chaseSpeed=0,bodyLean=0
+function carBlocked(x,z,a,contact){
+ return [-1.21,0,1.21].some(d=>blocked(x+d*sin(a),z+d*cos(a),1,true,contact))
+}
 function step(dt){
  let f=+keys.has('KeyW')-keys.has('KeyS'),s=+keys.has('KeyA')-keys.has('KeyD')
  if(driving){
@@ -78,9 +83,43 @@ function step(dt){
   if(speed>limit)speed=max(limit,speed-dt*(f<0?12:7))
   else speed=clamp(speed+dt*f*acceleration,-7,limit)
   speed=Math.sign(speed)*max(0,abs(speed)-dt*(keys.has('Space')?19:f?.45:3))
-  let a=driver.a+s*dt*clamp(speed*.27,-1.35,1.35),x=driver.x-speed*dt*sin(a),z=driver.z-speed*dt*cos(a)
-  if([-1.21,0,1.21].some(d=>blocked(x+d*sin(a),z+d*cos(a),1)))speed=0
-  else Object.assign(driver,{x,z,a})
+  // Direct steering input. Only the visuals ease into the turn.
+  const turnRate=s*clamp(speed*.27,-1.35,1.35)
+  wheelAngle+=(s*.27-wheelAngle)*(1-Math.exp(-11*dt))
+  let turn=turnRate*dt
+  const mid=driver.a+turn/2,a=driver.a+turn
+  const x=driver.x-speed*dt*sin(mid),z=driver.z-speed*dt*cos(mid)
+  const normal={x:0,z:0}
+  if(carBlocked(x,z,a,normal)){
+   // Only a steering input pointing away from the contact can free the car.
+   const dir=Math.sign(speed)
+   const away=s*(sin(driver.a)*normal.z-cos(driver.a)*normal.x)
+   if(away<.32||f!==dir||!dir||keys.has('Space')){
+    speed=turn=0
+   }else{
+    // Roll the trailing axle along its own heading, never sideways along the wall.
+    speed=dir*min(abs(speed),2)
+    turn=dir*s*abs(speed)*.27*dt
+    const heading=driver.a+turn,offset=1.21*dir
+    const px=driver.x+offset*(sin(driver.a)-sin(heading))
+    const pz=driver.z+offset*(cos(driver.a)-cos(heading))
+    let travel=speed*dt,accepted=false
+    for(let i=0;i<=5;i++){
+     const sx=px-travel*sin(driver.a),sz=pz-travel*cos(driver.a)
+     if(!carBlocked(sx,sz,heading)){
+      Object.assign(driver,{x:sx,z:sz,a:heading})
+      accepted=true
+      break
+     }
+     travel=i===4?0:travel*.5
+    }
+    if(!accepted)speed=turn=0
+   }
+  }else Object.assign(driver,{x,z,a})
+  // Integrate the camera's angular offset in the same substeps as the car.
+  chaseLag=(chaseLag+turn)*Math.exp(-4.4*dt)
+  chaseSpeed+=(abs(speed)-chaseSpeed)*(1-Math.exp(-3*dt))
+  bodyLean+=(clamp(-.0025*speed*turnRate,-.04,.04)-bodyLean)*(1-Math.exp(-6*dt))
   if(abs(speed)>1&&performance.now()-lastLook>900)look*=Math.exp(-dt*2)
  }else{
   const shift=keys.has('ShiftLeft')||keys.has('ShiftRight')
@@ -152,8 +191,8 @@ function loop(now){
  let dt=min(.08,(now-last)/1000);last=now
  const frameTime=dt
  const beforeX=person.x,beforeZ=person.z,beforeY=airY??(height(beforeX,beforeZ)+jump)
- animateVehicle(dt)
  while(dt>0){step(min(dt,.014));dt-=.014}
+ animateVehicle(frameTime)
  const afterY=airY??(height(person.x,person.z)+jump)
  const mps=driving?abs(speed):frameTime>0?hypot(person.x-beforeX,person.z-beforeZ,afterY-beforeY)/frameTime:0
  const modeEl=document.getElementById('mode'),labelText=motionLabel(mps)
@@ -161,14 +200,15 @@ function loop(now){
  let {x,z,a}=driver
  car.position.set(x,height(x,z)+.006,z)
  let slope=(u,v)=>Math.atan((height(x+u,z+v)-height(x-u,z-v))/2)
- car.rotation.set(-slope(sin(a),cos(a)),a,slope(cos(a),-sin(a)),'YXZ')
+ car.rotation.set(-slope(sin(a),cos(a)),a,slope(cos(a),-sin(a))+(driving?bodyLean:0),'YXZ')
  avatar.visible=false
  if(driving){
-  const angle=a+look,vx=sin(angle)*cos(pitch),vz=cos(angle)*cos(pitch)
-  let range=7
-  for(let d=.55;d<7;d+=.21){
+  const angle=a-chaseLag+look,vx=sin(angle)*cos(pitch),vz=cos(angle)*cos(pitch)
+  const distance=7+chaseSpeed*.045
+  let range=distance
+  for(let d=.55;d<distance;d+=.21){
    const px=x+d*vx,pz=z+d*vz
-   if(blocked(px,pz,.19)||height(px,pz)>car.position.y+1.33-d*sin(pitch)){
+   if(blocked(px,pz,.19,true)||height(px,pz)>car.position.y+1.33-d*sin(pitch)){
     range=max(.4,d-.24);break
    }
   }
@@ -176,7 +216,8 @@ function loop(now){
   const px=x+boom*vx,pz=z+boom*vz
   const lift=max(0,3.8-boom)*.59
   camera.position.set(px,max(height(px,pz)+.33,car.position.y+1.6-boom*sin(pitch)+lift),pz)
-  camera.lookAt(x,car.position.y+.9,z)
+  const ahead=min(1.6,chaseSpeed*.09)*clamp((boom-3)/4,0,1)*cos(pitch)
+  camera.lookAt(x-ahead*sin(a+look),car.position.y+.9,z-ahead*cos(a+look))
  }else{
   x=person.x;z=person.z
   if(thirdPerson)followPlayer(frameTime,afterY,x-beforeX,z-beforeZ,now)

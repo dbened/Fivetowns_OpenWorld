@@ -1,22 +1,30 @@
 'use strict'
 // Spatial index for wall segments and tree trunks
 const cells=new Map(),key=(x,z)=>floor(x/16)*1000+floor(z/16)
-function segment(a,b,c,d,r=0){
+function segment(a,b,c,d,r=0,kind=null){
  for(let x=floor((min(a,c)-r)/16);x<=floor((max(a,c)+r)/16);x++)
  for(let z=floor((min(b,d)-r)/16);z<=floor((max(b,d)+r)/16);z++){
   let k=x*1000+z;if(!cells.has(k))cells.set(k,[])
-  cells.get(k).push([a,b,c,d,r])
+  cells.get(k).push([a,b,c,d,r,kind])
  }
 }
 function dist(x,z,[a,b,c,d]){
  let u=c-a,v=d-b,t=clamp(((x-a)*u+(z-b)*v)/(u*u+v*v||1),0,1)
  return hypot(x-a-t*u,z-b-t*v)
 }
-function blocked(x,z,r){
+function blocked(x,z,r,ignoreSigns=false,contact=null){
  if(max(abs(x),abs(z))>984)return true
  for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++){
   let list=cells.get(key(x,z)+i*1000+j)
-  if(list)for(let s of list)if(dist(x,z,s)<r+s[4])return true
+  if(list)for(let s of list)if(!(ignoreSigns&&s[5]==='sign')&&dist(x,z,s)<r+s[4]){
+   if(contact){
+    const [a,b,c,d]=s,u=c-a,v=d-b
+    const t=clamp(((x-a)*u+(z-b)*v)/(u*u+v*v||1),0,1)
+    const dx=x-a-t*u,dz=z-b-t*v,len=hypot(dx,dz)
+    if(len>0){contact.x=dx/len;contact.z=dz/len}
+   }
+   return true
+  }
  }
  return false
 }

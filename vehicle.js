@@ -138,10 +138,9 @@ function joinParts(group){
 joinParts(car)
 for(const {wheel} of wheels)joinParts(wheel)
 function animateVehicle(dt){
- const steer=(Number(keys.has('KeyA'))-Number(keys.has('KeyD')))*.27
  for(const {wheel,pivot,front} of wheels){
   wheel.rotation.x-=speed*dt/.347
-  if(front)pivot.rotation.y+=((driving?steer:0)-pivot.rotation.y)*min(1,dt*11)
+  if(front)pivot.rotation.y=driving?wheelAngle:pivot.rotation.y*Math.exp(-dt*11)
  }
  brakes.emissiveIntensity=driving&&(keys.has('Space')||keys.has('KeyS')&&speed>0)?1.45:.16
 }

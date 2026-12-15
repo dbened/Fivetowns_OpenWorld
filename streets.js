@@ -40,7 +40,7 @@
     const m=labelPlane(name,px-v*s*.034,pz+u*s*.034,y+2.56,width,.30,u*s,v*s,'#ffffff','#15487b',.59)
     m.material.side=T.FrontSide
    }
-   segment(px,pz,px,pz,.055)
+   segment(px,pz,px,pz,.055,'sign')
   }
  }
  // Public transport stops and benches, retaining the actual stop locations.
@@ -59,7 +59,7 @@
   function pt(t,h){return [x-v*t,z+u*t,y+h]}
   stops.quad(pt(-.32,2.57),pt(.32,2.57),pt(.32,3.21),pt(-.32,3.21),0xffffff,[[0,0],[1,0],[1,1],[0,1]])
   streetFurniture.box(x,z,y+1.72,u,v,.09,.38,.53,0xe3e1d5)
-  segment(x,z,x,z,.074)
+  segment(x,z,x,z,.074,'sign')
   if(z<120||x>500){
    const side=Math.sign((x-road[0])*(-v)+(z-road[1])*u)||1
    const px=x-v*side*.73+u*1.72,pz=z+u*side*.73+v*1.72
