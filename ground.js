@@ -1,12 +1,17 @@
 'use strict'
+const vehicleFootprint=new T.Vector4()
 {
  const cover=loadImage(coverData.mask,true)
+ const yards=loadImage(yardMap,true)
+ yards.anisotropy=2
  const material=new T.MeshLambertMaterial({map:photoMap})
  material.onBeforeCompile=shader=>{
   shader.uniforms.cover={value:cover}
   shader.uniforms.streetData={value:roadMap}
+  shader.uniforms.yards={value:yards}
   shader.uniforms.detail={value:noiseMap}
-  shader.fragmentShader='uniform sampler2D streetData,detail,cover;\n'+shader.fragmentShader.replace('#include <map_fragment>',`
+  shader.uniforms.vehicleFootprint={value:vehicleFootprint}
+  shader.fragmentShader='uniform vec4 vehicleFootprint;uniform sampler2D streetData,detail,cover,yards;\n'+shader.fragmentShader.replace('#include <map_fragment>',`
   #include <map_fragment>
   vec2 p=(vMapUv-.5)*2000.;
   float pixel=max(length(dFdx(p)),length(dFdy(p)));
@@ -18,6 +23,11 @@
   vec3 mask=texture2D(cover,vMapUv).rgb;
   float nearWeight=1.-smoothstep(.085,.41,pixel);
   float green=mix(mask.r,smoothstep(.35,.55,mask.r+.058*fine.r),nearWeight);
+  vec2 gardenUV=(p+vec2(510.,590.))/vec2(1280.,800.);
+  vec2 margin=min(gardenUV,1.-gardenUV);
+  vec3 garden=texture2D(yards,gardenUV).rgb;
+  float reliable=smoothstep(.035,.93,garden.b)*smoothstep(0.,.018,min(margin.x,margin.y));
+  green=mix(green,smoothstep(.27,.73,garden.r),reliable*.95);
   vec3 meadow=mix(aerial,vec3(.16,.224,.056),.50)*(1.+broad.r*.34+fine.b*.70+grain*.36);
   vec3 hard=mix(aerial,vec3(.36,.334,.296),.25)*(1.+broad.b*.17+fine.b*.25+grain*.16);
   // Running bond pavers, using metre-scaled coordinates. Keep the high-frequency
@@ -29,6 +39,9 @@
   float tint=texture2D(detail,(floor(blocks)+.5)/512.).g-.5;
   float closeup=1.-smoothstep(.015,.102,pixel);
   vec3 brick=mix(vec3(.352,.327,.296),aerial,.23)*(1.+.26*grain+.14*broad.b+.17*fine.r+closeup*(.16*tint-.32*seamP));
+  vec3 pavingColor=mix(vec3(.58,.55,.49),vec3(1.34,1.30,1.25),garden.g);
+  brick*=mix(vec3(1.),pavingColor,reliable);
+  meadow*=1.+reliable*(.45*garden.g-.09);
   hard=mix(hard,brick,smoothstep(.25,.65,mask.g)*nearWeight);
   vec3 base=mix(hard,meadow,green);
   float aa=clamp(pixel*.4,.014,.45);
@@ -40,13 +53,16 @@
   asphalt*=.9+.1*smoothstep(.1,.42,lane);
   vec3 gravel=mix(aerial,vec3(.368,.319,.228),.48)*(1.+fine.b*.4+grain*.31);
   base=mix(base,gravel,smoothstep(-.21,.23,path));
-  base=mix(base,mix(paving,aerial,.27),smoothstep(-aa,aa,drive));
+  base=mix(base,mix(paving,aerial,.27),smoothstep(-aa,aa,drive)*(1.-green*reliable*.9));
   // Discrete kerbstone joints and drainage channel at the road margin
   float town=smoothstep(.06,.67,mask.g+.45*(1.-mask.r));
   float border=1.-smoothstep(.5,1.1,drive);
   float edge=smoothstep(-.32-aa,-.32+aa,lane)*border*town;
 
-  float cracks=1.-smoothstep(.003,.022,abs(fract((p.x+p.y*.79)*1.23)-.5));
+  vec2 slope=vec2(dFdx(lane),dFdy(lane));
+  vec2 tangent=dFdx(p)*slope.y-dFdy(p)*slope.x;
+  float along=abs(tangent.y)>abs(tangent.x)?p.y:p.x;
+  float cracks=(1.-smoothstep(.004,.027+aa*.35,abs(fract(along*1.12)-.5)))*nearWeight;
   float seam=1.-smoothstep(.008,.04+aa,abs(lane+.07));
   vec3 curb=vec3(.37,.354,.322)*(1.-.6*seam-.25*cracks+.18*grain);
   float verge=1.-smoothstep(.7,1.58,-lane);
@@ -56,8 +72,21 @@
   asphalt=mix(asphalt,vec3(.235,.221,.208)*(1.+grain*.33+.18*tint-.36*cracks),gutter*edge*closeup);
   asphalt*=1.-edge*.23*(1.-smoothstep(.01,.05,abs(lane-.28)));
 
+  // Wheel wear measured in metres from the road margin. No painted lane markings.
+  float wear=exp(-10.*pow(abs(lane-.76-.045*broad.b),2.));
+  asphalt*=1.+.085*wear-.085*(1.-smoothstep(.18,.48,lane));
+  float aggregate=texture2D(detail,p*.093).g-.5;
+  asphalt*=1.+aggregate*.26*nearWeight;
   base=mix(base,asphalt,smoothstep(-aa,aa,lane));
-  base*=1.-.49*mask.b;
+  base*=1.-.62*mask.b;
+  vec2 rel=p-vehicleFootprint.xy;
+  if(dot(rel,rel)<12.){
+   vec2 axis=vehicleFootprint.zw;
+   vec2 local=abs(vec2(dot(rel,axis),dot(rel,vec2(-axis.y,axis.x))));
+   float chassis=length(max(local-vec2(.55,1.5),0.));
+   float wheel=length((local-vec2(.87,1.31))*vec2(1.3,1.));
+   base*=(.39+.61*smoothstep(.03,.92,chassis))*(.36+.64*smoothstep(.05,.46,wheel));
+  }
   diffuseColor.rgb=mix(base,aerial*(1.-.22*mask.b),smoothstep(.38,2.4,pixel));
   `)
  }

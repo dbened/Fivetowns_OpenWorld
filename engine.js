@@ -16,10 +16,10 @@ const {sin,cos,hypot,abs,min,max,floor,PI}=Math,clamp=(n,a,b)=>max(a,min(n,b))
 function randomSource(seed){
  return ()=>{seed=Math.imul(seed,1664525)+1013904223|0;return (seed>>>0)/4294967296}
 }
-const sun=new T.DirectionalLight(0xffefd5,2.32)
+const sun=new T.DirectionalLight(0xffefd8,2.64)
 scene.background=new T.Color(0xd3e0e6)
-scene.fog=new T.FogExp2(0xd3e0e6,.00155)
-scene.add(sun,sun.target,new T.HemisphereLight(0xe4efff,0xe3c7ac,1.67))
+scene.fog=new T.FogExp2(0xcddde7,.00134)
+scene.add(sun,sun.target,new T.HemisphereLight(0xd9eaff,0xe3c7ac,1.39))
 renderer.shadowMap.enabled=true
 renderer.shadowMap.autoUpdate=false
 renderer.shadowMap.type=T.PCFSoftShadowMap
@@ -53,7 +53,8 @@ function updateScene(){
  for(const tile of terrainTiles){
   const ds=(tile.x-x)**2+(tile.z-z)**2
   tile.mesh.visible=ds<1550*1550
-  tile.mesh.geometry.setIndex(tile.index[ds<180**2?0:ds<400**2?1:2])
+  const index=tile.index[ds<150**2?0:ds<355**2?1:2]
+  if(tile.mesh.geometry.index!==index)tile.mesh.geometry.setIndex(index)
  }
 }
 function makeCanvas(w,h=w){
@@ -114,17 +115,20 @@ const sky=new T.Mesh(new T.SphereGeometry(1950,44,24),new T.ShaderMaterial({
  void main(){
   vec3 d=normalize(ray);float up=max(0.,d.y);
   float glare=max(0.,dot(d,lightDir));
-  vec3 color=mix(vec3(.65,.745,.8),vec3(.075,.29,.585),pow(up,.48));
+  vec3 color=mix(vec3(.61,.73,.81),vec3(.044,.226,.53),pow(up,.52));
   color+=vec3(.6,.5,.38)*pow(glare,11.)+vec3(1.,.88,.67)*pow(glare,550.);
   vec2 p=d.xz/(up+.07)*.3;
-  float n=texture2D(clouds,p).r*.74+texture2D(clouds,p*2.7).r*.26;
-  float alpha=smoothstep(.57,.84,n)*smoothstep(.01,.17,up);
-  color=mix(color,vec3(.84,.898,.94)+.12*glare,alpha*.92);
+  float n=texture2D(clouds,p).r*.69+texture2D(clouds,p*2.7).r*.23+texture2D(clouds,p*7.9).r*.08;
+  float alpha=smoothstep(.525,.754,n)*smoothstep(.01,.17,up);
+  float rim=texture2D(clouds,p-lightDir.xz*.023).r;
+  float backlight=clamp((n-rim)*3.5,0.,1.);
+  color=mix(color,mix(vec3(.54,.62,.75),vec3(1.,.992,.96),smoothstep(.49,.79,n)+.32*backlight)+.12*glare,alpha*.96);
   gl_FragColor=vec4(color,1.);
   #include <colorspace_fragment>
  }`
 }))
-sky.renderOrder=-2;scene.add(sky)
+// Draw behind opaque geometry using the depth buffer to skip hidden sky pixels.
+sky.renderOrder=5;scene.add(sky)
 const H=new Int16Array(Uint8Array.from(atob(land.heights),c=>c.charCodeAt(0)).buffer)
 function height(x,z){
  let u=clamp((x+1000)*.5,0,999.999),v=clamp((z+1000)*.5,0,999.999),i=floor(u)+1001*floor(v)

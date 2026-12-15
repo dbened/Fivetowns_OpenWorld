@@ -97,7 +97,26 @@
    }
   }
  }
- streetFurniture.flush();hedges.flush()
+ const stones=new Batch(solid,80,74,false)
+ for(const [x,z,X,Z] of localDetail.edges){
+  const len=hypot(X-x,Z-z),dx=(X-x)/len,dz=(Z-z)/len
+  const a=height(x,z),b=height(X,Z)
+  if(abs(a-b)>.19*len||blocked((x+X)/2,(z+Z)/2,.23))continue
+  function p(t,w,h){
+   return [x+dx*t-dz*w,z+dz*t+dx*w,a+(b-a)*t/len+h]
+  }
+  const tone=0.62+rng()*.19
+  const top=rgb(0xb9b5ac).clone().multiplyScalar(tone)
+  const A=p(.004,-.08,.055),B=p(len-.004,-.08,.055)
+  const C=p(len-.004,.09,.056),D=p(.004,.09,.056)
+  const E=p(0,-.106,.034),F=p(len,-.106,.034)
+  stones.quad(A,B,C,D,top)
+  stones.quad(E,F,B,A,0xada99f)
+  stones.quad(p(0,-.106,-.06),p(len,-.106,-.06),F,E,0x6a665e)
+  stones.quad(D,C,p(len,.09,-.06),p(0,.09,-.06),0x766f64)
+  for(const t of [0,len])stones.quad(p(t,-.106,-.04),p(t,.09,-.04),p(t,.09,.052),p(t,-.08,.052),0x585852)
+ }
+ stones.flush();streetFurniture.flush();hedges.flush()
 }
 // Short blades, generated only in nearby measured grass cells. Reuse a single vertex buffer.
 const grassPatch=(()=>{
@@ -122,12 +141,12 @@ const grassPatch=(()=>{
    if(!density)continue
    for(let i=0;i<9;i++){
     const x=a+r(),z=b+r(),py=height(x,z)-.024
-    const h=.048+r()*.115,shade=.62+r()*.62
+    const h=.042+r()*.091,shade=.48+r()*.54
     for(let j=0;j<3;j++){
      let angle=r()*PI,u=.015*cos(angle),v=.015*sin(angle)
      if(k>=limit*9)break
      positions.set([x-u,py,z-v,x+u,py,z+v,x-v*3,py+h*density,z+u*3],k)
-     colors.set([22*shade,35*shade,8*shade,22*shade,35*shade,8*shade,78*shade,97*shade,22*shade],k)
+     colors.set([14*shade,22*shade,4*shade,14*shade,22*shade,4*shade,53*shade,74*shade,15*shade],k)
      k+=9
     }
    }

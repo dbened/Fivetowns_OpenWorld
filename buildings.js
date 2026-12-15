@@ -1,6 +1,22 @@
 'use strict'
 {
- const walls=new Batch(shellMaterial),roofs3D=new Batch(tileMaterial),trim=new Batch(solid,96,185,false)
+ const walls=new Batch(shellMaterial),roofs3D=new Batch(tileMaterial),trim=new Batch(solid,96,125,false)
+ const close=new Batch(solid,64,62,false)
+ // One cutout texture for geraniums, with individual silhouettes against the glass.
+ const petals=makeCanvas(512,128),seed=randomSource(842)
+ for(let i=0;i<620;i++){
+  const x=12+seed()*488,y=93+seed()*32-49*abs(sin(x*.029))
+  petals.fillStyle=['#29432a','#425827','#69843d','#526d34'][i%4]
+  petals.beginPath();petals.ellipse(x,y,5+seed()*10,5+seed()*6,seed()*PI,0,PI*2);petals.fill()
+ }
+ for(let i=0;i<32;i++){
+  const x=18+seed()*476,y=63+seed()*32-43*abs(sin(x*.029))
+  for(let j=0;j<20;j++){
+   petals.fillStyle=['#962735','#ba1c33','#e74144','#ff7462'][floor(seed()*4)]
+   petals.beginPath();petals.arc(x+seed()*22-11,y+seed()*17-8,3+seed()*4,0,PI*2);petals.fill()
+  }
+ }
+ const blooms=new Batch(canvasMaterial(petals.canvas,true),112,88,false)
  const windows=new Batch(windowMaterial,128,480,false)
  const largeTrim=new Batch(solid,128,320)
  const solar=new Batch(solid,144,640)
@@ -43,7 +59,7 @@
   const low=p.map(([x,z,y])=>[x,z,y===bottom?min(bottom-.6,height(x,z)-.66):y])
   const flat=pts.map(([s],i)=>new T.Vector2(s,low[i][2]))
   const tri=T.ShapeUtils.triangulateShape(flat,[]).flat()
-  walls.put(low,tri,wall)
+  walls.put(low,tri,wall,low.map((v,i)=>[pts[i][0],v[2]-bottom]))
   if(!Number.isFinite(eave)||l<.55||eave-bottom<1.6)return
   function panel(batch,mid,y,width,h,offset,c,uv){
    const a=mid-width*.5,b=mid+width*.5
@@ -64,6 +80,13 @@
    return highest
   }
   const ridge=max(...pts.map(v=>v[1]))
+  // Soft occlusion beneath the actual roof profile, including pitched gables.
+  if(!church&&!chapel)for(let j=0;j<pts.length;j++){
+   const [a,y]=pts[j],[b,h]=pts[(j+1)%pts.length]
+   if(abs(a-b)<.12||min(y,h)<eave-.44)continue
+   const verts=[pt(a,y,.024),pt(b,h,.024),pt(b,h-.52,.024),pt(a,y-.52,.024)]
+   trim.put(verts,[0,1,2,0,2,3],wall,null,[.42,.42,1,1])
+  }
   if(abs(headroom(.15)-headroom(l-.15))<.32&&ridge<eave+.5&&l>1.5){
    block(largeTrim,l/2,eave-.07,.095,l+.16,.32,.15,0x55483b)
    block(trim,l/2,eave-.135,.26,l+.2,.105,.116,0x635f59)
@@ -151,6 +174,14 @@
       panel(windows,mid,y,1.24,2.22,.041,0xffffff,openingUV(door))
       block(trim,mid,y+2.32,.27,1.65,.69,.1,0x574839)
       block(trim,mid,y+.055,.18,1.48,.5,.16,0x9e9a90)
+      const side=mid+min(.92,gap*.41)
+      block(close,side,y+1.24,.099,.31,.16,.29,0x42494b)
+      panel(close,side,y+1.27,.25,.034,.183,0x171d20)
+      panel(close,side,y+1.17,.145,.045,.184,0xd1cdc0)
+      for(const sign of [-1,1]){
+       block(close,mid+sign*.691,y+1.13,.073,.12,.15,2.26,0xc0b29e)
+       block(close,mid+sign*.67,y+2.13,.21,.052,.39,.06,0x383936)
+      }
       continue
      }
     }
@@ -159,6 +190,29 @@
     if(y+h+.18>min(headroom(mid-width*.53),headroom(mid+width*.53))||y<height(px,pz)+.17)continue
     panel(windows,mid,y,width,h,.046,0xffffff,openingUV(home?frame:4))
     block(trim,mid,y-.038,.093,width+.17,.197,.09,0xbcb8af)
+    if(home&&!style.palace){
+     // Plaster surrounds with recessed glass, metal blind boxes and a sill drip.
+     const reveal=frame===2?0xb9a997:0xe9e5d9
+     for(const a of [-1,1]){
+      const s=mid+a*width*.5
+      panel(close,s+a*.043,y,.086,h,.107,reveal)
+      close.quad(pt(s,y,.044),pt(s,y,.108),pt(s,y+h,.108),pt(s,y+h,.044),0x9f9689)
+     }
+     panel(close,mid,y+h,width+.172,.118,.107,reveal)
+     close.quad(pt(mid-width*.5,y+h,.045),pt(mid+width*.5,y+h,.045),pt(mid+width*.5,y+h,.108),pt(mid-width*.5,y+h,.108),0x675f56)
+     panel(close,mid,y-.088,width+.18,.027,.194,0x746e64)
+     if(!attic&&!shutter&&frame!==2){
+      const drop=(j*5+f*3+frame)%11===1?h*.38:.046+.036*((j+f+frame)%3)
+      panel(close,mid,y+h-drop,width,drop,.074,0xc3bfb6)
+      panel(close,mid,y+h-drop,width,.022,.079,0x747474)
+      if(drop>.25)for(let k=.05;k<drop;k+=.052)panel(close,mid,y+h-k,width,.009,.076,0x918d86)
+     }
+     if(!attic&&gap>2.65&&style.flowers&&f===style.flowers-1){
+      block(close,mid,y+.084,.185,width*.83,.237,.17,0x884735)
+      block(close,mid,y+.156,.185,width*.86,.252,.045,0xae6041)
+      panel(blooms,mid,y+.092,width*.94,.34,.294,0xffffff,[[0,0],[1,0],[1,1],[0,1]])
+     }
+    }
     if(shutter&&gap>width*2.08&&!attic){
      for(const side of [-1,1]){
       const j=mid+side*(width*.736)
@@ -185,6 +239,7 @@
   }
   const style={palace,roofColor,inn,wall,home,garage,church,chapel,entrance,frame:pick([0,0,1,1,2,3,4,5,6]),door:pick(home?[8,9,10,11]:[12,12,13,14]),shutter:home&&rng()<.29?pick(shutterColors):0}
   if(palace)Object.assign(style,{frame:7,shutter:0,door:8})
+  if(code===1000&&!palace&&id%5===1)style.flowers=id%2+1
   for(const w of ww){
    const a=w.pt(0,0),b=w.pt(w.l,0)
    segment(...a.slice(0,2),...b.slice(0,2))
@@ -224,7 +279,14 @@
     p.map(([x,z,h])=>[x*cos(yaw)+z*sin(yaw),flatRoof?z*cos(yaw)-x*sin(yaw):h*1.35]))
   }
  }
- walls.flush();roofs3D.flush();trim.flush();largeTrim.flush();windows.flush()
+ for(const [x,z,y,h,a] of localDetail.caps){
+  if(abs(roofY(x,z)-y)>.45)continue
+  const u=cos(a),v=sin(a)
+  largeTrim.box(x,z,y+h*.5-.25,u,v,.59,.48,h+.5,0x945f49)
+  largeTrim.box(x,z,y+h,u,v,.72,.62,.11,0x554f49)
+  trim.box(x,z,y+h+.063,u,v,.47,.36,.025,0x242526)
+ }
+ walls.flush();roofs3D.flush();trim.flush();largeTrim.flush();windows.flush();close.flush();blooms.flush()
 
  // Module masks are inferred from the aerial photos. Avoid metallic church roofs.
  for(const array of details.arrays){

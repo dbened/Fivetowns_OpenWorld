@@ -4,17 +4,39 @@ const car=new T.Group(),wheels=[],brakes=new T.MeshStandardMaterial({color:0x9d1
 scene.add(car)
 {
  const paint=new T.MeshStandardMaterial({color:0x1d626b,roughness:.27,metalness:.27,side:T.DoubleSide})
- const glass=new T.MeshStandardMaterial({color:0x233640,roughness:.19,metalness:.25,side:T.DoubleSide})
+ const glass=new T.MeshStandardMaterial({color:0x12212b,roughness:.095,metalness:.48,side:T.DoubleSide})
  const trim=new T.MeshStandardMaterial({color:0x1f2428,roughness:.52,side:T.DoubleSide})
  const rubber=new T.MeshStandardMaterial({color:0x141619,roughness:1})
  const silver=new T.MeshStandardMaterial({color:0xb8bec1,roughness:.29,metalness:.33,side:T.DoubleSide})
  const lamp=new T.MeshStandardMaterial({color:0xe1e6e3,emissive:0xfff0ce,emissiveIntensity:.3})
- const skyCanvas=makeCanvas(256,128)
+ const skyCanvas=makeCanvas(1024,512)
+ skyCanvas.scale(4,4)
  const grad=skyCanvas.createLinearGradient(0,0,0,128)
  for(const [v,c] of [[0,'#669bc3'],[.32,'#c7e0f4'],[.49,'#eff3ed'],[.5,'#505856'],[.64,'#555753'],[1,'#716f69']])grad.addColorStop(v,c)
  skyCanvas.fillStyle=grad;skyCanvas.fillRect(0,0,256,128)
+ // Paint the horizon once for the vehicle's glossy surfaces.
+ const rand=randomSource(161)
+ for(let x=0;x<256;){
+  const width=10+rand()*19,h=4+rand()*7
+  skyCanvas.fillStyle=rand()<.5?'#b3a998':'#737878'
+  skyCanvas.fillRect(x,64-h,width,h+2)
+  skyCanvas.fillStyle='#594a43'
+  skyCanvas.beginPath();skyCanvas.moveTo(x-1,64-h)
+  skyCanvas.lineTo(x+width*.5,58-h);skyCanvas.lineTo(x+width+1,64-h);skyCanvas.fill()
+  skyCanvas.fillStyle='#364049'
+  for(let k=x+2;k<x+width-2;k+=5)skyCanvas.fillRect(k,65-h,2,2.4)
+  x+=width+rand()*16
+ }
+ for(let i=0;i<19;i++){
+  const x=rand()*256,y=50+rand()*10
+  skyCanvas.fillStyle='#34382e';skyCanvas.fillRect(x,y,1,65-y)
+  for(let j=0;j<20;j++){
+   skyCanvas.fillStyle=j%2?'#47553b':'#303e32'
+   skyCanvas.beginPath();skyCanvas.arc(x+rand()*9-4,y+rand()*9-5,1+rand()*3,0,2*PI);skyCanvas.fill()
+  }
+ }
  const env=texture(skyCanvas.canvas);env.mapping=T.EquirectangularReflectionMapping
- for(const m of [glass,paint,silver]){m.envMap=env;m.envMapIntensity=m===glass?1.12:.66}
+ for(const m of [glass,paint,silver]){m.envMap=env;m.envMapIntensity=m===glass?2.45:.93}
  function put(geometry,material,x=0,y=0,z=0,group=car){
   const mesh=new T.Mesh(geometry,material)
   mesh.position.set(x,y,z);group.add(mesh);mesh.castShadow=mesh.receiveShadow=true

@@ -31,3 +31,21 @@ Spielpaket. Vor jedem Test das Paket neu erzeugen.
 Mit Node.js lässt sich unabhängig davon `node data/speed-test.cjs` ausführen.
 Sicherungen, Spielpakete, Testbilder in `data/checks` und installierte
 Python-Pakete bleiben lokal.
+
+## Ortsdetails aktualisieren
+
+Im Projektstamm erzeugt `.\.venv\Scripts\python.exe data/local_detail.py`
+die Datei `local-detail.js` aus den vorhandenen Höhendaten, Luftbildern,
+Gebäuden und Straßen. Die Datei gehört zum Spiel und wird mit versioniert.
+Mit `.\.venv\Scripts\python.exe data/render_check.py vergleich` lassen sich
+vier Ansichten speichern und die Bildintervalle in Edge messen.
+
+Für die Gärten zuerst `.\.venv\Scripts\python.exe data/plots.py` ausführen.
+Das Skript schreibt die in 27 DOP20-Ausschnitten nachgezeichneten Linien und
+Objekte nach `plots.js`. Die Zahlen hinter @ beschreiben die linke obere Ecke
+eines Ausschnitts in Spielkoordinaten. Die folgenden Punkte sind Pixelpaare
+in Richtung Osten und Süden mit fünf Pixeln je Meter.
+
+`.\.venv\Scripts\python.exe data/yard_map.py` erzeugt `yard-map.js` aus
+den beiden DOP20-Kacheln und dem normalisierten Oberflächenmodell.
+Beide erzeugten JS-Dateien gehören neben `gardens.js` zum Offline-Spiel.

@@ -199,6 +199,7 @@ function loop(now){
  if(modeEl.textContent!==labelText)modeEl.textContent=labelText
  let {x,z,a}=driver
  car.position.set(x,height(x,z)+.006,z)
+ vehicleFootprint.set(x,-z,cos(a),sin(a))
  let slope=(u,v)=>Math.atan((height(x+u,z+v)-height(x-u,z-v))/2)
  car.rotation.set(-slope(sin(a),cos(a)),a,slope(cos(a),-sin(a))+(driving?bodyLean:0),'YXZ')
  avatar.visible=false

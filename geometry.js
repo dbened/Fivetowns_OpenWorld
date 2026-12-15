@@ -11,7 +11,7 @@ class Batch{
   Object.assign(this,{material,size,range,cast,near})
   this.cells=new Map()
  }
- put(vertices,indices,hex,uv){
+ put(vertices,indices,hex,uv,light){
   const [x,z]=vertices[0],cx=floor(x/this.size),cz=floor(z/this.size)
   const k=cx*10000+cz
   let cell=this.cells.get(k)
@@ -23,7 +23,8 @@ class Batch{
   const c=typeof hex==='object'?hex:rgb(hex)
   for(let i=0;i<vertices.length;i++){
    let [u,v,h]=vertices[i]
-   pos.push(u,h,v);color.push(c.r,c.g,c.b)
+   const k=light?light[i]:1
+   pos.push(u,h,v);color.push(c.r*k,c.g*k,c.b*k)
    if(uv)tex.push(uv[i][0],uv[i][1])
   }
   for(const id of indices)idx.push(id+base)

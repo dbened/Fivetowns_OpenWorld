@@ -46,6 +46,16 @@ sind beispielhaft modelliert. Nicht jedes sichtbare Detail hat eine Kollision.
 Die Datenstände können voneinander abweichen. Die Simulation dient der Erkundung
 und ist keine Navigationskarte.
 
+Niedrige Gartenpflanzen beruhen auf Luftbildfarben und Oberflächenhöhen.
+Kleine Erhebungen über Wohnhausdächern sind vereinfacht als Kamine dargestellt.
+Bordsteine sind aus Straßenverläufen und befestigten Randflächen abgeleitet.
+Rollläden, Briefkästen und Blumenkästen sind gestalterische Ergänzungen.
+
+In ausgewählten Wohngebieten wurden sichtbare Einfriedungen, Beete und
+Gartenobjekte aus DOP20 nachgezeichnet. Die Linien sind keine amtlichen
+Grundstücksgrenzen. Objekttypen, Material, Höhe und Öffnungen sind geschätzt.
+Die zusätzliche Bodenkarte unterscheidet Grünflächen und befestigte Flächen.
+
 Datenquellen und Lizenzen
 © Bayerische Vermessungsverwaltung, CC BY 4.0
 https://creativecommons.org/licenses/by/4.0/

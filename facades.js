@@ -91,16 +91,48 @@ function openingUV(t){
  const l=(t%4+.012)*.25,r=l+.244,b=1-(floor(t/4)+.988)*.25,u=b+.244
  return [[l,b],[r,b],[r,u],[l,u]]
 }
+// Approximate the sky and treeline reflected by the blue glass in the atlas.
+// The view ray moves with the camera. Frames, shutters and doors stay matte.
+windowMaterial.onBeforeCompile=shader=>{
+ shader.uniforms.skyNoise={value:noiseMap}
+ shader.vertexShader='varying vec3 paneRay;\n'+shader.vertexShader.replace('#include <begin_vertex>',`
+ #include <begin_vertex>
+ paneRay=reflect(position-cameraPosition,normal);
+ `)
+ shader.fragmentShader='varying vec3 paneRay;uniform sampler2D skyNoise;\n'+shader.fragmentShader.replace('#include <opaque_fragment>',`
+ vec2 atlas=vMapUv*4.;
+ vec2 local=fract(atlas);
+ vec3 glassTint=diffuseColor.rgb;
+ float glassMask=smoothstep(.003,.035,glassTint.b-glassTint.r)*step(2.,atlas.y);
+ vec3 r=normalize(paneRay);
+ float treeline=texture2D(skyNoise,r.xz*.87+r.y*.32).r;
+ float skyline=smoothstep(.035,.135,r.y+.32*(treeline-.5));
+ float cloud=texture2D(skyNoise,r.xz*.3/(max(.0,r.y)+.07)).r;
+ vec3 skyColour=mix(vec3(.63,.76,.87),vec3(.07,.26,.56),sqrt(max(0.,r.y)));
+ skyColour+=smoothstep(.55,.79,cloud)*.26;
+ float fresnel=1.-abs(dot(normal,normalize(vViewPosition)));
+ vec3 reflected=mix(vec3(.043,.064,.043)*(.57+treeline),skyColour,skyline);
+ float edgeShade=smoothstep(.06,.18,min(local.x,1.-local.y));
+ outgoingLight=mix(outgoingLight,outgoingLight*.61+reflected*(.22+.46*fresnel*fresnel),glassMask);
+ outgoingLight*=.77+.23*edgeShade;
+ #include <opaque_fragment>
+ `)
+}
 const shellMaterial=new T.MeshLambertMaterial({side:T.DoubleSide,vertexColors:true})
+// Closed building shells cast from their interior faces to avoid self-shadow stripes.
+shellMaterial.shadowSide=T.BackSide
 shellMaterial.onBeforeCompile=shader=>{
  shader.uniforms.detail={value:noiseMap}
- shader.vertexShader='varying vec3 loc;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nloc=position;')
+ shader.vertexShader='varying vec3 loc;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nloc=vec3(uv,position.x+position.z);')
  shader.fragmentShader='varying vec3 loc;uniform sampler2D detail;\n'+shader.fragmentShader.replace('#include <color_fragment>',`
  #include <color_fragment>
- vec2 wallP=vec2(loc.x+loc.z,loc.y);
- float rough=texture2D(detail,wallP*.47).g-.5;
- float patches=texture2D(detail,wallP*.12).b-.5;
- diffuseColor.rgb*=1.+rough*.10+patches*.075;
+ vec2 wallP=loc.xy+vec2(loc.z*.035,0.);
+ float rough=texture2D(detail,wallP*.16).g-.5;
+ float patches=texture2D(detail,wallP*.036).b-.5;
+ float stains=texture2D(detail,wallP*vec2(.21,.024)).r-.5;
+ float weather=1.-smoothstep(.15,1.35,loc.y+.32*patches);
+ float baseShade=.67+.33*smoothstep(.12,2.4,loc.y);
+ diffuseColor.rgb*=baseShade*(1.+rough*.19+patches*.17+stains*.09-weather*(.19+.23*stains));
  `)
 }
 const tileMaterial=new T.MeshLambertMaterial({side:T.DoubleSide,vertexColors:true})
@@ -116,10 +148,13 @@ tileMaterial.onBeforeCompile=shader=>{
  float localContrast=clamp((luma-dot(diffuseColor.rgb,vec3(.31,.52,.17)))*1.21,-.19,.17);
  diffuseColor.rgb*=1.+localContrast;
  float fade=1.-smoothstep(.2,1.3,length(fwidth(p)));
- float seam=smoothstep(.86,.99,fract(p.y));
+ float seam=smoothstep(.82,.99,fract(p.y));
  float tile=texture2D(detail,(floor(p)+.5)/512.).g-.5;
  float streak=texture2D(detail,tilePos*.055).b-.5;
- diffuseColor.rgb*=1.+(.135*cos(p.x*6.283)+.22*tile-.38*seam)*fade+.21*streak;
+ float lip=smoothstep(.02,.13,fract(p.y))*(1.-smoothstep(.13,.25,fract(p.y)));
+ float wave=cos(p.x*6.283);
+ float ridge=pow(max(0.,wave),4.);
+ diffuseColor.rgb*=1.+(.09*wave+.19*ridge+.30*tile-.45*seam+.13*lip)*fade+.26*streak;
  `)
 }
 
