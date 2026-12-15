@@ -28,9 +28,18 @@ a:hover{text-decoration:underline}
 .credit{position:absolute;bottom:0;background:#112327b8;color:#eee;font-size:10px;padding:3px 8px;border-top-right-radius:6px}
 @media(max-width:820px){footer{white-space:normal;width:max-content;font-size:12px}header{left:12px;top:12px}aside{right:12px;top:12px}}
 @media(max-width:540px){aside{top:116px;left:12px;right:auto;font-size:12px}}
+#map-layer{position:absolute;top:clamp(12px,2vw,22px);left:clamp(12px,2vw,22px);z-index:2;pointer-events:none}
+#village-map{width:clamp(112px,21vmin,202px);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 3px #162b30ee,0 0 0 4px #ffffff90,0 5px 22px #0005;background:#192e34}
+header{top:calc(clamp(12px,2vw,22px) + clamp(112px,21vmin,202px) + 15px);left:clamp(12px,2vw,22px)}
+#map-layer.expanded{position:fixed;inset:0;display:grid;place-items:center;background:#09151b66;pointer-events:none}
+.expanded #village-map{width:min(94vw,92vh);border-radius:5px}
+@media(max-width:540px){aside{top:12px;right:10px;left:auto;max-width:calc(100vw - 150px)}}
+@media(max-height:500px){header{top:12px;left:150px;padding:6px 12px}header small{display:none}}
+@media(max-height:500px) and (max-width:600px){header{display:none}}
 </style>
 </head>
 <body>
+<div id="map-layer"><canvas id="village-map" width="256" height="256" aria-label="Minimap"></canvas></div>
 <header><small>BAYERN · DONAU-RIES</small><h1>Fünfstetten</h1><div id="street">Ortsmitte</div></header>
 <aside id="mode">Zu Fuß · 0 km/h</aside>
 <footer id="help">Fünfstetten wird geladen …</footer>
@@ -52,6 +61,7 @@ a:hover{text-decoration:underline}
 <script src="streets.js"></script>
 <script src="vehicle.js"></script>
 <script src="avatar.js"></script>
+<script src="map.js"></script>
 <script src="play.js"></script>
 </body></html>
 

@@ -1,6 +1,6 @@
 'use strict'
 const driver={x:-132,z:211,a:.3},person={x:-133.6,z:214.1},keys=new Set()
-let thirdPerson=false,driving=false,yaw=.11,pitch=-.085,jump=0,vy=0,speed=0,look=0
+let mapOpen=false,thirdPerson=false,driving=false,yaw=.11,pitch=-.085,jump=0,vy=0,speed=0,look=0
 function touches(x,z,p,r){
  for(let d of [-1.21,0,1.21])if(hypot(x-p.x+d*sin(p.a),z-p.z+d*cos(p.a))<r)return true
  return false
@@ -32,8 +32,11 @@ function change(){
  }
 }
 onkeydown=e=>{
- keys.add(e.code)
  if(e.repeat)return
+ if(e.code==='KeyM'||(mapOpen&&e.code==='Escape')){
+  e.preventDefault();villageMap.toggle();return
+ }
+ keys.add(e.code)
  if(e.code==='KeyV'&&!driving){thirdPerson=!thirdPerson;next=0}
  if(e.code==='KeyE')change()
  if(e.code==='CapsLock'){
@@ -138,6 +141,7 @@ function updateControls(){
   }
   items.push(['Ansicht','V'])
  }
+ items.push(['Karte','M'])
  const help=document.getElementById('help')
  const html=items.map(([action,key,context])=>
   '<span'+(context?' class="context"':'')+'><strong>'+action+'</strong><kbd>'+key+'</kbd></span>'
@@ -188,6 +192,7 @@ function loop(now){
   document.getElementById('street').textContent=label
   updateControls()
  }
+ villageMap.draw()
  updateScene()
  renderer.render(scene,camera)
  requestAnimationFrame(loop)
@@ -196,5 +201,6 @@ Promise.all(pending).then(()=>requestAnimationFrame(loop)).catch(e=>{
  document.getElementById('help').textContent=e.message
  console.error(e)
 })
+
 
 

@@ -6,6 +6,8 @@ mit aktiviertem WebGL öffnen. In Edge offline getestet. Alle Spieldateien
 liegen lokal. Beim ersten Start kann der Geländeaufbau einige Sekunden dauern.
 
 Steuerung
+Die runde Minimap oben links zeigt deine Position und Richtung. Norden ist oben.
+M öffnet die Gesamtkarte. Bewegung und Kamera bleiben aktiv. M oder Esc schließt sie.
 Ins Bild klicken, um die Maus für die Kamera zu verwenden. Esc gibt sie frei.
 V wechselt am Boden und im Flug zwischen Ego- und Verfolgerperspektive.
 WASD bewegt dich. Die Feststelltaste schaltet den Sprint ein und aus.
