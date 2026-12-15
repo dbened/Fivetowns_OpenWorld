@@ -4,7 +4,6 @@
 /Fuenfstetten.tmp
 
 # Lokale Python-Pakete und Cache. Kartendaten bleiben in Git.
-/data/lib/
 __pycache__/
 *.pyc
 *.pyo
