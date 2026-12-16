@@ -19,7 +19,22 @@ function randomSource(seed){
 const sun=new T.DirectionalLight(0xffefd8,2.64)
 scene.background=new T.Color(0xd3e0e6)
 scene.fog=new T.FogExp2(0xcddde7,.00134)
-scene.add(sun,sun.target,new T.HemisphereLight(0xd9eaff,0xe3c7ac,1.39))
+const ambientSky=new T.HemisphereLight(0xd9eaff,0xe3c7ac,1.39)
+const nightMode={value:0}
+scene.add(sun,sun.target,ambientSky)
+function toggleNight(){
+ const dark=!nightMode.value
+ nightMode.value=Number(dark)
+ sun.intensity=dark?0:2.64
+ ambientSky.color.set(dark?0x97baff:0xd9eaff)
+ ambientSky.groundColor.set(dark?0x63759a:0xe3c7ac)
+ ambientSky.intensity=dark?.56:1.39
+ scene.fog.color.set(dark?0x182940:0xcddde7)
+ scene.fog.density=dark?.0028:.00134
+ scene.background.set(dark?0x182940:0xd3e0e6)
+ renderer.shadowMap.needsUpdate=!dark
+ setVehicleNight(dark)
+}
 renderer.shadowMap.enabled=true
 renderer.shadowMap.autoUpdate=false
 renderer.shadowMap.type=T.PCFSoftShadowMap
@@ -39,7 +54,7 @@ function updateScene(){
  const {x,y,z}=camera.position
  const sx=Math.round(x/8)*8,sz=Math.round(z/8)*8
  if(sun.target.position.x!==sx||sun.target.position.z!==sz||shadowCarX!==driver.x||shadowCarZ!==driver.z||shadowAngle!==driver.a){
-  renderer.shadowMap.needsUpdate=true
+  renderer.shadowMap.needsUpdate=!nightMode.value
   shadowCarX=driver.x;shadowCarZ=driver.z;shadowAngle=driver.a
  }
  sun.target.position.set(sx,height(sx,sz),sz)
@@ -107,11 +122,11 @@ function noiseField(){
 const noiseMap=noiseField()
 const sky=new T.Mesh(new T.SphereGeometry(1950,44,24),new T.ShaderMaterial({
  side:T.BackSide,depthWrite:false,
- uniforms:{lightDir:{value:lighting.clone().normalize()},clouds:{value:noiseMap}},
+ uniforms:{lightDir:{value:lighting.clone().normalize()},clouds:{value:noiseMap},night:nightMode},
  vertexShader:`varying vec3 ray;
  void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`,
  fragmentShader:`varying vec3 ray;
- uniform vec3 lightDir;uniform sampler2D clouds;
+ uniform vec3 lightDir;uniform sampler2D clouds;uniform float night;
  void main(){
   vec3 d=normalize(ray);float up=max(0.,d.y);
   float glare=max(0.,dot(d,lightDir));
@@ -123,6 +138,15 @@ const sky=new T.Mesh(new T.SphereGeometry(1950,44,24),new T.ShaderMaterial({
   float rim=texture2D(clouds,p-lightDir.xz*.023).r;
   float backlight=clamp((n-rim)*3.5,0.,1.);
   color=mix(color,mix(vec3(.54,.62,.75),vec3(1.,.992,.96),smoothstep(.49,.79,n)+.32*backlight)+.12*glare,alpha*.96);
+  if(night>.5){
+   vec2 st=d.xz/(1.+up)*198.;
+   vec2 cell=floor(st);
+   float seed=fract(sin(dot(cell,vec2(12.9898,78.233)))*43758.5453);
+   float star=smoothstep(.979,1.,seed)*(1.-smoothstep(.0,.21,length(fract(st)-.5)));
+   color=mix(vec3(.009,.022,.051),vec3(.001,.003,.014),sqrt(up));
+   color+=vec3(.61,.76,1.)*star*smoothstep(.02,.25,up)*(1.-alpha);
+   color=mix(color,vec3(.022,.035,.063),.57*alpha);
+  }
   gl_FragColor=vec4(color,1.);
   #include <colorspace_fragment>
  }`

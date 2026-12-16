@@ -2,6 +2,7 @@
 // A compact hatchback. Section coordinates below are in metres from the chassis centre.
 const car=new T.Group(),wheels=[],brakes=new T.MeshStandardMaterial({color:0x9d1612,emissive:0xe32b20})
 scene.add(car)
+let setVehicleNight
 {
  const paint=new T.MeshStandardMaterial({color:0x1d626b,roughness:.27,metalness:.27,side:T.DoubleSide})
  const glass=new T.MeshStandardMaterial({color:0x12212b,roughness:.095,metalness:.48,side:T.DoubleSide})
@@ -37,6 +38,10 @@ scene.add(car)
  }
  const env=texture(skyCanvas.canvas);env.mapping=T.EquirectangularReflectionMapping
  for(const m of [glass,paint,silver]){m.envMap=env;m.envMapIntensity=m===glass?2.45:.93}
+ setVehicleNight=dark=>{
+  for(const m of [glass,paint,silver])m.envMapIntensity=(m===glass?2.45:.93)*(dark?.055:1)
+  lamp.emissiveIntensity=dark?1.7:.3
+ }
  function put(geometry,material,x=0,y=0,z=0,group=car){
   const mesh=new T.Mesh(geometry,material)
   mesh.position.set(x,y,z);group.add(mesh);mesh.castShadow=mesh.receiveShadow=true

@@ -130,6 +130,7 @@ const grassPatch=(()=>{
  const grass=new T.Mesh(g,mat);grass.frustumCulled=false;scene.add(grass)
  let cx=-1e6,cz=-1e6
  return function(x,y,z){
+  mat.color.set(nightMode.value?0x405479:0xffffff)
   grass.visible=y-height(x,z)<13
   if(!grass.visible||hypot(cx-x,cz-z)<4)return
   cx=floor(x);cz=floor(z)

@@ -11,6 +11,20 @@ const vehicleFootprint=new T.Vector4()
   shader.uniforms.yards={value:yards}
   shader.uniforms.detail={value:noiseMap}
   shader.uniforms.vehicleFootprint={value:vehicleFootprint}
+  shader.uniforms.night=nightMode
+  shader.fragmentShader='uniform float night;varying vec2 roadPos;\n'+shader.fragmentShader.replace('#include <opaque_fragment>',`
+  if(night>.5){
+   vec2 rel=roadPos-vehicleFootprint.xy;
+   vec2 axis=vehicleFootprint.zw;
+   float forward=dot(rel,vec2(-axis.y,axis.x));
+   float side=abs(dot(rel,axis));
+   float beam=1.-smoothstep(.24,1.,abs(side-.62)/max(.5,forward*.38));
+   beam*=smoothstep(2.,4.,forward)*(1.-smoothstep(6.,28.,forward));
+   outgoingLight+=diffuseColor.rgb*vec3(1.,.88,.62)*beam;
+  }
+  #include <opaque_fragment>
+  `)
+  shader.vertexShader='varying vec2 roadPos;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nroadPos=vec2(position.x,-position.z);')
   shader.fragmentShader='uniform vec4 vehicleFootprint;uniform sampler2D streetData,detail,cover,yards;\n'+shader.fragmentShader.replace('#include <map_fragment>',`
   #include <map_fragment>
   vec2 p=(vMapUv-.5)*2000.;

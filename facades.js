@@ -95,11 +95,21 @@ function openingUV(t){
 // The view ray moves with the camera. Frames, shutters and doors stay matte.
 windowMaterial.onBeforeCompile=shader=>{
  shader.uniforms.skyNoise={value:noiseMap}
+ shader.uniforms.night=nightMode
+ shader.vertexShader='varying float lit;\n'+shader.vertexShader.replace('#include <begin_vertex>',`
+ #include <begin_vertex>
+ #if __VERSION__ >= 300
+ float pane=floor(float(gl_VertexID)/4.);
+ #else
+ float pane=floor(uv.x*4.)+4.*floor(uv.y*4.);
+ #endif
+ lit=step(.64,fract(pane*.61803399));
+ `)
  shader.vertexShader='varying vec3 paneRay;\n'+shader.vertexShader.replace('#include <begin_vertex>',`
  #include <begin_vertex>
  paneRay=reflect(position-cameraPosition,normal);
  `)
- shader.fragmentShader='varying vec3 paneRay;uniform sampler2D skyNoise;\n'+shader.fragmentShader.replace('#include <opaque_fragment>',`
+ shader.fragmentShader='varying float lit;uniform float night;varying vec3 paneRay;uniform sampler2D skyNoise;\n'+shader.fragmentShader.replace('#include <opaque_fragment>',`
  vec2 atlas=vMapUv*4.;
  vec2 local=fract(atlas);
  vec3 glassTint=diffuseColor.rgb;
@@ -112,6 +122,7 @@ windowMaterial.onBeforeCompile=shader=>{
  skyColour+=smoothstep(.55,.79,cloud)*.26;
  float fresnel=1.-abs(dot(normal,normalize(vViewPosition)));
  vec3 reflected=mix(vec3(.043,.064,.043)*(.57+treeline),skyColour,skyline);
+ if(night>.5)reflected=mix(reflected*vec3(.024,.043,.09),vec3(2.9,1.52,.51)*(.5+glassTint.g),lit);
  float edgeShade=smoothstep(.06,.18,min(local.x,1.-local.y));
  outgoingLight=mix(outgoingLight,outgoingLight*.61+reflected*(.22+.46*fresnel*fresnel),glassMask);
  outgoingLight*=.77+.23*edgeShade;

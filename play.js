@@ -34,6 +34,7 @@ function change(){
 }
 onkeydown=e=>{
  if(e.repeat)return
+ if(e.code==='KeyN'){toggleNight();next=0;return}
  if(e.code==='KeyM'||(mapOpen&&e.code==='Escape')){
   e.preventDefault();villageMap.toggle();return
  }
@@ -180,7 +181,7 @@ function updateControls(){
   }
   items.push(['Ansicht','V'])
  }
- items.push(['Karte','M'])
+ items.push(['Karte','M'],[nightMode.value?'Tag':'Nacht','N'])
  const help=document.getElementById('help')
  const html=items.map(([action,key,context])=>
   '<span'+(context?' class="context"':'')+'><strong>'+action+'</strong><kbd>'+key+'</kbd></span>'

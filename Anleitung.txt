@@ -6,6 +6,7 @@ mit aktiviertem WebGL öffnen. In Edge offline getestet. Alle Spieldateien
 liegen lokal. Beim ersten Start kann der Geländeaufbau einige Sekunden dauern.
 
 Steuerung
+N wechselt jederzeit zwischen Tag und Nacht. Beim Start ist es Tag.
 Die runde Minimap oben links zeigt deine Position und Richtung. Norden ist oben.
 M öffnet die Gesamtkarte. Bewegung und Kamera bleiben aktiv. M oder Esc schließt sie.
 Ins Bild klicken, um die Maus für die Kamera zu verwenden. Esc gibt sie frei.
