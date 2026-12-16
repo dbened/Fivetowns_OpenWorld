@@ -1,5 +1,5 @@
 'use strict'
-const vehicleFootprint=new T.Vector4()
+const vehicleFootprint=new T.Vector4(),vehicleSize=new T.Vector2(1,1)
 {
  const cover=loadImage(coverData.mask,true)
  const yards=loadImage(yardMap,true)
@@ -10,6 +10,7 @@ const vehicleFootprint=new T.Vector4()
   shader.uniforms.streetData={value:roadMap}
   shader.uniforms.yards={value:yards}
   shader.uniforms.detail={value:noiseMap}
+  shader.uniforms.vehicleSize={value:vehicleSize}
   shader.uniforms.vehicleFootprint={value:vehicleFootprint}
   shader.uniforms.night=nightMode
   shader.fragmentShader='uniform float night;varying vec2 roadPos;\n'+shader.fragmentShader.replace('#include <opaque_fragment>',`
@@ -19,13 +20,13 @@ const vehicleFootprint=new T.Vector4()
    float forward=dot(rel,vec2(-axis.y,axis.x));
    float side=abs(dot(rel,axis));
    float beam=1.-smoothstep(.24,1.,abs(side-.62)/max(.5,forward*.38));
-   beam*=smoothstep(2.,4.,forward)*(1.-smoothstep(6.,28.,forward));
+   beam*=smoothstep(vehicleSize.y*1.21+.75,vehicleSize.y*1.21+2.75,forward)*(1.-smoothstep(6.,28.,forward));
    outgoingLight+=diffuseColor.rgb*vec3(1.,.88,.62)*beam;
   }
   #include <opaque_fragment>
   `)
   shader.vertexShader='varying vec2 roadPos;\n'+shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nroadPos=vec2(position.x,-position.z);')
-  shader.fragmentShader='uniform vec4 vehicleFootprint;uniform sampler2D streetData,detail,cover,yards;\n'+shader.fragmentShader.replace('#include <map_fragment>',`
+  shader.fragmentShader='uniform vec2 vehicleSize;uniform vec4 vehicleFootprint;uniform sampler2D streetData,detail,cover,yards;\n'+shader.fragmentShader.replace('#include <map_fragment>',`
   #include <map_fragment>
   vec2 p=(vMapUv-.5)*2000.;
   float pixel=max(length(dFdx(p)),length(dFdy(p)));
@@ -94,11 +95,11 @@ const vehicleFootprint=new T.Vector4()
   base=mix(base,asphalt,smoothstep(-aa,aa,lane));
   base*=1.-.62*mask.b;
   vec2 rel=p-vehicleFootprint.xy;
-  if(dot(rel,rel)<12.){
+  if(dot(rel,rel)<36.){
    vec2 axis=vehicleFootprint.zw;
    vec2 local=abs(vec2(dot(rel,axis),dot(rel,vec2(-axis.y,axis.x))));
-   float chassis=length(max(local-vec2(.55,1.5),0.));
-   float wheel=length((local-vec2(.87,1.31))*vec2(1.3,1.));
+   float chassis=length(max(local-vec2(.55,1.5)*vehicleSize,0.));
+   float wheel=length((local-vec2(.87,1.31)*vehicleSize)*vec2(1.3,1.));
    base*=(.39+.61*smoothstep(.03,.92,chassis))*(.36+.64*smoothstep(.05,.46,wheel));
   }
   diffuseColor.rgb=mix(base,aerial*(1.-.22*mask.b),smoothstep(.38,2.4,pixel));

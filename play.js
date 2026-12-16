@@ -1,33 +1,59 @@
 'use strict'
-const driver={x:-132,z:211,a:.3},person={x:-133.6,z:214.1},keys=new Set()
+const fleet=[
+ {name:'Auto',x:-132,z:211,a:.3,span:1.21,r:1,h:1.65,limits:[19,36],power:[6,10],turn:.27,rate:1.35,cam:7},
+ {name:'Motorrad',x:-136.74,z:208.6,a:-.105,span:.72,r:.43,h:1.27,limits:[24,43],power:[8,13],turn:.41,rate:1.65,cam:5.2},
+ {name:'Sportwagen',x:-138.6,z:199.8,a:.29,span:1.34,r:1.02,h:1.29,limits:[28,55],power:[10,16],turn:.29,rate:1.45,cam:7.3},
+ {name:'Bus',x:-129.02,z:224.8,a:3.415,span:3.37,r:1.26,h:3.24,limits:[14,24],power:[3.8,5.4],turn:.118,rate:.73,cam:12}
+]
+fleet.forEach((v,i)=>{
+ v.id=i
+ const n=Math.ceil(v.span/v.r)
+ v.discs=Array.from({length:2*n+1},(_,k)=>(k-n)*v.span/n)
+})
+let driver=fleet[0]
+const person={x:-133.6,z:214.1},keys=new Set()
 let mapOpen=false,thirdPerson=false,driving=false,yaw=.11,pitch=-.085,jump=0,vy=0,speed=0,look=0
 function touches(x,z,p,r){
- for(let d of [-1.21,0,1.21])if(hypot(x-p.x+d*sin(p.a),z-p.z+d*cos(p.a))<r)return true
+ for(const d of p.discs)if(hypot(x-p.x+d*sin(p.a),z-p.z+d*cos(p.a))<r)return true
  return false
 }
 const flightSpeeds=[13,32,72],flightNames=['Normalflug','Schnellflug','Turboflug']
 let flightMode=0,fastDrive=false
 let flying=false,sprint=false,lastSpace=-Infinity,airY=null
-function canEnter(){
- if(flying||airY!==null||jump>0||hypot(person.x-driver.x,person.z-driver.z)>3.6)return false
- for(let i=1;i<=6;i++){
-  const t=i/7
-  if(blocked(person.x*(1-t)+driver.x*t,person.z*(1-t)+driver.z*t,.14))return false
+function nearbyVehicle(){
+ if(flying||airY!==null||jump>0)return
+ let best,nearest=2.61
+ for(const v of fleet){
+  const u=sin(v.a),w=cos(v.a)
+  const d=clamp((person.x-v.x)*u+(person.z-v.z)*w,-v.span,v.span)
+  const dx=v.x+u*d-person.x,dz=v.z+w*d-person.z
+  const gap=hypot(dx,dz)-v.r
+  if(gap>=nearest)continue
+  let clear=true
+  for(let i=1;i<=6;i++){
+   const x=person.x+dx*i/7,z=person.z+dz*i/7
+   if(blocked(x,z,.14)||fleet.some(o=>o!==v&&touches(x,z,o,o.r+.1))){clear=false;break}
+  }
+  if(clear){nearest=gap;best=v}
  }
- return true
+ return best
 }
+function canEnter(){return !!nearbyVehicle()}
 function change(){
  if(flying||airY!==null)return
  lastSpace=-Infinity
  if(!driving){
-  if(!canEnter())return
+  const chosen=nearbyVehicle()
+  if(!chosen)return
+  driver=chosen;boom=driver.cam;next=0
   driving=true;fastDrive=false;look=0;pitch=-.25;jump=vy=0
   wheelAngle=chaseLag=chaseSpeed=bodyLean=0
  }else if(abs(speed)<.6){
-  for(let d of [-1.8,1.8])for(let t of [0,1,-1]){
+  const exits=driver.id===3?[-3.37,1.16,0,3.37]:[0,-driver.span,driver.span]
+  for(const t of exits)for(const d of driver.id===3?[2.06,-2.06]:[-driver.r-.8,driver.r+.8]){
    let x=driver.x+d*cos(driver.a)+t*sin(driver.a),z=driver.z-d*sin(driver.a)+t*cos(driver.a)
-   if(!blocked(x,z,.4)&&!blocked((x+driver.x)/2,(z+driver.z)/2,.38)&&roofY(x,z)<=height(x,z)+.12){
-    Object.assign(person,{x,z});driving=false;speed=0;yaw=driver.a;pitch=-.08;return
+   if(!fleet.some(o=>touches(x,z,o,o.r+.4))&&!blocked(x,z,.4)&&!blocked(x-d*cos(driver.a)*.5,z+d*sin(driver.a)*.5,.38)&&roofY(x,z)<=height(x,z)+.12){
+    Object.assign(person,{x,z});next=0;driving=false;speed=0;yaw=driver.a;pitch=-.08;return
    }
   }
  }
@@ -73,19 +99,27 @@ onmousemove=e=>{
 }
 let wheelAngle=0,chaseLag=0,chaseSpeed=0,bodyLean=0
 function carBlocked(x,z,a,contact){
- return [-1.21,0,1.21].some(d=>blocked(x+d*sin(a),z+d*cos(a),1,true,contact))
+ for(const d of driver.discs){
+  const px=x+d*sin(a),pz=z+d*cos(a)
+  if(blocked(px,pz,driver.r,true,contact))return true
+  for(const other of fleet){
+   if(other===driver||abs(px-other.x)>7||abs(pz-other.z)>7)continue
+   if(touches(px,pz,other,driver.r+other.r))return true
+  }
+ }
+ return false
 }
 function step(dt){
  let f=+keys.has('KeyW')-keys.has('KeyS'),s=+keys.has('KeyA')-keys.has('KeyD')
  if(driving){
-  const limit=fastDrive?36:19
-  const acceleration=fastDrive&&f>0?10:6
+  const limit=driver.limits[+fastDrive]
+  const acceleration=f<0?6:driver.power[+fastDrive]
   // Ease back to the normal limit when switching modes at speed.
   if(speed>limit)speed=max(limit,speed-dt*(f<0?12:7))
   else speed=clamp(speed+dt*f*acceleration,-7,limit)
   speed=Math.sign(speed)*max(0,abs(speed)-dt*(keys.has('Space')?19:f?.45:3))
   // Direct steering input. Only the visuals ease into the turn.
-  const turnRate=s*clamp(speed*.27,-1.35,1.35)
+  const turnRate=s*clamp(speed*driver.turn,-driver.rate,driver.rate)
   wheelAngle+=(s*.27-wheelAngle)*(1-Math.exp(-11*dt))
   let turn=turnRate*dt
   const mid=driver.a+turn/2,a=driver.a+turn
@@ -100,8 +134,8 @@ function step(dt){
    }else{
     // Roll the trailing axle along its own heading, never sideways along the wall.
     speed=dir*min(abs(speed),2)
-    turn=dir*s*abs(speed)*.27*dt
-    const heading=driver.a+turn,offset=1.21*dir
+    turn=dir*s*abs(speed)*driver.turn*dt
+    const heading=driver.a+turn,offset=driver.span*dir
     const px=driver.x+offset*(sin(driver.a)-sin(heading))
     const pz=driver.z+offset*(cos(driver.a)-cos(heading))
     let travel=speed*dt,accepted=false
@@ -148,7 +182,7 @@ function step(dt){
    return
   }
   function free(x,z){
-   if(touches(x,z,driver,1.33))return false
+   if(fleet.some(v=>touches(x,z,v,v.r+.33)))return false
    if(!blocked(x,z,.36))return true
    // Landing close to a wall must not trap the player inside the safety radius.
    if(!blocked(person.x,person.z,.36))return false
@@ -162,7 +196,7 @@ function step(dt){
 
 let last=0,next=0,boom=7
 function motionLabel(mps){
- const mode=driving?(fastDrive?'Auto · Schnellfahrt':'Auto · Normalfahrt')
+ const mode=driving?driver.name+(fastDrive?' · Schnellfahrt':' · Normalfahrt')
   :flying?flightNames[flightMode]:airY!==null&&vy<0?'Freier Fall':jump>0?'Sprung':sprint?'Sprint':'Zu Fuß'
  const altitude=flying?' · '+Math.round(airY-height(person.x,person.z))+' m':''
  return mode+' · '+Math.round(mps*3.6)+' km/h'+altitude
@@ -171,13 +205,14 @@ function updateControls(){
  const items=[]
  if(!document.pointerLockElement)items.push(['Umsehen','Mausklick'])
  if(driving){
-  items.push(['Fahren','WASD'],['Tempo wechseln','Feststelltaste'],['Bremsen','Leertaste'],['Aussteigen','E im Stand',true])
+  items.push(['Fahren','WASD'],['Tempo wechseln','Feststelltaste'],['Bremsen','Leertaste'],[driver.id===1?'Absteigen':'Aussteigen','E im Stand',true])
  }else{
   if(flying){
    items.push(['Fliegen','WASD'],['Steigen','Leertaste'],['Sinken','Shift'],['Tempo wechseln','Feststelltaste'],['Fallen','2× Leertaste'])
   }else{
    items.push(['Laufen','WASD'],['Sprint','Feststelltaste'],['Springen','Leertaste'],['Flug starten','2× Leertaste'])
-   if(canEnter())items.push(['Einsteigen','E',true])
+   const vehicle=nearbyVehicle()
+   if(vehicle)items.push([vehicle.id===1?'Aufsteigen · Motorrad':'Einsteigen · '+vehicle.name,'E',true])
   }
   items.push(['Ansicht','V'])
  }
@@ -193,33 +228,29 @@ function loop(now){
  const frameTime=dt
  const beforeX=person.x,beforeZ=person.z,beforeY=airY??(height(beforeX,beforeZ)+jump)
  while(dt>0){step(min(dt,.014));dt-=.014}
- animateVehicle(frameTime)
+ animateFleet(frameTime)
  const afterY=airY??(height(person.x,person.z)+jump)
  const mps=driving?abs(speed):frameTime>0?hypot(person.x-beforeX,person.z-beforeZ,afterY-beforeY)/frameTime:0
  const modeEl=document.getElementById('mode'),labelText=motionLabel(mps)
  if(modeEl.textContent!==labelText)modeEl.textContent=labelText
  let {x,z,a}=driver
- car.position.set(x,height(x,z)+.006,z)
- vehicleFootprint.set(x,-z,cos(a),sin(a))
- let slope=(u,v)=>Math.atan((height(x+u,z+v)-height(x-u,z-v))/2)
- car.rotation.set(-slope(sin(a),cos(a)),a,slope(cos(a),-sin(a))+(driving?bodyLean:0),'YXZ')
  avatar.visible=false
  if(driving){
   const angle=a-chaseLag+look,vx=sin(angle)*cos(pitch),vz=cos(angle)*cos(pitch)
-  const distance=7+chaseSpeed*.045
+  const distance=driver.cam+chaseSpeed*.045
   let range=distance
   for(let d=.55;d<distance;d+=.21){
    const px=x+d*vx,pz=z+d*vz
-   if(blocked(px,pz,.19,true)||height(px,pz)>car.position.y+1.33-d*sin(pitch)){
+   if(blocked(px,pz,.19,true)||fleet.some(v=>v!==driver&&touches(px,pz,v,v.r+.14))||height(px,pz)>height(x,z)+driver.h-.32-d*sin(pitch)){
     range=max(.4,d-.24);break
    }
   }
   boom=min(range,boom+(range-boom)*(1-Math.exp(-7*frameTime)))
   const px=x+boom*vx,pz=z+boom*vz
   const lift=max(0,3.8-boom)*.59
-  camera.position.set(px,max(height(px,pz)+.33,car.position.y+1.6-boom*sin(pitch)+lift),pz)
+  camera.position.set(px,max(height(px,pz)+.33,height(x,z)+driver.h-.05-boom*sin(pitch)+lift),pz)
   const ahead=min(1.6,chaseSpeed*.09)*clamp((boom-3)/4,0,1)*cos(pitch)
-  camera.lookAt(x-ahead*sin(a+look),car.position.y+.9,z-ahead*cos(a+look))
+  camera.lookAt(x-ahead*sin(a+look),height(x,z)+driver.h*.55,z-ahead*cos(a+look))
  }else{
   x=person.x;z=person.z
   if(thirdPerson)followPlayer(frameTime,afterY,x-beforeX,z-beforeZ,now)

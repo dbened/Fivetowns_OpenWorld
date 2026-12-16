@@ -52,7 +52,7 @@ function roofY(x,z){
 }
 function surface(x,z){
  let y=roofY(x,z)
- if(touches(x,z,driver,1.3))y=max(y,height(driver.x,driver.z)+1.65)
+ for(const v of fleet)if(touches(x,z,v,v.r+.3))y=max(y,height(v.x,v.z)+v.h)
  return y
 }
 

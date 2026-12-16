@@ -19,10 +19,13 @@ Jeder Flug startet im Normalflug. Die Feststelltaste wechselt der Reihe nach
 zwischen Normalflug (13 m/s), Schnellflug (32 m/s), Turboflug (72 m/s) und zurück
 zum Normalflug. Steigen und Sinken bleiben gleich schnell.
 
-Neben dem Auto E drücken. W beschleunigt, S bremst und fährt rückwärts.
+An der Sulzdorfer Straße steht rechts das Auto, links voraus stehen das orange
+Motorrad und der rote Sportwagen. Der blaue Bus steht hinter dem Startpunkt.
+Neben dem gewünschten Fahrzeug E drücken. W beschleunigt, S bremst und fährt rückwärts.
 Die Feststelltaste schaltet die Schnellfahrt ein und aus (ca. 130 statt 68 km/h).
 Beim Einsteigen ist der normale Fahrmodus aktiv.
 Mit A und D lenken und mit der Leertaste bremsen. Im Stand mit E aussteigen.
+Alle vier Fahrzeuge bleiben dort stehen, wo du sie abstellst, bis du neu lädst.
 F5 setzt dich und das Auto an den Start zurück.
 
 Orientierung
