@@ -9,7 +9,7 @@ def encode(im,fmt='PNG',**opts):
  im.save(out,fmt,**opts)
  return base64.b64encode(out.getvalue()).decode('ascii')
 
-def roads_data():
+def original_roads():
  roads=[]
  for t,p in ways:
   if 'highway' not in t:continue
@@ -26,6 +26,10 @@ def roads_data():
   if surface=='cobblestone':material=3
   roads.append([name,w,p,material,kind])
  return roads
+
+def roads_data():
+ path=Path('data/high/roads-fit.json')
+ return json.loads(path.read_text(encoding='utf8')) if path.exists() else original_roads()
 
 def road_field(roads):
  # Distance to edge of each road type at 2 samples per metre.

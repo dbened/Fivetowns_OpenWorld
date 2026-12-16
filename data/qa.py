@@ -118,7 +118,7 @@ def check(page):
   return [driver.x,driver.z,speed]
  }""")
  assert len(result['route'])==8 and result['route'][-1][1]<100
- assert not result['roads']['bad'] and result['mouse'][0]
+ assert not result['roads']['bad'] and result['mouse'][0], (result['roads'],result['mouse'])
  result['landings']=p.evaluate('''()=>{
   keys.clear();driving=false;flying=false;speed=0
   const locations=[[-201,239],[-104,539],[33,13],[-117,133],[-190,232],[439,274]]

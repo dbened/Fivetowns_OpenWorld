@@ -312,6 +312,8 @@ g 622 203 640 203 640 211 622 211
 """
 
 def export():
+ from parcels import Frontages
+ frontages=Frontages()
  houses,_=buildings()
  features=collect_features()
  obstacles=[LineString(line).buffer(.78) for key in ['hedge','fence','wall'] for line in features[key] if len(line)>1]
@@ -337,6 +339,7 @@ def export():
   if tag in 'btg':
    if not obstacle.contains(Point(points.mean(axis=0))):items.append([tag,*points.flatten()])
    continue
+  if tag in 'fhm':points=frontages.adjust(points)
   line=LineString(points)
   shape=line.difference(obstacle)
   for old in seen:
@@ -357,5 +360,6 @@ def export():
     pts=np.asarray(LineString(xy).simplify(.06).coords)
     paths.append([tag,h,*pts.round(2).flatten()])
  print('lines',len(paths),'metres',round(sum(LineString(np.reshape(a[2:],(-1,2))).length for a in paths)),'objects',len(items))
+ print('adjusted frontage segments',frontages.count)
  write_js('plots.js','plots',dict(paths=paths,items=items))
 if __name__=='__main__':export()

@@ -85,7 +85,7 @@ def roof_palette(houses,ortho):
   colors.append(c.clip(38,209).round().astype(int).tolist())
  return colors
 
-if __name__=='__main__':
+def export():
  houses,_=buildings()
  ortho=Image.open('data/high/ortho.png')
  for i in [629,630]:
@@ -96,3 +96,5 @@ if __name__=='__main__':
  h=canopy() if not Path('data/high/ndom.npy').exists() else np.load('data/high/ndom.npy')
  trees,bushes=detect(h,houses,ortho)
  write_js('vegetation.js','survey',dict(trees=trees,bushes=bushes,roof=colors))
+
+if __name__=='__main__':export()

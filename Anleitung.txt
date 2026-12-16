@@ -60,11 +60,20 @@ Gartenobjekte aus DOP20 nachgezeichnet. Die Linien sind keine amtlichen
 Grundstücksgrenzen. Objekttypen, Material, Höhe und Öffnungen sind geschätzt.
 Die zusätzliche Bodenkarte unterscheidet Grünflächen und befestigte Flächen.
 
+Für 27 Straßen wurden Lage und Breite abschnittsweise aus Luftbildern und
+ALKIS-Nutzungsflächen geschätzt. Die Verkehrsfläche kann auch Seitenstreifen
+und Gehwege umfassen. An Einmündungen und unter Bäumen bleiben Unsicherheiten.
+Die ALKIS-Parzellarkarte hilft beim Abgleich sichtbarer Einfriedungen und
+bei der Schätzung des Bodenbelags im Schatten.
+
 Datenquellen und Lizenzen
 © Bayerische Vermessungsverwaltung, CC BY 4.0
 https://creativecommons.org/licenses/by/4.0/
 https://geodaten.bayern.de/opengeodata/
 LoD2 (Gebäude), DGM1 (Gelände), DOM20 (Oberfläche), DOP20 RGB und DOP40 RGB.
+ALKIS-Parzellarkarte und Tatsächliche Nutzung (bearbeitet)
+https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=parzellarkarte
+https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=tatsaechlichenutzung
 Ausschnitt, Koordinatenumrechnung, Modellvereinfachung, Texturierung,
 Höhenvergleich, Auswertung von Farbbereichen und Schattenberechnung.
 https://geodaten.bayern.de/opengeodata/OpenDataDetail.html?pn=lod2

@@ -30,6 +30,8 @@ def classify():
  # Texture as lossless mask, plus a compact bitset of candidate grass cells.
  valid=(data[:,:,0]>150)&(roads.max(2)<91)&(data[:,:,2]<170)
  mask=valid.reshape(2000,2,2000,2).all((1,3))
+ if Path('data/high/ao.npy').exists():
+  data[:,:,2]=np.rint(np.load('data/high/ao.npy')*31)*8
  write_js('cover.js','coverData',dict(mask=encode(Image.fromarray(data)),grass=base64.b64encode(np.packbits(mask).tobytes()).decode()))
  print('meadow cells',mask.sum())
 if __name__=='__main__':classify()

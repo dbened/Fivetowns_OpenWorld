@@ -25,5 +25,7 @@ def surface_detail():
   texture=np.stack([grass,gravel,confidence],axis=-1)
   region=np.s_[start-lo:start-lo+256]
   result[start:start+256]=np.rint(texture[region]*255)
+ from parcels import fill_shadows
+ fill_shadows(result)
  write_js('yard-map.js','yardMap',encode(Image.fromarray(result),'JPEG',quality=81))
 if __name__=='__main__':surface_detail()
