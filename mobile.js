@@ -91,22 +91,42 @@ if(touchDevice){
    button.classList.add('down')
   }
  }
- get('enter').onclick=()=>{change();updateTouchControls()}
- get('flight').onclick=()=>{toggleFlight();updateTouchControls()}
- get('light').onclick=()=>{toggleNight();updateTouchControls()}
- get('pace').onclick=()=>{if(driving)fastDrive=!fastDrive;else flightMode=(flightMode+1)%flightSpeeds.length;next=0}
- get('view').onclick=()=>{thirdPerson=!thirdPerson}
- get('map-layer').onclick=()=>{reset();villageMap.toggle()}
+ // Secondary fingers don't reliably generate click events. Activate on release
+ // so fullscreen also receives a user gesture and a cancelled tap does nothing.
+ function action(id,run){
+  const el=get(id)
+  el.onpointerdown=e=>{
+   if(e.button!==0)return
+   el.setPointerCapture(e.pointerId)
+   el.classList.add('down')
+  }
+  el.onlostpointercapture=()=>el.classList.remove('down')
+  el.onpointerup=e=>{
+   if(el.hasPointerCapture(e.pointerId)&&el.contains(document.elementFromPoint(e.clientX,e.clientY)))run()
+  }
+  el.onclick=e=>{if(e.detail===0&&!e.pointerType)run()}
+ }
+ action('enter',()=>{change();updateTouchControls()})
+ action('flight',()=>{toggleFlight();updateTouchControls()})
+ action('light',()=>{toggleNight();updateTouchControls()})
+ action('pace',()=>{if(driving)fastDrive=!fastDrive;else flightMode=(flightMode+1)%flightSpeeds.length;next=0})
+ action('view',()=>{thirdPerson=!thirdPerson})
+ action('map-layer',()=>villageMap.toggle())
  get('full').hidden=!document.fullscreenEnabled
- get('full').onclick=async()=>{
+ action('full',async()=>{
   try{
    if(document.fullscreenElement)await document.exitFullscreen()
    else await document.documentElement.requestFullscreen()
   }catch{get('full').hidden=true}
- }
+ })
  updateTouchControls=()=>{
   const state=driving?'drive':flying?'fly':'walk'
-  if(state!==mode){reset();mode=state}
+  if(state!==mode){
+   for(const id of held.keys())release(id)
+   if(state==='drive'||mode==='drive'){pad.forward=0;pad.run=false}
+   else pad.run=state==='walk'&&hypot(pad.forward,pad.left)>.95
+   mode=state
+  }
   ui.hidden=false
   if(!get('help').dataset.failed)get('help').style.display='none'
   get('view').hidden=get('flight').hidden=driving
