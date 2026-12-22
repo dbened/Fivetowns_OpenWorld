@@ -2,13 +2,14 @@
 // UTM East is +x, South is +z, vertical coordinates are metres above 500 m.
 const T=THREE,{houses,roads,features}=land,{trees}=survey
 const scene=new T.Scene(),camera=new T.PerspectiveCamera(67,1,.08,2300)
-const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'})
+const touchDevice=matchMedia('(pointer:coarse)').matches || (navigator.maxTouchPoints>0&&!matchMedia('(hover:hover)').matches)
+const renderer=new T.WebGLRenderer({antialias:!touchDevice,powerPreference:'high-performance'})
 const screen3=renderer.domElement
 document.body.append(screen3)
 function resize(){
  camera.aspect=innerWidth/innerHeight
  camera.updateProjectionMatrix()
- renderer.setPixelRatio(Math.min(1.5,devicePixelRatio,Math.sqrt(2350000/(innerWidth*innerHeight))))
+ renderer.setPixelRatio(Math.min(touchDevice?1:1.5,devicePixelRatio,Math.sqrt(2350000/(innerWidth*innerHeight))))
  renderer.setSize(innerWidth,innerHeight)
 }
 onresize=resize;resize()
@@ -35,7 +36,7 @@ function toggleNight(){
  renderer.shadowMap.needsUpdate=!dark
  setVehicleNight(dark)
 }
-renderer.shadowMap.enabled=true
+renderer.shadowMap.enabled=!touchDevice
 renderer.shadowMap.autoUpdate=false
 renderer.shadowMap.type=T.PCFSoftShadowMap
 sun.castShadow=true

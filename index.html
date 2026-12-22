@@ -36,6 +36,27 @@ header{top:calc(clamp(12px,2vw,22px) + clamp(112px,21vmin,202px) + 15px);left:cl
 @media(max-width:540px){aside{top:12px;right:10px;left:auto;max-width:calc(100vw - 150px)}}
 @media(max-height:500px){header{top:12px;left:150px;padding:6px 12px}header small{display:none}}
 @media(max-height:500px) and (max-width:600px){header{display:none}}
+body.touch{touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.touch header{display:none}
+.touch aside{top:10px;left:100px;right:auto;padding:6px 10px;font-size:12px}
+.touch #village-map{pointer-events:auto;width:72px}
+.touch #map-layer.expanded{z-index:5;pointer-events:auto}
+.touch .expanded #village-map{width:min(92vw,86vh)}
+.touch .credit{font-size:10px;line-height:13px;z-index:3}
+#pad{position:fixed;inset:0;pointer-events:none;z-index:3;--glass:#0b232ed9}
+#pad button,#stick{pointer-events:auto;touch-action:none;color:white;background:var(--glass);border:1px solid #ffffff72;box-shadow:0 2px 9px #0003;border-radius:24px;font:600 13px "Segoe UI",sans-serif;min-height:44px;min-width:44px;padding:0 12px}
+#pad button:active,#pad button.down{background:#ffbf55;color:#10212a}
+#pad nav,#actions,#stick{position:absolute;display:flex;gap:7px;right:16px}
+#pad nav{top:10px}
+#actions{bottom:42px;flex-direction:column;align-items:flex-end}
+#actions div{display:flex;gap:8px}
+#actions button{min-width:76px}
+#pad [hidden]{display:none}
+#pad .primary{background:#ffbf55;color:#14282e}
+#stick{left:22px;right:auto;bottom:44px;width:clamp(104px,32vmin,142px);aspect-ratio:1;border-radius:50%;background:#10232d64;align-items:center;justify-content:center}
+#stick b{width:44%;aspect-ratio:1;border-radius:50%;background:#ffffffbf;border:2px solid white;box-shadow:0 3px 14px #0005}
+@media(max-width:620px){#pad nav{top:48px}.touch aside{max-width:calc(100vw - 106px)}}
+@media(max-height:370px){#actions{bottom:34px;gap:4px}#pad nav{top:4px}}
 </style>
 </head>
 <body>
@@ -44,6 +65,17 @@ header{top:calc(clamp(12px,2vw,22px) + clamp(112px,21vmin,202px) + 15px);left:cl
 <aside id="mode">Zu Fuß · 0 km/h</aside>
 <footer id="help">Fünfstetten wird geladen …</footer>
 <div class="credit">© <a href="https://geodaten.bayern.de/opengeodata/">Bayerische Vermessungsverwaltung</a> · LoD2, DGM1, DOM20, DOP20/40, ALKIS bearbeitet · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> &nbsp; | &nbsp; © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> · ODbL</div>
+<script>
+window.addEventListener('error',e=>{
+ const help=document.getElementById('help')
+ if(help.dataset.failed)return
+ help.dataset.failed='1'
+ help.style.display='block'
+ help.textContent=e.target.tagName==='SCRIPT'
+  ? 'Datei nicht geladen: '+e.target.getAttribute('src')+' – alle Spieldateien zusammen öffnen.'
+  : 'Spielfehler: '+(e.message||'Grafik konnte nicht geladen werden.')
+},true)
+</script>
 <script src="three.js"></script>
 <script src="land.js"></script>
 <script src="detail-data.js"></script>
@@ -67,6 +99,7 @@ header{top:calc(clamp(12px,2vw,22px) + clamp(112px,21vmin,202px) + 15px);left:cl
 <script src="fleet.js"></script>
 <script src="avatar.js"></script>
 <script src="map.js"></script>
+<script src="mobile.js"></script>
 <script src="play.js"></script>
 </body></html>
 

@@ -5,7 +5,16 @@ Die ZIP-Datei vollständig entpacken und index.html in einem aktuellen Browser
 mit aktiviertem WebGL öffnen. In Edge offline getestet. Alle Spieldateien
 liegen lokal. Beim ersten Start kann der Geländeaufbau einige Sekunden dauern.
 
-Steuerung
+Touchsteuerung (am besten im Querformat)
+Links den Joystick ziehen, zum Sprinten ganz auslenken. Auf der freien
+Spielfläche wischen, um die Kamera zu drehen. Für die Karte die Minimap
+antippen, zum Schließen erneut tippen. Ansicht wechselt die Perspektive.
+Im Flug Steigen oder Sinken gedrückt halten. Tempo wechselt die Geschwindigkeit.
+Neben einem Fahrzeug Einsteigen antippen, links lenken und rechts Gas geben,
+bremsen oder rückwärts fahren. Aussteigen ist im Stand möglich.
+Vollbild ist nur in unterstützten Browsern verfügbar.
+
+Steuerung am Computer
 N wechselt jederzeit zwischen Tag und Nacht. Beim Start ist es Tag.
 Die runde Minimap oben links zeigt deine Position und Richtung. Norden ist oben.
 M öffnet die Gesamtkarte. Bewegung und Kamera bleiben aktiv. M oder Esc schließt sie.

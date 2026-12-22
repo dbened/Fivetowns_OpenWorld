@@ -58,6 +58,15 @@ function change(){
   }
  }
 }
+function toggleFlight(){
+ if(driving)return
+ flying=!flying;flightMode=0
+ airY??=height(person.x,person.z)+jump
+ if(flying)airY=max(airY,surface(person.x,person.z)+1)
+ vy=jump=0
+ lastSpace=-Infinity
+ next=0
+}
 onkeydown=e=>{
  if(e.repeat)return
  if(e.code==='KeyN'){toggleNight();next=0;return}
@@ -75,11 +84,7 @@ onkeydown=e=>{
  }
  if(e.code==='Space'&&!driving){
   if(e.timeStamp-lastSpace<=320){
-   flying=!flying;flightMode=0
-   airY??=height(person.x,person.z)+jump
-   if(flying)airY=max(airY,surface(person.x,person.z)+1)
-   vy=jump=0
-   lastSpace=-Infinity
+   toggleFlight()
   }else{
    lastSpace=e.timeStamp
    if(!flying&&airY===null&&!jump)vy=5.8
@@ -89,13 +94,16 @@ onkeydown=e=>{
 }
 onkeyup=e=>keys.delete(e.code)
 onblur=()=>{keys.clear();lastSpace=-Infinity}
-screen3.onclick=()=>screen3.requestPointerLock()
+screen3.onclick=e=>{if(!touchDevice&&e.pointerType!=='touch')screen3.requestPointerLock?.()}
 let lastLook=-Infinity
 onmousemove=e=>{
- if(!document.pointerLockElement&&!e.buttons)return
- if(driving){look-=e.movementX*.003;lastLook=performance.now()}
- else yaw-=e.movementX*.003
- pitch=clamp(pitch-e.movementY*.003,-1.3,driving?.1:1.3)
+ if(!document.pointerLockElement&&(!e.buttons||!screen3.contains(e.target)))return
+ rotateCamera(e.movementX,e.movementY)
+}
+function rotateCamera(dx,dy){
+ if(driving){look-=dx*.003;lastLook=performance.now()}
+ else yaw-=dx*.003
+ pitch=clamp(pitch-dy*.003,-1.3,driving?.1:1.3)
 }
 let wheelAngle=0,chaseLag=0,chaseSpeed=0,bodyLean=0
 function carBlocked(x,z,a,contact){
@@ -109,15 +117,19 @@ function carBlocked(x,z,a,contact){
  }
  return false
 }
+const pad={forward:0,left:0,run:false,held:new Set()}
+function pressed(code){return keys.has(code)||pad.held.has(code)}
 function step(dt){
  let f=+keys.has('KeyW')-keys.has('KeyS'),s=+keys.has('KeyA')-keys.has('KeyD')
+ f=clamp(f+pad.forward+Number(pad.held.has('KeyW'))-Number(pad.held.has('KeyS')),-1,1)
+ s=clamp(s+pad.left,-1,1)
  if(driving){
   const limit=driver.limits[+fastDrive]
   const acceleration=f<0?6:driver.power[+fastDrive]
   // Ease back to the normal limit when switching modes at speed.
   if(speed>limit)speed=max(limit,speed-dt*(f<0?12:7))
   else speed=clamp(speed+dt*f*acceleration,-7,limit)
-  speed=Math.sign(speed)*max(0,abs(speed)-dt*(keys.has('Space')?19:f?.45:3))
+  speed=Math.sign(speed)*max(0,abs(speed)-dt*(pressed('Space')?19:f?.45:3))
   // Direct steering input. Only the visuals ease into the turn.
   const turnRate=s*clamp(speed*driver.turn,-driver.rate,driver.rate)
   wheelAngle+=(s*.27-wheelAngle)*(1-Math.exp(-11*dt))
@@ -129,7 +141,7 @@ function step(dt){
    // Only a steering input pointing away from the contact can free the car.
    const dir=Math.sign(speed)
    const away=s*(sin(driver.a)*normal.z-cos(driver.a)*normal.x)
-   if(away<.32||f!==dir||!dir||keys.has('Space')){
+   if(away<.32||f!==dir||!dir||pressed('Space')){
     speed=turn=0
    }else{
     // Roll the trailing axle along its own heading, never sideways along the wall.
@@ -157,8 +169,8 @@ function step(dt){
   bodyLean+=(clamp(-.0025*speed*turnRate,-.04,.04)-bodyLean)*(1-Math.exp(-6*dt))
   if(abs(speed)>1&&performance.now()-lastLook>900)look*=Math.exp(-dt*2)
  }else{
-  const shift=keys.has('ShiftLeft')||keys.has('ShiftRight')
-  let v=dt*(flying?flightSpeeds[flightMode]:sprint?11:2.6)/max(1,hypot(f,s))
+  const shift=pressed('ShiftLeft')||keys.has('ShiftRight')
+  let v=dt*(flying?flightSpeeds[flightMode]:(sprint||pad.run)?11:2.6)/max(1,hypot(f,s))
   let x=person.x-v*(f*sin(yaw)+s*cos(yaw)),z=person.z-v*(f*cos(yaw)-s*sin(yaw))
   if(airY!==null){
    function clear(a,b){
@@ -170,7 +182,7 @@ function step(dt){
    if(clear(x,person.z))person.x=x
    if(clear(person.x,z))person.z=z
    const groundY=height(person.x,person.z),floorY=surface(person.x,person.z)
-   if(flying)airY=clamp(airY+dt*10*(Number(keys.has('Space'))-Number(shift)),floorY,240)
+   if(flying)airY=clamp(airY+dt*10*(Number(pressed('Space'))-Number(shift)),floorY,240)
    else{
     vy-=15*dt
     airY=max(floorY,airY+vy*dt)
@@ -197,11 +209,12 @@ function step(dt){
 let last=0,next=0,boom=7
 function motionLabel(mps){
  const mode=driving?driver.name+(fastDrive?' · Schnellfahrt':' · Normalfahrt')
-  :flying?flightNames[flightMode]:airY!==null&&vy<0?'Freier Fall':jump>0?'Sprung':sprint?'Sprint':'Zu Fuß'
+  :flying?flightNames[flightMode]:airY!==null&&vy<0?'Freier Fall':jump>0?'Sprung':(sprint||pad.run)?'Sprint':'Zu Fuß'
  const altitude=flying?' · '+Math.round(airY-height(person.x,person.z))+' m':''
  return mode+' · '+Math.round(mps*3.6)+' km/h'+altitude
 }
 function updateControls(){
+ if(touchDevice)return updateTouchControls()
  const items=[]
  if(!document.pointerLockElement)items.push(['Umsehen','Mausklick'])
  if(driving){
