@@ -1,7 +1,6 @@
 'use strict'
 let updateTouchControls
 if(touchDevice){
- document.body.classList.add('touch')
  const ui=document.createElement('section')
  ui.id='pad'
  ui.hidden=true

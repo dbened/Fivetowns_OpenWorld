@@ -2,18 +2,21 @@
 // UTM East is +x, South is +z, vertical coordinates are metres above 500 m.
 const T=THREE,{houses,roads,features}=land,{trees}=survey
 const scene=new T.Scene(),camera=new T.PerspectiveCamera(67,1,.08,2300)
-const touchDevice=matchMedia('(pointer:coarse)').matches || (navigator.maxTouchPoints>0&&!matchMedia('(hover:hover)').matches)
 const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'})
 const screen3=renderer.domElement
 document.body.append(screen3)
 function resize(){
- camera.aspect=innerWidth/innerHeight
+ const width=document.body.clientWidth,height=document.body.clientHeight
+ if(!width||!height)return
+ camera.aspect=width/height
  camera.updateProjectionMatrix()
  const pixelBudget=touchDevice?1400000:2350000
- renderer.setPixelRatio(Math.min(touchDevice?2:1.5,devicePixelRatio,Math.sqrt(pixelBudget/(innerWidth*innerHeight))))
- renderer.setSize(innerWidth,innerHeight)
+ const ratio=Math.min(touchDevice?2:1.5,devicePixelRatio,Math.sqrt(pixelBudget/(width*height)))
+ renderer.setDrawingBufferSize(width,height,ratio)
 }
-onresize=resize;resize()
+new ResizeObserver(resize).observe(document.body)
+window.addEventListener('resize',resize)
+resize()
 const {sin,cos,hypot,abs,min,max,floor,PI}=Math,clamp=(n,a,b)=>max(a,min(n,b))
 function randomSource(seed){
  return ()=>{seed=Math.imul(seed,1664525)+1013904223|0;return (seed>>>0)/4294967296}

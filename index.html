@@ -6,6 +6,9 @@
 <title>Fünfstetten · Donau-Ries</title>
 <style>
 *{box-sizing:border-box}
+html{overflow:hidden;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{position:fixed;inset:0;width:100%;height:100%;height:100dvh}
+body>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 body{margin:0;overflow:hidden;background:#86acc0;color:white;font:14px "Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
 canvas{display:block}
 header,footer,aside{position:absolute;background:linear-gradient(115deg,#0f2328ed,#192a2ecc);border:1px solid #ffffff30;box-shadow:0 4px 20px #0002;backdrop-filter:blur(8px);pointer-events:none}
@@ -40,10 +43,10 @@ body.touch{touch-action:none;overscroll-behavior:none;user-select:none;-webkit-u
 .touch header{display:none}
 .touch aside{top:10px;left:100px;right:auto;padding:6px 10px;font-size:12px}
 .touch #village-map{pointer-events:auto;width:72px}
-.touch #map-layer.expanded{z-index:5;pointer-events:auto}
-.touch .expanded #village-map{width:min(92vw,86vh)}
-.touch .credit{font-size:10px;line-height:13px;z-index:3}
-#pad{position:fixed;inset:0;pointer-events:none;z-index:3;--glass:#0b232ed9}
+.touch #map-layer.expanded{position:absolute;z-index:5;pointer-events:auto}
+.touch .expanded #village-map{width:min(92vw,86vh);width:min(92vw,86dvh)}
+.touch .credit{left:0;max-width:100%;font-size:10px;line-height:13px;z-index:3;padding-bottom:calc(3px + env(safe-area-inset-bottom,0px))}
+#pad{position:absolute;inset:0 0 env(safe-area-inset-bottom,0px);pointer-events:none;z-index:3;--glass:#0b232ed9}
 #pad button,#stick{pointer-events:auto;touch-action:none;color:white;background:var(--glass);border:1px solid #ffffff72;box-shadow:0 2px 9px #0003;border-radius:24px;font:600 13px "Segoe UI",sans-serif;min-height:44px;min-width:44px;padding:0 12px}
 #pad button:active,#pad button.down{background:#ffbf55;color:#10212a}
 #pad nav,#actions,#stick{position:absolute;display:flex;gap:7px;right:16px}
@@ -60,6 +63,10 @@ body.touch{touch-action:none;overscroll-behavior:none;user-select:none;-webkit-u
 </style>
 </head>
 <body>
+<script>
+const touchDevice=matchMedia('(pointer:coarse)').matches || (navigator.maxTouchPoints>0&&!matchMedia('(hover:hover)').matches)
+if(touchDevice)document.body.classList.add('touch')
+</script>
 <div id="map-layer"><canvas id="village-map" width="256" height="256" aria-label="Minimap"></canvas></div>
 <header><small>BAYERN · DONAU-RIES</small><h1>Fünfstetten</h1><div id="street">Ortsmitte</div></header>
 <aside id="mode">Zu Fuß · 0 km/h</aside>
